@@ -5,6 +5,14 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versiones 
 
 ## [Sin publicar]
 
+## [0.3.2] - 2026-12-14
+
+Corrige el registro en Zenodo; sin cambios de API en el paquete R.
+
+- Zenodo rechazó el release v0.3.1 («Invalid CITATION.cff: license: Not a valid string»): su lector exige `license` como una sola cadena.
+  `CITATION.cff` declara `license: MIT` y menciona las tres licencias en el `abstract`; el detalle por carpeta sigue en `LICENSES.md`.
+  CC-BY-4.0 y ODbL-1.0 se añaden a mano en los metadatos del registro de Zenodo (Percy). v0.3.1 queda en GitHub sin DOI propio.
+
 ## [0.3.1] - 2026-12-14
 
 Parche de metadatos y licencias (FC3-3); sin cambios de API en el paquete R.

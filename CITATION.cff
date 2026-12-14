@@ -5,14 +5,12 @@ title: "pe-inei-endes: catálogo no oficial de la Encuesta Demográfica y de Sal
 abstract: >-
   Base de conocimiento y caja de herramientas no oficial sobre la ENDES (INEI, Perú): catálogo de variables por año,
   diseño y pesos, fichas con fuente y página, y registro de consultas. Sin afiliación al INEI ni a The DHS Program.
+  Licencias por carpeta: código MIT, contenido propio CC-BY-4.0 y catálogo derivado ODbL-1.0 (ver LICENSES.md).
 authors:
   - family-names: "Soto-Becerra"
     given-names: "Percy"
 repository-code: "https://github.com/psotob91/pe-inei-endes"
-license:
-  - MIT
-  - CC-BY-4.0
-  - ODbL-1.0
+license: MIT
 license-url: "https://github.com/psotob91/pe-inei-endes/blob/main/LICENSES.md"
 keywords:
   - ENDES
@@ -20,7 +18,7 @@ keywords:
   - Perú
   - Demographic and Health Surveys
   - encuestas complejas
-version: "0.3.1"
+version: "0.3.2"
 date-released: "2026-12-14"
 doi: "10.5281/zenodo.25198267"  # DOI de concepto (F3A-12): resuelve siempre a la última versión
 identifiers:

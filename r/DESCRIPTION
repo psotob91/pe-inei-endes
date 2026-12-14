@@ -1,6 +1,6 @@
 Package: peineiendes
 Title: Funciones de Referencia para Leer y Declarar el Diseño de la ENDES (No Oficial)
-Version: 0.3.1
+Version: 0.3.2
 Authors@R: person("psotob91", role = c("aut", "cre"), email = "noreply@users.noreply.github.com")
 Description: Prepara datos de la Encuesta Demografica y de Salud Familiar (ENDES) del INEI del Peru
     y declara su diseno muestral con el paquete 'survey': lee un modulo desde una boveda local, une
