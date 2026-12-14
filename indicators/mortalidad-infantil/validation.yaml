@@ -1,0 +1,100 @@
+type: agent
+tbl: ~getOption("peineiendes.validation_table")
+tbl_name: mortalidad-infantil
+label: Validacion de la mortalidad neonatal e infantil (hijos unidos a la madre; sin
+  extractos de filas)
+lang: en
+locale: en
+actions:
+  warn_count: 1.0
+  stop_count: 10.0
+steps:
+- col_exists:
+    columns: vars(CASEID)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V005)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V008)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V011)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V012)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V015)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_vals_gt:
+    columns: vars(V005)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor
+      que 0 [V: knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §5]'
+- col_vals_between:
+    columns: vars(V012)
+    left: 12.0
+    right: 49.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv;
+      12-14 solo desde 2018]'
+- col_vals_between:
+    columns: vars(V012)
+    left: 15.0
+    right: 49.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1, YEAR <= 2017)
+    label: 'F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]'
+- col_vals_gt:
+    columns: vars(V008)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion
+      8.4]'
+- col_vals_not_null:
+    columns: vars(V011)
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas
+      [V: guia DHS-8 p210 seccion 5.2]'
+- col_exists:
+    columns: vars(BIDX)
+    label: 'columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion
+      8.5]'
+- col_exists:
+    columns: vars(B3)
+    label: 'columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion
+      8.5]'
+- col_exists:
+    columns: vars(B5)
+    label: 'columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion
+      8.5]'
+- col_exists:
+    columns: vars(B7)
+    label: 'columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion
+      8.5]'
+- rows_distinct:
+    columns: vars(CASEID, BIDX)
+    label: 'un nacimiento por CASEID y BIDX [V: catalog/modules.csv]'
+- col_vals_in_set:
+    columns: vars(B5)
+    set:
+    - 0.0
+    - 1.0
+    label: 'B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]'
+- col_vals_not_null:
+    columns: vars(B3)
+    label: 'B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas
+      (hay 2-3 perdidos en 2015, 2020 y 2024) [V: guia DHS-8 p350; derived catalog/availability.csv]'
+- col_vals_not_null:
+    columns: vars(B7)
+    preconditions: ~. %>% dplyr::filter(B5 == 0)
+    label: 'B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8
+      p347 seccion 8.5]'
+- col_vals_gte:
+    columns: vars(D_V008_B3)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(!is.na(B3)) %>% dplyr::mutate(D_V008_B3 = V008 - B3)
+    na_pass: false
+    label: 'RV2-D13: el nacimiento ocurre antes de la entrevista: V008 - B3 mayor o igual que 0 (un hijo puede nacer en el mes de la entrevista) [V: guia
+      DHS-8 p347 seccion 8.5]'

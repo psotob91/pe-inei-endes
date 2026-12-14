@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas este repositorio, cítalo así. Para los datos, cita también al INEI (ver LEGAL.md)."
+type: software
+title: "pe-inei-endes: catálogo no oficial de la Encuesta Demográfica y de Salud Familiar (ENDES) del Perú"
+abstract: >-
+  Base de conocimiento y caja de herramientas no oficial sobre la ENDES (INEI, Perú): catálogo de variables por año,
+  diseño y pesos, fichas con fuente y página, y registro de consultas. Sin afiliación al INEI ni a The DHS Program.
+authors:
+  - family-names: "Soto-Becerra"
+    given-names: "Percy"
+repository-code: "https://github.com/psotob91/pe-inei-endes"
+license: MIT
+license-url: "https://github.com/psotob91/pe-inei-endes/blob/main/LICENSES.md"
+keywords:
+  - ENDES
+  - INEI
+  - Perú
+  - Demographic and Health Surveys
+  - encuestas complejas
+version: "0.3.0"
+date-released: "2026-12-14"
+# El DOI de Zenodo se añade en el commit siguiente al release v0.3.0 (PUB-7).

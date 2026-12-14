@@ -1,0 +1,655 @@
+<title>pe-inei-endes · fase 2 · cierre</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Plantilla genérica de /decisiones (instanciada por `decisions.py page --gate <G>`; no editar la instancia a mano:
+   los textos viven en decisions.json → gates.<G>.page y decisions[].display).
+   Layout: una columna de trabajo; resumen del tracker arriba, filtros, y tarjetas agrupadas según gates.<G>.page.groups. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --ink: #1d2421; --muted: #5d6b65; --line: #d9dfdb;
+  --accent: #1f6f5c; --accent-soft: #e2f0eb;
+  --pend: #9a5b00; --pend-soft: #fbefd9; --done: #1f6f5c; --done-soft: #e2f0eb;
+  --warn: #a3332b; --warn-soft: #f8e3e1; --info: #2f5b8f; --info-soft: #e3ecf6;
+  --f-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a201d; --ink: #e6ebe8; --muted: #9aa8a1; --line: #2c3531;
+  --accent: #6cc3a9; --accent-soft: #1d3a32;
+  --pend: #f0b45a; --pend-soft: #3a2c14; --done: #6cc3a9; --done-soft: #1d3a32;
+  --warn: #f08a80; --warn-soft: #3d1f1c; --info: #8fb6e6; --info-soft: #1d2a3b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a201d; --ink: #e6ebe8; --muted: #9aa8a1; --line: #2c3531;
+  --accent: #6cc3a9; --accent-soft: #1d3a32;
+  --pend: #f0b45a; --pend-soft: #3a2c14; --done: #6cc3a9; --done-soft: #1d3a32;
+  --warn: #f08a80; --warn-soft: #3d1f1c; --info: #8fb6e6; --info-soft: #1d2a3b; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+h1 { font-size: 1.6rem; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h2 { font-size: 1.05rem; margin: 0; text-wrap: balance; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); max-width: 68ch; margin: 6px 0 0; }
+.lede code, .howto code { font-family: var(--f-mono); font-size: 0.9em; }
+.tracker { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 2px; }
+.stat b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 0.85rem; }
+.stat .inline-n { font-size: inherit; color: var(--ink); }
+.stat.alert b { color: var(--warn); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { font: inherit; font-size: 0.85rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.legend { margin: 0; font-size: 0.85rem; color: var(--muted); max-width: 76ch; }
+.legend b { color: var(--ink); font-weight: 600; }
+.group { display: grid; gap: 12px; }
+.group > p { margin: 0; color: var(--muted); font-size: 0.9rem; max-width: 72ch; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 12px; }
+.card.blocking { border-left: 4px solid var(--warn); }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.card-head .id { font-family: var(--f-mono); font-weight: 600; color: var(--accent); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+.pill { font-size: 0.75rem; border-radius: 999px; padding: 2px 9px; font-weight: 600; white-space: nowrap; }
+.pill.pend { background: var(--pend-soft); color: var(--pend); }
+.pill.done { background: var(--done-soft); color: var(--done); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.info { background: var(--info-soft); color: var(--info); }
+.why { margin: 0; color: var(--muted); font-size: 0.9rem; max-width: 76ch; }
+.deps { font-size: 0.82rem; color: var(--muted); }
+.tradeoff { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.tradeoff > div { background: var(--bg); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+.tradeoff dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.tradeoff dd { margin: 0; font-size: 0.9rem; max-width: 70ch; }
+.tradeoff .rec { grid-column: 1 / -1; background: var(--accent-soft); }
+.tradeoff .rec dt { color: var(--accent); }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+legend { font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+.opt { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; border: 1px solid var(--line);
+  border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.opt input { margin-top: 4px; accent-color: var(--accent); }
+.opt .tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); display: block; }
+textarea, input[type="text"] { font: inherit; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 8px;
+  padding: 8px 10px; background: var(--bg); color: var(--ink); }
+textarea { min-height: 64px; resize: vertical; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.save { font: inherit; font-weight: 600; background: var(--accent); color: var(--surface); border: 0; border-radius: 8px; padding: 8px 16px; cursor: pointer; }
+.save:disabled { opacity: 0.5; cursor: default; }
+.status { font-size: 0.85rem; color: var(--muted); }
+.agent-note { font-size: 0.85rem; background: var(--bg); border-radius: 8px; padding: 8px 10px; color: var(--muted); overflow-wrap: anywhere; }
+.agent-note code { font-family: var(--f-mono); font-size: 0.85em; }
+.approve { border: 2px solid var(--accent); }
+.ap-summary { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; font-size: 0.88rem; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.9rem; }
+.check input { margin-top: 4px; accent-color: var(--accent); }
+.ghost { font: inherit; font-size: 0.9rem; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.cmd { font-family: var(--f-mono); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; user-select: all; }
+.status.warn { color: var(--warn); }
+.banner { border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; background: var(--info-soft); color: var(--info); }
+.banner.err { background: var(--warn-soft); color: var(--warn); }
+.howto { font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Fase 2 · cierre · 2026-12-13</div>
+    <h1>¿Qué hacemos con los pendientes antes de cerrar la fase 2?</h1>
+    <p class="lede"><p>Comprobación de partida de hoy, sin cambiar código: <code>devtools::test</code> 217 aprobadas / 0 fallas, R CMD check sin WARNING ni NOTE, validación de la bóveda reproducida y <code>catalog_check</code> verde con R21. Abajo, cada pendiente con su propuesta.</p><p>applied = aplicada sin prueba que la compruebe; verified = comprobada por una prueba ejecutada. E3 = replicado contra el informe del INEI (fase 3). Celda pequeña = conteo de personas entre 1 y 9.</p></p>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="tracker" aria-label="Estado de las decisiones">
+    <div class="stat"><b id="s-total">0</b><span>decisiones en fase2-cierre</span></div>
+    <div class="stat"><b id="s-decided">0</b><span>decididas por ti</span></div>
+    <div class="stat alert"><b id="s-pending">0</b><span>pendientes de ti</span></div>
+    <div class="stat"><b id="s-unread">0</b><span>decididas sin consumir por el agente</span></div>
+    <div class="stat alert"><b id="s-stale">0</b><span>cambiadas después de registrar o aplicar</span></div>
+    <div class="stat"><b id="s-applied">0</b><span>aplicadas · <b id="s-verified" class="inline-n">0</b> verificadas</span></div>
+  </section>
+
+  <nav class="filters" aria-label="Filtrar decisiones">
+    <button type="button" data-f="all" aria-pressed="true">Todas</button>
+    <button type="button" data-f="pending" aria-pressed="false">Pendientes de ti</button>
+    <button type="button" data-f="unconsumed" aria-pressed="false">Sin consumir</button>
+    <button type="button" data-f="changed" aria-pressed="false">Cambiadas</button>
+    <button type="button" data-f="applied" aria-pressed="false">Aplicadas o verificadas</button>
+  </nav>
+  <p class="legend">Estados del agente: <b>sin consumir</b> (guardaste y aún no lo leyó) → <b>registrada</b> (copiada literal al repo)
+    → <b>aplicada</b> (cambio hecho en el plan, la configuración o el código, con commit) → <b>verificada</b> (un gate o una prueba lo comprobó).
+    Si cambias una decisión ya registrada, la tarjeta lo marca y el agente la vuelve a leer; si ya estaba aplicada, la rehace.</p>
+
+  <section class="card approve" aria-labelledby="bulk-h" id="bulk">
+    <h2 id="bulk-h">Aceptar todas las propuestas abiertas</h2>
+    <p class="why" id="bulk-why"></p>
+    <div class="row"><button type="button" class="save" id="bulk-start" disabled>Aceptar todas las propuestas…</button><span class="status" id="bulk-state"></span></div>
+    <div id="bulk-panel" hidden>
+      <p class="why"><b>Doble chequeo.</b> Se guardará una fila por decisión con la <b>propuesta del analista</b>. Solo entran
+        las decisiones de elección que aún no decidiste; las de dato en texto libre y las ya decididas no se tocan.
+        Si escribiste un comentario en una tarjeta, se guarda ese; si no, «Aceptada en bloque».</p>
+      <ol id="bulk-summary" class="ap-summary"></ol>
+      <label class="check"><input type="checkbox" id="bulk-check"> <span id="bulk-check-label"></span></label>
+      <label for="bulk-type" class="why" id="bulk-type-label"></label>
+      <input type="text" id="bulk-type" autocomplete="off" spellcheck="false">
+      <div class="row"><button type="button" class="save" id="bulk-confirm" disabled>Confirmar y guardar</button>
+        <button type="button" class="ghost" id="bulk-cancel">Cancelar</button></div>
+    </div>
+  </section>
+
+  <div id="groups" class="group"></div>
+
+  <section class="card" aria-labelledby="gen-h">
+    <h2 id="gen-h">Comentario general sobre fase2-cierre</h2>
+    <textarea id="gen-text" aria-label="Comentario general"></textarea>
+    <div class="row"><button type="button" class="save" id="gen-save">Guardar comentario</button><span class="status" id="gen-status"></span></div>
+  </section>
+
+  <section class="card approve" aria-labelledby="ap-h" id="approve" hidden>
+    <h2 id="ap-h">Aprobar fase2-cierre</h2>
+    <p class="why" id="ap-why"></p>
+    <div class="row"><button type="button" class="save" id="ap-start" disabled>Aprobar fase2-cierre…</button><span class="status" id="ap-state"></span></div>
+    <div id="ap-panel" hidden>
+      <p class="why"><b>Doble chequeo.</b> Revisa el resumen. Al confirmar se guarda tu solicitud de aprobación con fecha y
+        aparece el comando para el chat; la puerta solo se abre cuando lo envías allí.</p>
+      <ol id="ap-summary" class="ap-summary"></ol>
+      <label class="check"><input type="checkbox" id="ap-check"> <span id="ap-check-label"></span></label>
+      <label for="ap-type" class="why" id="ap-type-label"></label>
+      <input type="text" id="ap-type" autocomplete="off" spellcheck="false">
+      <div class="row"><button type="button" class="save" id="ap-confirm" disabled>Confirmar aprobación</button>
+        <button type="button" class="ghost" id="ap-cancel">Cancelar</button></div>
+    </div>
+    <div id="ap-done" hidden>
+      <p class="why">Solicitud guardada <span id="ap-when"></span>. Último paso: envía este comando en el chat de Claude Code.</p>
+      <div class="row"><code class="cmd" id="ap-cmd"></code><button type="button" class="ghost" id="ap-copy">Copiar comando</button>
+        <button type="button" class="ghost" id="ap-withdraw">Retirar solicitud</button></div>
+    </div>
+  </section>
+
+  <p class="howto"><p>Nada se aplica hasta que decidas. Después, el informe de cierre y la aprobación, que escribes tú en el chat.</p></p>
+</div>
+
+<script>
+const GATE = "fase2-cierre";
+const GROUPS = [
+ {
+  "key": "evals",
+  "title": "Evals: el caso 4",
+  "emphasis": true
+ },
+ {
+  "key": "verificar",
+  "title": "Aplicadas sin verificar"
+ },
+ {
+  "key": "consultas",
+  "title": "Consultas al INEI"
+ },
+ {
+  "key": "celdas",
+  "title": "Celdas pequeñas en el repo y en el historial",
+  "emphasis": true
+ },
+ {
+  "key": "publicar",
+  "title": "Push y etiquetas"
+ }
+];
+const DECISIONS = [
+ {
+  "id": "FC-1",
+  "group": "evals",
+  "title": "¿Dónde y cuándo corre el caso 4 de evals?",
+  "why": "[V] La corrida 3 dejó el caso 4 escrito pero sin correr: no hay sandbox en Windows (docs/evals/2026-12-13-endes-code-corrida3.md, líneas 17-18). derived: WSL Ubuntu está instalado (wsl -l). [V] Plan §3: la fase 3 entra con «evals pasan». De esto dependen RV2-D5, RV2-D6 y F2D-13.",
+  "deps": "Ninguna. FC-9 (push) solo importa si eliges el CI.",
+  "proposal": "Fase 3, primera sesión, en WSL.",
+  "alternative": "CI de GitHub con clave de API como secreto.",
+  "gain": "La fase 2 cierra hoy sin instalar nada; el caso se corre en Linux sin que la clave de API salga de esta máquina.",
+  "loss": "La fase 2 cierra con tres decisiones applied sin verificar; la sesión de entrada de la fase 3 debe instalar R y Claude Code en WSL (descargas que piden tu permiso, ~1 h [C: no medido]).",
+  "altImplies": "CI: automático y reproducible por otros, pero exige guardar una clave de API en GitHub y hacer push antes. Correrlo hoy en WSL: verifica antes de cerrar, pero esta sesión instala software (descargas). Aceptar el límite documentado: barato, pero la fase 3 no tendría «evals pasan» para endes-code. Si el supuesto falla (el sandbox no funciona en WSL), queda el CI como plan B.",
+  "rec": "Propuesta: fase 3, en WSL.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-2",
+  "group": "verificar",
+  "title": "¿Verificamos ya lo que una prueba de hoy comprueba?",
+  "why": "derived (hoy): R CMD check Status OK; DESCRIPTION y NAMESPACE como se describe; catalog_check R21 verde con 7 indicadores y 1623 reglas-año. EMP-6 figura como ingested sin apply aunque el paquete existe desde aa5828a.",
+  "deps": "Ninguna.",
+  "proposal": "Apply + verify ahora; dos pruebas nuevas en testthat.",
+  "alternative": "Esperar a la fase 3.",
+  "gain": "El tracker refleja lo comprobado; el nombre y las dependencias del paquete quedan protegidos por una prueba que corre en cada push.",
+  "loss": "Dos pruebas más que mantener. El verify de F2D-11 comprueba que los 7 indicadores existen y validan sobre la bóveda, no que repliquen al INEI (eso es E3, fase 3).",
+  "altImplies": "Esperar deja 10 decisiones applied sin verificar aunque la evidencia ya exista; si el supuesto falla (la prueba nueva no pasa), no se verifica y lo informo.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-3",
+  "group": "verificar",
+  "title": "¿Cerramos la duda V005 / V005A de 2020?",
+  "why": "F2D-8 pedía leer la ficha 2020 y decidir de nuevo con esa evidencia. [V] endes-2020-FichaTecnica p12: «Factor mediciones Mujer (V005A) … indicadores relacionados con las mediciones antropométricas». r/R/endes_women.R ya lo documenta así.",
+  "deps": "Ninguna.",
+  "proposal": "V005 definitivo; prueba y verify.",
+  "alternative": "Provisional + consulta al INEI.",
+  "gain": "Los indicadores 2020 dejan de cargar una duda que la fuente oficial ya resuelve; una consulta menos al INEI.",
+  "loss": "Ninguna relevante; si el INEI usara V005A para algo más, no lo sabríamos por esta vía.",
+  "altImplies": "Preguntar de todos modos alarga el lote 2 con algo que la ficha contesta; el INEI puede responder remitiendo a la ficha. Si el supuesto falla (la ficha no aplica al microdato), lo detectaría la réplica E3 de 2020.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-4",
+  "group": "verificar",
+  "title": "¿Cuándo damos por verificada la unión de años?",
+  "why": "F2D-9 decide qué práctica replicar, no solo cómo unir. Las pruebas actuales (test-design.R, test-ind-tasas*.R) comprueban la mecánica, no la coincidencia con el INEI.",
+  "deps": "Ninguna.",
+  "proposal": "Verificación en la fase 3 con E3.",
+  "alternative": "Verify ya con la mecánica.",
+  "gain": "El verified queda apoyado en lo que la decisión afirma.",
+  "loss": "Una decisión más pasa a la fase 3 como applied.",
+  "altImplies": "Verificar con la mecánica: el tracker se ve más limpio, pero el verified diría algo que nadie comprobó; si la réplica E3 falla después, habría que reabrir.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-5",
+  "group": "consultas",
+  "title": "¿Qué hacemos con el lote 1, aún sin enviar?",
+  "why": "derived: F1-6 applied, L1-5 ingested; cartas listas desde 0ce9a1b. Lo envías tú; el agente no envía nada.",
+  "deps": "Ninguna.",
+  "proposal": "Continua; apply de L1-5 hoy.",
+  "alternative": "Bloquear la fase 3 hasta el envío.",
+  "gain": "El cierre no depende de un trámite externo; el tracker muestra que las cartas están hechas.",
+  "loss": "Las dudas del lote 1 (modo de entrevista 2020-2021, pesos, PHQ-9) siguen abiertas en la fase 3, cuando se replica contra el INEI.",
+  "altImplies": "Bloquear presiona el envío, pero la fase 3 tiene trabajo que no depende de esas respuestas (Stata, recetas, revisión legal).",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-6",
+  "group": "consultas",
+  "title": "¿Preparamos ya el lote 2 de consultas?",
+  "why": "derived: Q047-Q051 están open en queries.yaml con la pregunta escrita y su fuente; no existe queries/lotes/lote-02.md. Q048 acompaña a Q047 (fuente de la población objetivo).",
+  "deps": "FC-5 (si se envían juntos).",
+  "proposal": "Lote 2 redactado hoy; no bloquea la fase 3.",
+  "alternative": "Esperar al lote 1.",
+  "gain": "Las cinco dudas que salieron de la revisión quedan listas para enviar; los plazos del INEI corren en paralelo a la fase 3.",
+  "loss": "Un documento más que revisar antes de enviar.",
+  "altImplies": "Esperar evita preguntar algo que el lote 1 quizá contesta (poco probable: los temas no se cruzan, salvo Q034 con Q051), pero retrasa meses las respuestas. Si una respuesta contradice lo implementado, se reabre la decisión afectada.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-7",
+  "group": "celdas",
+  "title": "¿Enmascaramos los conteos pequeños que quedan en el repo?",
+  "why": "La regla del repo prohíbe celdas < 10 en git. catalog_check (R4b) solo la prueba en catalog/levels; los CSV de docs/ y profiles/ no tienen regla. El escaneo de hoy encontró 31 celdas de personas entre 1 y 9 en 6 archivos; 5 no están en el remoto y 1 (profiles/ubigeo_distrito99_vs_peso.csv) sí.",
+  "deps": "FC-8 decide si además se limpia el historial.",
+  "proposal": "Máscara + regla nueva.",
+  "alternative": "Dejar y documentar el criterio.",
+  "gain": "La regla se cumple en HEAD y queda probada para lo que venga; cero ambigüedad al publicar en la fase 3.",
+  "loss": "Algo de información de diagnóstico (p. ej. 3 hijos con B3 perdido en 2015 pasa a «<10»); volver a correr 5 scripts locales.",
+  "altImplies": "Dejarlos crea una excepción a una regla dura que luego cuesta explicar al hacer público el repo. Si el supuesto falla (algún conteo sí es identificable por combinación), solo la máscara lo cubre.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-8",
+  "group": "celdas",
+  "title": "¿Reescribimos el historial antes del push?",
+  "why": "derived: origin/main está en e9fcb3b; hay 41 commits locales sin subir; d91874e y 48a400b no están en el remoto; desde d91874e hay 21 commits y la etiqueta local v0.2.1. 7 de los SHA citados en decisions.json (campo commit de apply) caen en ese tramo. El remoto es privado (gh repo view).",
+  "deps": "FC-7, FC-9.",
+  "proposal": "No reescribir; historia limpia al publicar en la fase 3.",
+  "alternative": "filter-repo ahora sobre commits no publicados.",
+  "gain": "Cero riesgo de romper referencias: los SHA de decisions.json, los registros y la etiqueta v0.2.1 siguen válidos. Una sola operación de limpieza, al publicar, que cubre también lo que ya está en el remoto.",
+  "loss": "El remoto privado de GitHub guardará esos conteos nacionales pequeños (sin geografía ni identificadores) hasta la fase 3.",
+  "altImplies": "Reescribir ahora: los conteos nunca llegan a GitHub, pero cambian 21 SHA, hay que mover v0.2.1 y reescribir 7 SHA en decisions.json (que el tracker escribe solo con la CLI); un error deja referencias rotas. Es reversible solo mientras se conserve una copia (bundle o rama de respaldo) y antes del push; después del push, deshacerlo exige force-push. No elimina lo que ya está en el remoto.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ },
+ {
+  "id": "FC-9",
+  "group": "publicar",
+  "title": "¿Subimos main y las etiquetas, y cuándo?",
+  "why": "derived: 41 commits y las etiquetas v0.2.0 y v0.2.1 solo están en local (origin/main en e9fcb3b). La CI de EMP-9 nunca corrió: r-ci.yml no está en el remoto.",
+  "deps": "FC-7, FC-8.",
+  "proposal": "Push al cierre, después de enmascarar.",
+  "alternative": "Push en la fase 3.",
+  "gain": "Respaldo remoto de toda la fase 2 (hoy solo existe en este disco); primera corrida de la CI.",
+  "loss": "Con FC-8 = propuesta, los commits con celdas pequeñas quedan en el remoto privado.",
+  "altImplies": "Esperar mantiene la fase 2 entera en un solo disco (riesgo de pérdida) y deja EMP-9 sin probar. Si la CI falla en Linux, se corrige en la fase 3 antes del primer tag.",
+  "rec": "Propuesta.",
+  "kind": "choice"
+ }
+];
+// Solicitud de aprobación (opcional): {command, confirm_text, purpose}. Solo deja registro en la colección `approvals`;
+// la puerta la abre el humano enviando `command` en el chat.
+const APPROVE = {};
+
+const state = { human: {}, agent: {}, hashes: {}, approval: null, filter: "all", db: null, user: null };
+const $ = (s, r = document) => r.querySelector(s);
+const byId = (id) => document.getElementById(id);   // ids con `.` (DOM-<dominio>) rompen un selector CSS `#…`
+// Id del documento en la base: reversible y sin `.` ni `/`; idéntico a decisions.py:doc_key/doc_id_decode.
+const docKey = (id) => String(id).replace(/~/g, "~7E").replace(/\./g, "~2E").replace(/\//g, "~2F");
+const docId = (k) => String(k).replace(/~(7E|2E|2F)/g, (m, c) => ({ "7E": "~", "2E": ".", "2F": "/" }[c]));
+const rowKey = (snap) => { const v = snap.data() || {}; return typeof v.id === "string" && v.id ? v.id : docId(snap.id); };
+const esc = (t) => String(t || "").replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+const fmtDate = (iso) => { try { return new Date(iso).toLocaleString("es-PE", { dateStyle: "medium", timeStyle: "short" }); } catch (e) { return iso; } };
+
+// Estados del eje agente (los escribe `/decisiones sync` en la colección `agent`; nombres antiguos aceptados).
+const LEGACY = { sin_leer: "pending", registrada: "ingested", aplicada: "applied" };
+const AGENT_LABEL = {
+  pending: ["warn", "Sin consumir por el agente"], ingested: ["info", "Registrada por el agente"],
+  applied: ["done", "Aplicada por el agente"], verified: ["done", "Verificada"],
+  changed: ["warn", "Cambió tras registrar: falta que el agente la relea"],
+  stale: ["warn", "Cambió tras aplicar: el agente debe rehacerla"],
+};
+
+// Hash del contenido decidido; idéntico a decisions.py:row_hash (JSON con claves ordenadas, SHA-256, 16 hex).
+async function rowHash(h) {
+  const canon = JSON.stringify({ choice: h.choice || "", comment: h.comment || "", other: h.other || "" });
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(canon));
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+// Hash del texto mostrado (título, propuesta, alternativa, por qué, ganancias, riesgos, recomendación); idéntico a
+// decisions.py:text_hash. Viaja en la fila (`text_hash`) para que `sync` detecte si el texto cambió tras decidir.
+const TEXT_KEYS = ["altImplies", "alternative", "deps", "gain", "loss", "proposal", "rec", "title", "why"];
+function textCanon(d) { const o = {}; for (const k of TEXT_KEYS) o[k] = (d && d[k]) || ""; return JSON.stringify(o); }
+async function textHash(d) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(textCanon(d)));
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+async function refreshHashes() {
+  const out = {};
+  try { for (const [id, h] of Object.entries(state.human)) if (h && h.choice) out[id] = await rowHash(h); } catch (e) { /* sin crypto: se usa la fecha */ }
+  state.hashes = out;
+}
+
+function classify(d) {
+  const h = state.human[d.id], a = state.agent[d.id];
+  const decided = !!(h && h.choice);
+  let agentStatus = a && a.status ? (LEGACY[a.status] || a.status) : (decided ? "pending" : "n/a");
+  if (decided && a && a.status && agentStatus !== "stale") {
+    const cur = state.hashes[d.id];
+    const differs = cur && a.hash ? cur !== a.hash : !!(a.synced_at && h.decided_at && new Date(h.decided_at) > new Date(a.synced_at));
+    if (differs) agentStatus = agentStatus === "applied" || agentStatus === "verified" ? "stale" : "changed";
+  }
+  return { decided, agentStatus, changed: agentStatus === "changed" || agentStatus === "stale" };
+}
+
+function badges(d) {
+  const c = classify(d), out = [];
+  out.push(c.decided ? '<span class="pill done">Decidida</span>' : '<span class="pill pend">Pendiente de ti</span>');
+  const lab = AGENT_LABEL[c.agentStatus];
+  if (lab) out.push(`<span class="pill ${lab[0]}">${lab[1]}</span>`);
+  return out.join("");
+}
+
+function agentNote(a) {
+  if (!a || !a.status) return "";
+  const st = LEGACY[a.status] || a.status;
+  const parts = [`Agente: ${esc((AGENT_LABEL[st] || [null, st])[1])}`];
+  if (a.ingested_at) parts.push("registrada " + fmtDate(a.ingested_at));
+  if (a.applied_in && a.applied_in.length) parts.push("aplicada en " + a.applied_in.map((f) => `<code>${esc(f)}</code>`).join(", "));
+  if (a.commit) parts.push(`commit <code>${esc(a.commit)}</code>`);
+  if (a.verified_by) parts.push("verificada por " + esc(a.verified_by));
+  if (a.note) parts.push(esc(a.note));
+  return `<div class="agent-note">${parts.join(" · ")}</div>`;
+}
+
+function tradeoff(d) {
+  const rows = [["Qué se gana con la propuesta", d.gain], ["Qué se pierde o se arriesga", d.loss], ["Qué implica la alternativa", d.altImplies]]
+    .filter((r) => r[1]).map((r) => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`);
+  if (d.rec) rows.push(`<div class="rec"><dt>Mi recomendación</dt><dd>${esc(d.rec)}</dd></div>`);
+  return rows.length ? `<dl class="tradeoff">${rows.join("")}</dl>` : "";
+}
+
+function cardHTML(d, emphasis) {
+  const h = state.human[d.id] || {};
+  const name = "c-" + d.id;
+  const ck = (v) => (h.choice === v ? " checked" : "");
+  return `
+  <article class="card${emphasis ? " blocking" : ""}" id="card-${esc(d.id)}" data-id="${esc(d.id)}">
+    <div class="card-head"><span class="id">${esc(d.id)}</span><h2>${esc(d.title)}</h2><div class="badges">${badges(d)}</div></div>
+    ${d.why ? `<p class="why">${esc(d.why)}</p>` : ""}
+    ${d.deps ? `<div class="deps">Dependencias: ${esc(d.deps)}</div>` : ""}
+    ${tradeoff(d)}
+    <fieldset>
+      <legend>Tu decisión</legend>
+      ${d.kind === "form" ? `
+      <input type="radio" name="${name}" value="otra" id="${name}-o" checked hidden>
+      <label class="opt" for="${name}-ot"><span><span class="tag">Dato que te pido</span>${esc(d.proposal)}</span></label>
+      <textarea id="${name}-ot" aria-label="Respuesta a ${esc(d.id)}" placeholder="Escribe aquí el dato (texto libre)">${esc(h.other)}</textarea>` : `
+      <label class="opt"><input type="radio" name="${name}" value="propuesta" id="${name}-p"${ck("propuesta")}><span><span class="tag">Propuesta del analista</span>${esc(d.proposal)}</span></label>
+      <label class="opt"><input type="radio" name="${name}" value="alternativa" id="${name}-a"${ck("alternativa")}><span><span class="tag">Alternativa</span>${esc(d.alternative)}</span></label>
+      <label class="opt"><input type="radio" name="${name}" value="otra" id="${name}-o"${ck("otra")}><span><span class="tag">Otra</span>
+        <input type="text" id="${name}-ot" placeholder="Describe tu opción" value="${esc(h.other)}"></span></label>`}
+    </fieldset>
+    <textarea id="${name}-cm" aria-label="Comentario sobre ${esc(d.id)}" placeholder="Comentario (opcional)">${esc(h.comment)}</textarea>
+    <div class="row"><button type="button" class="save" data-save="${esc(d.id)}">Guardar decisión</button>
+      <span class="status" id="${name}-st">${h.decided_at ? "Guardada " + fmtDate(h.decided_at) : ""}</span></div>
+    ${agentNote(state.agent[d.id])}
+  </article>`;
+}
+
+function visible(d) {
+  const c = classify(d);
+  switch (state.filter) {
+    case "pending": return !c.decided;
+    case "unconsumed": return c.decided && c.agentStatus === "pending";
+    case "changed": return c.changed;
+    case "applied": return c.agentStatus === "applied" || c.agentStatus === "verified";
+    default: return true;
+  }
+}
+
+function render() {
+  const keepFocus = document.activeElement && document.activeElement.id;
+  const keys = new Set(GROUPS.map((g) => g.key));
+  const groups = GROUPS.concat(DECISIONS.some((d) => !keys.has(d.group)) ? [{ key: "__other", title: "Otras decisiones" }] : []);
+  $("#groups").innerHTML = groups.map((g) => {
+    const items = DECISIONS.filter((d) => (g.key === "__other" ? !keys.has(d.group) : d.group === g.key) && visible(d));
+    return `<section class="group"><h2>${esc(g.title)}</h2>${g.note ? `<p>${esc(g.note)}</p>` : ""}
+      <div class="group">${items.map((d) => cardHTML(d, g.emphasis)).join("") || '<p class="status">Nada en este filtro.</p>'}</div></section>`;
+  }).join("");
+  let decided = 0, unread = 0, changed = 0, applied = 0, verified = 0;
+  for (const d of DECISIONS) {
+    const c = classify(d);
+    if (c.decided) decided++;
+    if (c.decided && c.agentStatus === "pending") unread++;
+    if (c.changed) changed++;
+    if (c.agentStatus === "applied" || c.agentStatus === "verified") applied++;
+    if (c.agentStatus === "verified") verified++;
+  }
+  $("#s-total").textContent = DECISIONS.length; $("#s-decided").textContent = decided;
+  $("#s-pending").textContent = DECISIONS.length - decided; $("#s-unread").textContent = unread;
+  $("#s-stale").textContent = changed; $("#s-applied").textContent = applied; $("#s-verified").textContent = verified;
+  const g = state.human["_general"]; if (g && document.activeElement !== $("#gen-text")) $("#gen-text").value = g.comment || "";
+  if (keepFocus && document.getElementById(keepFocus)) document.getElementById(keepFocus).focus();
+  for (const b of document.querySelectorAll("[data-save]")) b.disabled = !state.db;
+  $("#gen-save").disabled = !state.db;
+  renderApproval(decided);
+  renderBulk();
+}
+
+// ---- aceptar en bloque la propuesta del analista (pedido de Percy, 2026-12-08), con el doble chequeo de F1-12
+const BULK_COMMENT = "Aceptada en bloque (Aceptar todas las propuestas abiertas)";
+let bulkIds = [], bulkBusy = false;   // lista congelada al abrir el panel: se guarda exactamente lo que se revisó
+const bulkOpen = () => DECISIONS.filter((d) => d.kind !== "form" && !(state.human[d.id] && state.human[d.id].choice));
+const bulkConfirmText = (n) => `ACEPTO ${n}`;
+function renderBulk() {
+  const n = bulkOpen().length;
+  if (!$("#bulk-panel").hidden && !bulkBusy) {   // si otra pestaña decidió alguna mientras tanto, el resumen ya no vale
+    const still = new Set(bulkOpen().map((d) => d.id));
+    if (bulkIds.some((id) => !still.has(id))) { $("#bulk-panel").hidden = true; $("#bulk-state").textContent = "Cambió la lista de abiertas; vuelve a abrir el resumen."; }
+  }
+  // el estado del botón se calcula después de invalidar el resumen, para que se pueda volver a abrir enseguida
+  $("#bulk-start").disabled = !state.db || n === 0 || bulkBusy || !$("#bulk-panel").hidden;
+  $("#bulk-why").textContent = n
+    ? `${n} decisiones de elección siguen abiertas. Este botón elige en todas la propuesta del analista.`
+    : "No hay decisiones de elección abiertas.";
+}
+function openBulk() {
+  const items = bulkOpen(); bulkIds = items.map((d) => d.id);
+  if (!bulkIds.length) return;
+  $("#bulk-summary").innerHTML = items.map((d) => `<li><b>${esc(d.id)}</b> ${esc(d.title)}: <i>${esc(d.proposal)}</i></li>`).join("");
+  $("#bulk-check-label").textContent = `Revisé las ${bulkIds.length} propuestas y las acepto todas como mi decisión.`;
+  $("#bulk-type-label").innerHTML = `Escribe <code>${esc(bulkConfirmText(bulkIds.length))}</code> para confirmar:`;
+  $("#bulk-check").checked = false; $("#bulk-type").value = ""; $("#bulk-confirm").disabled = true; $("#bulk-state").textContent = "";
+  $("#bulk-panel").hidden = false; renderBulk(); $("#bulk-check").focus();
+}
+function gateBulk() { $("#bulk-confirm").disabled = bulkBusy || !($("#bulk-check").checked && $("#bulk-type").value.trim() === bulkConfirmText(bulkIds.length)); }
+async function confirmBulk() {
+  if (!state.db || bulkBusy) return;
+  bulkBusy = true; $("#bulk-confirm").disabled = true;
+  let uid = null; try { if (state.user) uid = await state.user.id(); } catch (e) {}
+  const failed = []; let ok = 0;
+  for (const id of bulkIds) {
+    const d = DECISIONS.find((x) => x.id === id);
+    if (!d || (state.human[id] && state.human[id].choice)) continue;   // decidida entre tanto: no se pisa
+    const cm = byId("c-" + id + "-cm");
+    const body = { id, choice: "propuesta", other: "", comment: (cm && cm.value.trim()) || BULK_COMMENT,
+      decided_at: new Date().toISOString(), bulk: true };
+    try { body.text_hash = await textHash(d); } catch (e) {}
+    if (uid) body.decided_by = uid;
+    $("#bulk-state").textContent = `Guardando ${ok + failed.length + 1} de ${bulkIds.length}…`;
+    try { await state.db.collection("decisions").doc(docKey(id)).set(body); ok++; } catch (e) { failed.push(id); }
+  }
+  bulkBusy = false; $("#bulk-panel").hidden = true;
+  const st = $("#bulk-state");
+  st.classList.toggle("warn", failed.length > 0);
+  st.textContent = failed.length ? `Guardadas ${ok}; fallaron ${failed.join(", ")}. Vuelve a intentarlo.` : `Guardadas ${ok} decisiones con la propuesta del analista.`;
+  render();
+}
+$("#bulk-start").addEventListener("click", openBulk);
+$("#bulk-cancel").addEventListener("click", () => { $("#bulk-panel").hidden = true; renderBulk(); });
+$("#bulk-check").addEventListener("change", gateBulk);
+$("#bulk-type").addEventListener("input", gateBulk);
+$("#bulk-confirm").addEventListener("click", confirmBulk);
+
+// ---- solicitud de aprobación con doble chequeo (no abre la puerta: deja registro y el comando para el chat)
+function approvalReady(decided) {
+  const changed = DECISIONS.filter((d) => classify(d).changed).map((d) => d.id);
+  return { ok: decided === DECISIONS.length && changed.length === 0, changed };
+}
+function renderApproval(decided) {
+  if (!APPROVE.command) return;
+  const ap = state.approval, r = approvalReady(decided), done = !!(ap && ap.status === "solicitada");
+  $("#ap-start").disabled = !state.db || !r.ok || done;
+  const st = $("#ap-state");
+  st.classList.remove("warn");
+  st.textContent = !r.ok
+    ? (decided < DECISIONS.length ? `Faltan ${DECISIONS.length - decided} decisiones.` : `Cambiadas tras registrar: ${r.changed.join(", ")}.`)
+    : (done ? "" : "Listo para aprobar.");
+  $("#ap-done").hidden = !done;
+  if (done) {
+    $("#ap-panel").hidden = true; $("#ap-when").textContent = ap.requested_at ? fmtDate(ap.requested_at) : "";
+    const after = DECISIONS.filter((d) => { const h = state.human[d.id]; return h && h.decided_at && ap.requested_at && new Date(h.decided_at) > new Date(ap.requested_at); }).map((d) => d.id);
+    if (after.length) { st.textContent = `Atención: cambiaste ${after.join(", ")} después de solicitar la aprobación. Retira la solicitud y vuelve a aprobar.`; st.classList.add("warn"); }
+  }
+}
+function openApproval() {
+  $("#ap-summary").innerHTML = DECISIONS.map((d) => {
+    const h = state.human[d.id] || {};
+    const what = h.choice === "otra" ? `otra: ${esc(h.other)}` : esc(h.choice || "sin decidir");
+    return `<li><b>${esc(d.id)}</b> ${esc(d.title)}: ${what}${h.comment ? ` · “${esc(h.comment)}”` : ""}</li>`;
+  }).join("");
+  $("#ap-check").checked = false; $("#ap-type").value = ""; $("#ap-confirm").disabled = true;
+  $("#ap-panel").hidden = false; $("#ap-check").focus();
+}
+function gateConfirm() { $("#ap-confirm").disabled = !($("#ap-check").checked && $("#ap-type").value.trim() === APPROVE.confirm_text); }
+async function confirmApproval() {
+  if (!state.db) return;
+  const snapshot = {};
+  for (const d of DECISIONS) { const h = state.human[d.id] || {}; snapshot[d.id] = { choice: h.choice || "", other: h.other || "", decided_at: h.decided_at || "" }; }
+  const body = { gate: GATE, status: "solicitada", requested_at: new Date().toISOString(), decisions_snapshot: snapshot,
+    confirm_text: APPROVE.confirm_text, note: `Solicitud desde el artefacto; la puerta se abre solo con ${APPROVE.command} en el chat.` };
+  try { if (state.user) body.requested_by = await state.user.id(); } catch (e) {}
+  $("#ap-confirm").disabled = true; $("#ap-state").textContent = "Guardando…";
+  try { await state.db.collection("approvals").doc(GATE).set(body); }
+  catch (e) { $("#ap-state").textContent = "No se pudo guardar la solicitud; inténtalo de nuevo."; gateConfirm(); }
+}
+async function withdrawApproval() {
+  if (!state.db) return;
+  try { await state.db.collection("approvals").doc(GATE).set({ gate: GATE, status: "retirada", withdrawn_at: new Date().toISOString() }); }
+  catch (e) { $("#ap-state").textContent = "No se pudo retirar la solicitud."; }
+}
+async function copyCmd() {
+  try { await navigator.clipboard.writeText(APPROVE.command); $("#ap-copy").textContent = "Copiado"; }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($("#ap-cmd")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $("#ap-copy").textContent = "Selecciona y copia"; }
+}
+if (APPROVE.command) {
+  $("#approve").hidden = false;
+  $("#ap-why").textContent = `Se activa cuando las ${DECISIONS.length} decisiones estén tomadas y ninguna haya cambiado después de que el agente la registró.`;
+  $("#ap-check-label").textContent = `Revisé las ${DECISIONS.length} decisiones y mis comentarios, y quiero ${APPROVE.purpose || "aprobar " + GATE}.`;
+  $("#ap-type-label").innerHTML = `Escribe <code>${esc(APPROVE.confirm_text)}</code> para confirmar:`;
+  $("#ap-cmd").textContent = APPROVE.command;
+  $("#ap-start").addEventListener("click", openApproval);
+  $("#ap-cancel").addEventListener("click", () => { $("#ap-panel").hidden = true; });
+  $("#ap-check").addEventListener("change", gateConfirm);
+  $("#ap-type").addEventListener("input", gateConfirm);
+  $("#ap-confirm").addEventListener("click", confirmApproval);
+  $("#ap-withdraw").addEventListener("click", withdrawApproval);
+  $("#ap-copy").addEventListener("click", copyCmd);
+}
+
+function banner(msg, err) { const b = $("#banner"); b.textContent = msg; b.className = "banner" + (err ? " err" : ""); b.hidden = !msg; }
+
+async function save(id) {
+  if (!state.db) return;
+  const name = "c-" + id;
+  const choice = (Array.from(document.getElementsByName(name)).find((x) => x.checked) || {}).value || "";
+  const st = byId(name + "-st");
+  if (!choice) { st.textContent = "Elige una opción antes de guardar."; return; }
+  const body = { id, choice, other: choice === "otra" ? byId(name + "-ot").value.trim() : "",
+    comment: byId(name + "-cm").value.trim(), decided_at: new Date().toISOString() };
+  try { body.text_hash = await textHash(DECISIONS.find((x) => x.id === id)); } catch (e) { /* sin crypto: sync compara con el repo */ }
+  try { if (state.user) body.decided_by = await state.user.id(); } catch (e) {}
+  st.textContent = "Guardando…";
+  try { await state.db.collection("decisions").doc(docKey(id)).set(body); st.textContent = "Guardada"; }
+  catch (e) { st.textContent = "No se pudo guardar: " + (e && e.message ? e.message : "error") + ". Tu texto sigue en el formulario."; }
+}
+
+async function saveGeneral() {
+  if (!state.db) return;
+  const st = $("#gen-status"); st.textContent = "Guardando…";
+  const body = { id: "_general", comment: $("#gen-text").value.trim(), decided_at: new Date().toISOString() };
+  try { if (state.user) body.decided_by = await state.user.id(); } catch (e) {}
+  try { await state.db.collection("decisions").doc("_general").set(body); st.textContent = "Guardado"; }
+  catch (e) { st.textContent = "No se pudo guardar. Tu texto sigue en el cuadro."; }
+}
+
+document.addEventListener("click", (ev) => {
+  const s = ev.target.closest("[data-save]"); if (s) { save(s.dataset.save); return; }
+  const f = ev.target.closest("[data-f]");
+  if (f) { state.filter = f.dataset.f; for (const b of document.querySelectorAll("[data-f]")) b.setAttribute("aria-pressed", String(b === f)); render(); }
+});
+$("#gen-save").addEventListener("click", saveGeneral);
+
+render();
+
+(async () => {
+  if (!window.claude || !window.claude.use) { banner("Abre esta página en claude.ai para guardar tus decisiones."); return; }
+  const timer = setTimeout(() => banner("La base de datos tarda en responder; puedes leer las propuestas mientras tanto."), 10000);
+  const db = await window.claude.use("db");
+  try { state.user = await window.claude.use("user"); } catch (e) { state.user = null; }
+  if (!db) { clearTimeout(timer); banner("No hay acceso para guardar en esta vista (inicia sesión en claude.ai). Puedes leer las propuestas.", true); return; }
+  state.db = db; render();
+  db.collection("decisions").onSnapshot((snap) => {
+    clearTimeout(timer); banner("");
+    state.human = {}; for (const d of snap.docs) state.human[rowKey(d)] = d.data() || {};
+    render(); refreshHashes().then(render);
+  }, () => banner("Se perdió la conexión con la base de datos; recarga la página.", true));
+  db.collection("agent").onSnapshot((snap) => {
+    state.agent = {}; for (const d of snap.docs) state.agent[rowKey(d)] = d.data() || {}; render();
+  }, () => {});
+  if (APPROVE.command) db.collection("approvals").doc(GATE).onSnapshot((snap) => {
+    state.approval = snap.exists ? snap.data() : null; render();
+  }, () => {});
+})();
+</script>

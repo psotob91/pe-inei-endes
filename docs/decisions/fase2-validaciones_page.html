@@ -1,0 +1,448 @@
+<title>Validaciones ENDES (fase 2)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Plantilla genérica de /decisiones (instanciada por `decisions.py page --gate <G>`; no editar la instancia a mano:
+   los textos viven en decisions.json → gates.<G>.page y decisions[].display).
+   Layout: una columna de trabajo; resumen del tracker arriba, filtros, y tarjetas agrupadas según gates.<G>.page.groups. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --ink: #1d2421; --muted: #5d6b65; --line: #d9dfdb;
+  --accent: #1f6f5c; --accent-soft: #e2f0eb;
+  --pend: #9a5b00; --pend-soft: #fbefd9; --done: #1f6f5c; --done-soft: #e2f0eb;
+  --warn: #a3332b; --warn-soft: #f8e3e1; --info: #2f5b8f; --info-soft: #e3ecf6;
+  --f-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a201d; --ink: #e6ebe8; --muted: #9aa8a1; --line: #2c3531;
+  --accent: #6cc3a9; --accent-soft: #1d3a32;
+  --pend: #f0b45a; --pend-soft: #3a2c14; --done: #6cc3a9; --done-soft: #1d3a32;
+  --warn: #f08a80; --warn-soft: #3d1f1c; --info: #8fb6e6; --info-soft: #1d2a3b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a201d; --ink: #e6ebe8; --muted: #9aa8a1; --line: #2c3531;
+  --accent: #6cc3a9; --accent-soft: #1d3a32;
+  --pend: #f0b45a; --pend-soft: #3a2c14; --done: #6cc3a9; --done-soft: #1d3a32;
+  --warn: #f08a80; --warn-soft: #3d1f1c; --info: #8fb6e6; --info-soft: #1d2a3b; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+h1 { font-size: 1.6rem; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h2 { font-size: 1.05rem; margin: 0; text-wrap: balance; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.lede { color: var(--muted); max-width: 68ch; margin: 6px 0 0; }
+.lede code, .howto code { font-family: var(--f-mono); font-size: 0.9em; }
+.tracker { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 2px; }
+.stat b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 0.85rem; }
+.stat .inline-n { font-size: inherit; color: var(--ink); }
+.stat.alert b { color: var(--warn); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { font: inherit; font-size: 0.85rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.legend { margin: 0; font-size: 0.85rem; color: var(--muted); max-width: 76ch; }
+.legend b { color: var(--ink); font-weight: 600; }
+.group { display: grid; gap: 12px; }
+.group > p { margin: 0; color: var(--muted); font-size: 0.9rem; max-width: 72ch; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 12px; }
+.card.blocking { border-left: 4px solid var(--warn); }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.card-head .id { font-family: var(--f-mono); font-weight: 600; color: var(--accent); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+.pill { font-size: 0.75rem; border-radius: 999px; padding: 2px 9px; font-weight: 600; white-space: nowrap; }
+.pill.pend { background: var(--pend-soft); color: var(--pend); }
+.pill.done { background: var(--done-soft); color: var(--done); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.info { background: var(--info-soft); color: var(--info); }
+.why { margin: 0; color: var(--muted); font-size: 0.9rem; max-width: 76ch; }
+.deps { font-size: 0.82rem; color: var(--muted); }
+.tradeoff { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.tradeoff > div { background: var(--bg); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+.tradeoff dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.tradeoff dd { margin: 0; font-size: 0.9rem; max-width: 70ch; }
+.tradeoff .rec { grid-column: 1 / -1; background: var(--accent-soft); }
+.tradeoff .rec dt { color: var(--accent); }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+legend { font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+.opt { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; border: 1px solid var(--line);
+  border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.opt input { margin-top: 4px; accent-color: var(--accent); }
+.opt .tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); display: block; }
+textarea, input[type="text"] { font: inherit; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 8px;
+  padding: 8px 10px; background: var(--bg); color: var(--ink); }
+textarea { min-height: 64px; resize: vertical; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.save { font: inherit; font-weight: 600; background: var(--accent); color: var(--surface); border: 0; border-radius: 8px; padding: 8px 16px; cursor: pointer; }
+.save:disabled { opacity: 0.5; cursor: default; }
+.status { font-size: 0.85rem; color: var(--muted); }
+.agent-note { font-size: 0.85rem; background: var(--bg); border-radius: 8px; padding: 8px 10px; color: var(--muted); overflow-wrap: anywhere; }
+.agent-note code { font-family: var(--f-mono); font-size: 0.85em; }
+.approve { border: 2px solid var(--accent); }
+.ap-summary { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; font-size: 0.88rem; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.9rem; }
+.check input { margin-top: 4px; accent-color: var(--accent); }
+.ghost { font: inherit; font-size: 0.9rem; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.cmd { font-family: var(--f-mono); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; user-select: all; }
+.status.warn { color: var(--warn); }
+.banner { border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; background: var(--info-soft); color: var(--info); }
+.banner.err { background: var(--warn-soft); color: var(--warn); }
+.howto { font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Fase 2 (sembrada en la fase 1, sesión D) · pe-inei-endes · 2026-12-08</div>
+    <h1>¿Con qué validamos los microdatos en la fase 2?</h1>
+    <p class="lede"><p>Pregunta de Percy en el chat (2026-12-08): «¿usaremos pointblank? ¿cuándo?». Se siembra ahora para decidirla antes de la fase 2; no cambia <code>scripts/catalog_check.R</code> (metadatos de la fase 1).</p></p>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="tracker" aria-label="Estado de las decisiones">
+    <div class="stat"><b id="s-total">0</b><span>decisiones en fase2-validaciones</span></div>
+    <div class="stat"><b id="s-decided">0</b><span>decididas por ti</span></div>
+    <div class="stat alert"><b id="s-pending">0</b><span>pendientes de ti</span></div>
+    <div class="stat"><b id="s-unread">0</b><span>decididas sin consumir por el agente</span></div>
+    <div class="stat alert"><b id="s-stale">0</b><span>cambiadas después de registrar o aplicar</span></div>
+    <div class="stat"><b id="s-applied">0</b><span>aplicadas · <b id="s-verified" class="inline-n">0</b> verificadas</span></div>
+  </section>
+
+  <nav class="filters" aria-label="Filtrar decisiones">
+    <button type="button" data-f="all" aria-pressed="true">Todas</button>
+    <button type="button" data-f="pending" aria-pressed="false">Pendientes de ti</button>
+    <button type="button" data-f="unconsumed" aria-pressed="false">Sin consumir</button>
+    <button type="button" data-f="changed" aria-pressed="false">Cambiadas</button>
+    <button type="button" data-f="applied" aria-pressed="false">Aplicadas o verificadas</button>
+  </nav>
+  <p class="legend">Estados del agente: <b>sin consumir</b> (guardaste y aún no lo leyó) → <b>registrada</b> (copiada literal al repo)
+    → <b>aplicada</b> (cambio hecho en el plan, la configuración o el código, con commit) → <b>verificada</b> (un gate o una prueba lo comprobó).
+    Si cambias una decisión ya registrada, la tarjeta lo marca y el agente la vuelve a leer; si ya estaba aplicada, la rehace.</p>
+
+  <div id="groups" class="group"></div>
+
+  <section class="card" aria-labelledby="gen-h">
+    <h2 id="gen-h">Comentario general sobre fase2-validaciones</h2>
+    <textarea id="gen-text" aria-label="Comentario general"></textarea>
+    <div class="row"><button type="button" class="save" id="gen-save">Guardar comentario</button><span class="status" id="gen-status"></span></div>
+  </section>
+
+  <section class="card approve" aria-labelledby="ap-h" id="approve" hidden>
+    <h2 id="ap-h">Aprobar fase2-validaciones</h2>
+    <p class="why" id="ap-why"></p>
+    <div class="row"><button type="button" class="save" id="ap-start" disabled>Aprobar fase2-validaciones…</button><span class="status" id="ap-state"></span></div>
+    <div id="ap-panel" hidden>
+      <p class="why"><b>Doble chequeo.</b> Revisa el resumen. Al confirmar se guarda tu solicitud de aprobación con fecha y
+        aparece el comando para el chat; la puerta solo se abre cuando lo envías allí.</p>
+      <ol id="ap-summary" class="ap-summary"></ol>
+      <label class="check"><input type="checkbox" id="ap-check"> <span id="ap-check-label"></span></label>
+      <label for="ap-type" class="why" id="ap-type-label"></label>
+      <input type="text" id="ap-type" autocomplete="off" spellcheck="false">
+      <div class="row"><button type="button" class="save" id="ap-confirm" disabled>Confirmar aprobación</button>
+        <button type="button" class="ghost" id="ap-cancel">Cancelar</button></div>
+    </div>
+    <div id="ap-done" hidden>
+      <p class="why">Solicitud guardada <span id="ap-when"></span>. Último paso: envía este comando en el chat de Claude Code.</p>
+      <div class="row"><code class="cmd" id="ap-cmd"></code><button type="button" class="ghost" id="ap-copy">Copiar comando</button>
+        <button type="button" class="ghost" id="ap-withdraw">Retirar solicitud</button></div>
+    </div>
+  </section>
+
+  <p class="howto"></p>
+</div>
+
+<script>
+const GATE = "fase2-validaciones";
+const GROUPS = [
+ {
+  "key": "herramienta",
+  "title": "Herramienta y momento",
+  "emphasis": true
+ }
+];
+const DECISIONS = [
+ {
+  "id": "F2-1",
+  "group": "herramienta",
+  "title": "¿pointblank para validar los microdatos en la fase 2?",
+  "why": "[V] La fase 1 validó metadatos (catalog_check.R, reglas R1-R20), no microdatos. La fase 2 construye indicadores desde las bases crudas: ahí hacen falta reglas por variable (rangos, códigos válidos según el diccionario del año, saltos del cuestionario, llaves únicas, pesos > 0) que se repitan año a año. [C: memoria del modelo] pointblank (rstudio/pointblank) ofrece agentes de validación con umbrales, reglas en YAML, informes HTML y un «multiagent» para comparar corridas; no está auditado ni instalado aquí. [V] Q011 sigue abierta: mostrar las filas que fallan equivale a redistribuir registros individuales, que LEGAL.md y CLAUDE.md prohíben publicar.",
+  "deps": "Ninguna decisión previa. Antes de usarlo: P12b de pointblank (docs/audit/) y Q011 resuelta para cualquier salida pública.",
+  "proposal": "pointblank en la fase 2, local. Reglas YAML por indicador junto a su spec.yaml; cada regla cita la página del cuestionario o del diccionario del año. Umbrales: warn (se anota y sigue) y fail (detiene el indicador). Las dudas de definición van a queries.yaml, no al código. P12b y prueba con data.table antes de escribir la primera regla. Informes HTML solo en local (vault o carpeta ignorada por git), porque pueden traer filas. Tablero público en la fase 3, integrado al de cobertura, solo con conteos agregados y después de Q011.",
+  "alternative": "(a) validate (CBS, paquete de estadística oficial): más liviano, reglas en YAML nativas, sintaxis declarativa; informes menos pulidos y sin comparación entre corridas incorporada. (b) Chequeos propios en data.table (como catalog_check.R): cero dependencias y control total; hay que construir informes, umbrales y la comparación entre años.",
+  "gain": "Informes legibles por regla y por año, umbrales explícitos (no todo error detiene), comparación entre corridas (útil cuando el INEI republica o cambia códigos en 2020), y reglas separadas del código, que se revisan como documento.",
+  "loss": "Dependencias más pesadas (pointblank arrastra varios paquetes) [C: memoria del modelo, no medido]; una curva de aprendizaje; los informes HTML pueden incrustar filas individuales y obligan a cuidar dónde se guardan. Si el P12b sale mal (licencia, red, mantenimiento), hay que cambiar de herramienta con las reglas ya escritas.",
+  "altImplies": "validate: menos riesgo de dependencias y la misma idea de reglas en YAML; se pierde el informe y la comparación entre años, que habría que armar a mano. data.table propio: coherente con catalog_check.R y sin auditoría de terceros, pero cada informe y umbral es código nuestro que también hay que probar; el riesgo es que las reglas queden enterradas en scripts y no se revisen. En los tres casos la regla de no publicar filas sigue igual.",
+  "rec": "pointblank, condicionado a un P12b favorable y a la prueba con data.table; si el P12b falla, validate (las reglas YAML se traducen casi una a una). Momento: inicio de la fase 2, antes del primer indicador; tablero público en la fase 3 tras Q011.",
+  "kind": "choice"
+ }
+];
+// Solicitud de aprobación (opcional): {command, confirm_text, purpose}. Solo deja registro en la colección `approvals`;
+// la puerta la abre el humano enviando `command` en el chat.
+const APPROVE = {};
+
+const state = { human: {}, agent: {}, hashes: {}, approval: null, filter: "all", db: null, user: null };
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (t) => String(t || "").replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+const fmtDate = (iso) => { try { return new Date(iso).toLocaleString("es-PE", { dateStyle: "medium", timeStyle: "short" }); } catch (e) { return iso; } };
+
+// Estados del eje agente (los escribe `/decisiones sync` en la colección `agent`; nombres antiguos aceptados).
+const LEGACY = { sin_leer: "pending", registrada: "ingested", aplicada: "applied" };
+const AGENT_LABEL = {
+  pending: ["warn", "Sin consumir por el agente"], ingested: ["info", "Registrada por el agente"],
+  applied: ["done", "Aplicada por el agente"], verified: ["done", "Verificada"],
+  changed: ["warn", "Cambió tras registrar: falta que el agente la relea"],
+  stale: ["warn", "Cambió tras aplicar: el agente debe rehacerla"],
+};
+
+// Hash del contenido decidido; idéntico a decisions.py:row_hash (JSON con claves ordenadas, SHA-256, 16 hex).
+async function rowHash(h) {
+  const canon = JSON.stringify({ choice: h.choice || "", comment: h.comment || "", other: h.other || "" });
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(canon));
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+// Hash del texto mostrado (título, propuesta, alternativa, por qué, ganancias, riesgos, recomendación); idéntico a
+// decisions.py:text_hash. Viaja en la fila (`text_hash`) para que `sync` detecte si el texto cambió tras decidir.
+const TEXT_KEYS = ["altImplies", "alternative", "deps", "gain", "loss", "proposal", "rec", "title", "why"];
+function textCanon(d) { const o = {}; for (const k of TEXT_KEYS) o[k] = (d && d[k]) || ""; return JSON.stringify(o); }
+async function textHash(d) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(textCanon(d)));
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+async function refreshHashes() {
+  const out = {};
+  try { for (const [id, h] of Object.entries(state.human)) if (h && h.choice) out[id] = await rowHash(h); } catch (e) { /* sin crypto: se usa la fecha */ }
+  state.hashes = out;
+}
+
+function classify(d) {
+  const h = state.human[d.id], a = state.agent[d.id];
+  const decided = !!(h && h.choice);
+  let agentStatus = a && a.status ? (LEGACY[a.status] || a.status) : (decided ? "pending" : "n/a");
+  if (decided && a && a.status && agentStatus !== "stale") {
+    const cur = state.hashes[d.id];
+    const differs = cur && a.hash ? cur !== a.hash : !!(a.synced_at && h.decided_at && new Date(h.decided_at) > new Date(a.synced_at));
+    if (differs) agentStatus = agentStatus === "applied" || agentStatus === "verified" ? "stale" : "changed";
+  }
+  return { decided, agentStatus, changed: agentStatus === "changed" || agentStatus === "stale" };
+}
+
+function badges(d) {
+  const c = classify(d), out = [];
+  out.push(c.decided ? '<span class="pill done">Decidida</span>' : '<span class="pill pend">Pendiente de ti</span>');
+  const lab = AGENT_LABEL[c.agentStatus];
+  if (lab) out.push(`<span class="pill ${lab[0]}">${lab[1]}</span>`);
+  return out.join("");
+}
+
+function agentNote(a) {
+  if (!a || !a.status) return "";
+  const st = LEGACY[a.status] || a.status;
+  const parts = [`Agente: ${esc((AGENT_LABEL[st] || [null, st])[1])}`];
+  if (a.ingested_at) parts.push("registrada " + fmtDate(a.ingested_at));
+  if (a.applied_in && a.applied_in.length) parts.push("aplicada en " + a.applied_in.map((f) => `<code>${esc(f)}</code>`).join(", "));
+  if (a.commit) parts.push(`commit <code>${esc(a.commit)}</code>`);
+  if (a.verified_by) parts.push("verificada por " + esc(a.verified_by));
+  if (a.note) parts.push(esc(a.note));
+  return `<div class="agent-note">${parts.join(" · ")}</div>`;
+}
+
+function tradeoff(d) {
+  const rows = [["Qué se gana con la propuesta", d.gain], ["Qué se pierde o se arriesga", d.loss], ["Qué implica la alternativa", d.altImplies]]
+    .filter((r) => r[1]).map((r) => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`);
+  if (d.rec) rows.push(`<div class="rec"><dt>Mi recomendación</dt><dd>${esc(d.rec)}</dd></div>`);
+  return rows.length ? `<dl class="tradeoff">${rows.join("")}</dl>` : "";
+}
+
+function cardHTML(d, emphasis) {
+  const h = state.human[d.id] || {};
+  const name = "c-" + d.id;
+  const ck = (v) => (h.choice === v ? " checked" : "");
+  return `
+  <article class="card${emphasis ? " blocking" : ""}" id="card-${d.id}" data-id="${d.id}">
+    <div class="card-head"><span class="id">${esc(d.id)}</span><h2>${esc(d.title)}</h2><div class="badges">${badges(d)}</div></div>
+    ${d.why ? `<p class="why">${esc(d.why)}</p>` : ""}
+    ${d.deps ? `<div class="deps">Dependencias: ${esc(d.deps)}</div>` : ""}
+    ${tradeoff(d)}
+    <fieldset>
+      <legend>Tu decisión</legend>
+      ${d.kind === "form" ? `
+      <input type="radio" name="${name}" value="otra" id="${name}-o" checked hidden>
+      <label class="opt" for="${name}-ot"><span><span class="tag">Dato que te pido</span>${esc(d.proposal)}</span></label>
+      <textarea id="${name}-ot" aria-label="Respuesta a ${esc(d.id)}" placeholder="Escribe aquí el dato (texto libre)">${esc(h.other)}</textarea>` : `
+      <label class="opt"><input type="radio" name="${name}" value="propuesta" id="${name}-p"${ck("propuesta")}><span><span class="tag">Propuesta del analista</span>${esc(d.proposal)}</span></label>
+      <label class="opt"><input type="radio" name="${name}" value="alternativa" id="${name}-a"${ck("alternativa")}><span><span class="tag">Alternativa</span>${esc(d.alternative)}</span></label>
+      <label class="opt"><input type="radio" name="${name}" value="otra" id="${name}-o"${ck("otra")}><span><span class="tag">Otra</span>
+        <input type="text" id="${name}-ot" placeholder="Describe tu opción" value="${esc(h.other)}"></span></label>`}
+    </fieldset>
+    <textarea id="${name}-cm" aria-label="Comentario sobre ${esc(d.id)}" placeholder="Comentario (opcional)">${esc(h.comment)}</textarea>
+    <div class="row"><button type="button" class="save" data-save="${esc(d.id)}">Guardar decisión</button>
+      <span class="status" id="${name}-st">${h.decided_at ? "Guardada " + fmtDate(h.decided_at) : ""}</span></div>
+    ${agentNote(state.agent[d.id])}
+  </article>`;
+}
+
+function visible(d) {
+  const c = classify(d);
+  switch (state.filter) {
+    case "pending": return !c.decided;
+    case "unconsumed": return c.decided && c.agentStatus === "pending";
+    case "changed": return c.changed;
+    case "applied": return c.agentStatus === "applied" || c.agentStatus === "verified";
+    default: return true;
+  }
+}
+
+function render() {
+  const keepFocus = document.activeElement && document.activeElement.id;
+  const keys = new Set(GROUPS.map((g) => g.key));
+  const groups = GROUPS.concat(DECISIONS.some((d) => !keys.has(d.group)) ? [{ key: "__other", title: "Otras decisiones" }] : []);
+  $("#groups").innerHTML = groups.map((g) => {
+    const items = DECISIONS.filter((d) => (g.key === "__other" ? !keys.has(d.group) : d.group === g.key) && visible(d));
+    return `<section class="group"><h2>${esc(g.title)}</h2>${g.note ? `<p>${esc(g.note)}</p>` : ""}
+      <div class="group">${items.map((d) => cardHTML(d, g.emphasis)).join("") || '<p class="status">Nada en este filtro.</p>'}</div></section>`;
+  }).join("");
+  let decided = 0, unread = 0, changed = 0, applied = 0, verified = 0;
+  for (const d of DECISIONS) {
+    const c = classify(d);
+    if (c.decided) decided++;
+    if (c.decided && c.agentStatus === "pending") unread++;
+    if (c.changed) changed++;
+    if (c.agentStatus === "applied" || c.agentStatus === "verified") applied++;
+    if (c.agentStatus === "verified") verified++;
+  }
+  $("#s-total").textContent = DECISIONS.length; $("#s-decided").textContent = decided;
+  $("#s-pending").textContent = DECISIONS.length - decided; $("#s-unread").textContent = unread;
+  $("#s-stale").textContent = changed; $("#s-applied").textContent = applied; $("#s-verified").textContent = verified;
+  const g = state.human["_general"]; if (g && document.activeElement !== $("#gen-text")) $("#gen-text").value = g.comment || "";
+  if (keepFocus && document.getElementById(keepFocus)) document.getElementById(keepFocus).focus();
+  for (const b of document.querySelectorAll("[data-save]")) b.disabled = !state.db;
+  $("#gen-save").disabled = !state.db;
+  renderApproval(decided);
+}
+
+// ---- solicitud de aprobación con doble chequeo (no abre la puerta: deja registro y el comando para el chat)
+function approvalReady(decided) {
+  const changed = DECISIONS.filter((d) => classify(d).changed).map((d) => d.id);
+  return { ok: decided === DECISIONS.length && changed.length === 0, changed };
+}
+function renderApproval(decided) {
+  if (!APPROVE.command) return;
+  const ap = state.approval, r = approvalReady(decided), done = !!(ap && ap.status === "solicitada");
+  $("#ap-start").disabled = !state.db || !r.ok || done;
+  const st = $("#ap-state");
+  st.classList.remove("warn");
+  st.textContent = !r.ok
+    ? (decided < DECISIONS.length ? `Faltan ${DECISIONS.length - decided} decisiones.` : `Cambiadas tras registrar: ${r.changed.join(", ")}.`)
+    : (done ? "" : "Listo para aprobar.");
+  $("#ap-done").hidden = !done;
+  if (done) {
+    $("#ap-panel").hidden = true; $("#ap-when").textContent = ap.requested_at ? fmtDate(ap.requested_at) : "";
+    const after = DECISIONS.filter((d) => { const h = state.human[d.id]; return h && h.decided_at && ap.requested_at && new Date(h.decided_at) > new Date(ap.requested_at); }).map((d) => d.id);
+    if (after.length) { st.textContent = `Atención: cambiaste ${after.join(", ")} después de solicitar la aprobación. Retira la solicitud y vuelve a aprobar.`; st.classList.add("warn"); }
+  }
+}
+function openApproval() {
+  $("#ap-summary").innerHTML = DECISIONS.map((d) => {
+    const h = state.human[d.id] || {};
+    const what = h.choice === "otra" ? `otra: ${esc(h.other)}` : esc(h.choice || "sin decidir");
+    return `<li><b>${esc(d.id)}</b> ${esc(d.title)}: ${what}${h.comment ? ` · “${esc(h.comment)}”` : ""}</li>`;
+  }).join("");
+  $("#ap-check").checked = false; $("#ap-type").value = ""; $("#ap-confirm").disabled = true;
+  $("#ap-panel").hidden = false; $("#ap-check").focus();
+}
+function gateConfirm() { $("#ap-confirm").disabled = !($("#ap-check").checked && $("#ap-type").value.trim() === APPROVE.confirm_text); }
+async function confirmApproval() {
+  if (!state.db) return;
+  const snapshot = {};
+  for (const d of DECISIONS) { const h = state.human[d.id] || {}; snapshot[d.id] = { choice: h.choice || "", other: h.other || "", decided_at: h.decided_at || "" }; }
+  const body = { gate: GATE, status: "solicitada", requested_at: new Date().toISOString(), decisions_snapshot: snapshot,
+    confirm_text: APPROVE.confirm_text, note: `Solicitud desde el artefacto; la puerta se abre solo con ${APPROVE.command} en el chat.` };
+  try { if (state.user) body.requested_by = await state.user.id(); } catch (e) {}
+  $("#ap-confirm").disabled = true; $("#ap-state").textContent = "Guardando…";
+  try { await state.db.collection("approvals").doc(GATE).set(body); }
+  catch (e) { $("#ap-state").textContent = "No se pudo guardar la solicitud; inténtalo de nuevo."; gateConfirm(); }
+}
+async function withdrawApproval() {
+  if (!state.db) return;
+  try { await state.db.collection("approvals").doc(GATE).set({ gate: GATE, status: "retirada", withdrawn_at: new Date().toISOString() }); }
+  catch (e) { $("#ap-state").textContent = "No se pudo retirar la solicitud."; }
+}
+async function copyCmd() {
+  try { await navigator.clipboard.writeText(APPROVE.command); $("#ap-copy").textContent = "Copiado"; }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($("#ap-cmd")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $("#ap-copy").textContent = "Selecciona y copia"; }
+}
+if (APPROVE.command) {
+  $("#approve").hidden = false;
+  $("#ap-why").textContent = `Se activa cuando las ${DECISIONS.length} decisiones estén tomadas y ninguna haya cambiado después de que el agente la registró.`;
+  $("#ap-check-label").textContent = `Revisé las ${DECISIONS.length} decisiones y mis comentarios, y quiero ${APPROVE.purpose || "aprobar " + GATE}.`;
+  $("#ap-type-label").innerHTML = `Escribe <code>${esc(APPROVE.confirm_text)}</code> para confirmar:`;
+  $("#ap-cmd").textContent = APPROVE.command;
+  $("#ap-start").addEventListener("click", openApproval);
+  $("#ap-cancel").addEventListener("click", () => { $("#ap-panel").hidden = true; });
+  $("#ap-check").addEventListener("change", gateConfirm);
+  $("#ap-type").addEventListener("input", gateConfirm);
+  $("#ap-confirm").addEventListener("click", confirmApproval);
+  $("#ap-withdraw").addEventListener("click", withdrawApproval);
+  $("#ap-copy").addEventListener("click", copyCmd);
+}
+
+function banner(msg, err) { const b = $("#banner"); b.textContent = msg; b.className = "banner" + (err ? " err" : ""); b.hidden = !msg; }
+
+async function save(id) {
+  if (!state.db) return;
+  const name = "c-" + id;
+  const choice = (document.querySelector(`input[name="${name}"]:checked`) || {}).value || "";
+  const st = document.getElementById(name + "-st");
+  if (!choice) { st.textContent = "Elige una opción antes de guardar."; return; }
+  const body = { id, choice, other: choice === "otra" ? $("#" + name + "-ot").value.trim() : "",
+    comment: $("#" + name + "-cm").value.trim(), decided_at: new Date().toISOString() };
+  try { body.text_hash = await textHash(DECISIONS.find((x) => x.id === id)); } catch (e) { /* sin crypto: sync compara con el repo */ }
+  try { if (state.user) body.decided_by = await state.user.id(); } catch (e) {}
+  st.textContent = "Guardando…";
+  try { await state.db.collection("decisions").doc(id).set(body); st.textContent = "Guardada"; }
+  catch (e) { st.textContent = "No se pudo guardar: " + (e && e.message ? e.message : "error") + ". Tu texto sigue en el formulario."; }
+}
+
+async function saveGeneral() {
+  if (!state.db) return;
+  const st = $("#gen-status"); st.textContent = "Guardando…";
+  const body = { id: "_general", comment: $("#gen-text").value.trim(), decided_at: new Date().toISOString() };
+  try { if (state.user) body.decided_by = await state.user.id(); } catch (e) {}
+  try { await state.db.collection("decisions").doc("_general").set(body); st.textContent = "Guardado"; }
+  catch (e) { st.textContent = "No se pudo guardar. Tu texto sigue en el cuadro."; }
+}
+
+document.addEventListener("click", (ev) => {
+  const s = ev.target.closest("[data-save]"); if (s) { save(s.dataset.save); return; }
+  const f = ev.target.closest("[data-f]");
+  if (f) { state.filter = f.dataset.f; for (const b of document.querySelectorAll("[data-f]")) b.setAttribute("aria-pressed", String(b === f)); render(); }
+});
+$("#gen-save").addEventListener("click", saveGeneral);
+
+render();
+
+(async () => {
+  if (!window.claude || !window.claude.use) { banner("Abre esta página en claude.ai para guardar tus decisiones."); return; }
+  const timer = setTimeout(() => banner("La base de datos tarda en responder; puedes leer las propuestas mientras tanto."), 10000);
+  const db = await window.claude.use("db");
+  try { state.user = await window.claude.use("user"); } catch (e) { state.user = null; }
+  if (!db) { clearTimeout(timer); banner("No hay acceso para guardar en esta vista (inicia sesión en claude.ai). Puedes leer las propuestas.", true); return; }
+  state.db = db; render();
+  db.collection("decisions").onSnapshot((snap) => {
+    clearTimeout(timer); banner("");
+    state.human = {}; for (const d of snap.docs) state.human[d.id] = d.data() || {};
+    render(); refreshHashes().then(render);
+  }, () => banner("Se perdió la conexión con la base de datos; recarga la página.", true));
+  db.collection("agent").onSnapshot((snap) => {
+    state.agent = {}; for (const d of snap.docs) state.agent[d.id] = d.data() || {}; render();
+  }, () => {});
+  if (APPROVE.command) db.collection("approvals").doc(GATE).onSnapshot((snap) => {
+    state.approval = snap.exists ? snap.data() : null; render();
+  }, () => {});
+})();
+</script>

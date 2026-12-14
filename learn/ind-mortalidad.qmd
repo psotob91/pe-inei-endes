@@ -1,0 +1,46 @@
+---
+title: "mortalidad-infantil: mortalidad neonatal e infantil"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+```{r}
+# Con 4 conglomerados el jackknife se detiene (al quitar uno, un grupo de edad queda sin expuestos: RV2-D4). Esta pagina usa
+# la boveda de ejemplo con las mujeres y sus hijos copiados en 3 juegos de conglomerados: las tasas no cambian.
+vault <- endes_example_vault(copies = 3L)
+```
+
+Indicador `mortalidad-infantil` (`indicators/mortalidad-infantil/spec.yaml`, nivel E2). Los valores de esta pagina salen de los datos sinteticos.
+
+## 1. Proposito y firma
+
+`endes_ind_mortalidad(year, vault, measure, period, variance, pool_weights, target_pop, b3_missing)`: probabilidades de morir por mil con la tabla de vida de cohorte sintetica de la guia DHS-8 (p347-350): segmentos [0,1), [1,3), [3,6), [6,12) meses y periodo de 5 años sin el mes de la entrevista. En el ultimo periodo las muertes de la cohorte C cuentan enteras en el numerador (SC-1). El paso a paso calcula la infantil con `survey::withReplicates`; la funcion usa los totales ponderados por conglomerado (RV2-D14) y la prueba comprueba que dan lo mismo. Jackknife centrado en la estimacion completa (RV2-D1); se detiene si una replica no da tasa finita (RV2-D4) o si hay `B3` perdidos sin `b3_missing = "exclude"` (temporal, RV2-D2).
+
+## 2. Ejemplos (calculables a mano)
+
+En 2019 (`V008 = 1430`, periodo 0-4, `t1 = 1370`), segmento [0,1): numerador = 1,2 (B) + 1,0 (C, excepcion del ultimo periodo) = 2,2 y denominador = 0,8 + 1,2 + 0,5 + 1,0 + 0,5 + 0,5 + 1,5 = 6,0: neonatal = **366,7 por mil** (cifra inventada).
+
+## 3. Pseudocodigo
+
+1. Hijos de madres entrevistadas con su peso y conglomerado. 2. Cohorte A, B o C por `B3`. 3. Muertes y sobrevivientes por segmento con los pesos 0,5 / 1. 4. Diseño sobre los hijos con jackknife. 5. q por segmento y `1 - prod(1 - q)`.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2019
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/ind_mortalidad.R
+```
+
+## 5. Empaquetado
+
+```{r}
+suppressWarnings(suppressMessages(endes_ind_mortalidad(2019, vault)))[, 1:min(8, ncol(suppressWarnings(suppressMessages(endes_ind_mortalidad(2019, vault)))))]
+```
+
+La prueba `r/tests/testthat/test-ind-*.R` comprueba que la funcion y el paso a paso dan la misma estimacion y el mismo error estandar.

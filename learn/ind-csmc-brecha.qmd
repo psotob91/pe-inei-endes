@@ -1,0 +1,40 @@
+---
+title: "csmc-brecha-tratamiento: brecha entre quienes tuvieron sintomas"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+Indicador `csmc-brecha-tratamiento` (`indicators/csmc-brecha-tratamiento/spec.yaml`, nivel E2). Los valores de esta pagina salen de los datos sinteticos.
+
+## 1. Proposito y firma
+
+`endes_ind_csmc_brecha_tratamiento(year, vault, denominator, code8)`: proporcion SIN tratamiento (`QS707 != 1`) entre quienes tuvieron sintomas en 12 meses. Descriptivo, no causal. El denominador (`any-item`, `score-ge10`, `score-ge15`, `q703-yes`) y `code8` los fija el estudio. El paso a paso usa `score-ge10`.
+
+## 2. Ejemplos (calculables a mano)
+
+Con `code8 = "no"`: `any-item` = 2,9 / 5,3 = 0,5472; `score-ge10` = 2,0 / 3,3 = **0,6061**; `score-ge15` = 1,0 / 2,3 = 0,4348; `q703-yes` = 0,5472.
+
+## 3. Pseudocodigo
+
+1. Leer `QS703`, `QS704A-I`, `QS707`. 2. Puntaje de 704 (9 a `NA`). 3. Denominador por la regla; numerador `QS707 != 1`. 4. Estimar sobre `subset()`.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2019; code8 <- "no"
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/ind_csmc_brecha.R
+```
+
+## 5. Empaquetado
+
+```{r}
+suppressWarnings(suppressMessages(endes_ind_csmc_brecha_tratamiento(2019, vault, "score-ge10", "no")))[, 1:min(8, ncol(suppressWarnings(suppressMessages(endes_ind_csmc_brecha_tratamiento(2019, vault, "score-ge10", "no")))))]
+```
+
+La prueba `r/tests/testthat/test-ind-*.R` comprueba que la funcion y el paso a paso dan la misma estimacion y el mismo error estandar.

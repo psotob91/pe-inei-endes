@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "claudeVersion": "2.1.327",
+  "startedAt": "2026-12-13T20:54:31.850Z",
+  "durationSeconds": 223,
+  "costUsd": 1.1466431,
+  "partial": false,
+  "suite": {
+    "root": "C:\\unofficial-pe-inei-catalog\\pe-inei-endes",
+    "ablation": "with-without",
+    "modelOverride": "sonnet",
+    "caseFilter": "endes-code-*",
+    "threshold": 1,
+    "concurrency": 2,
+    "plugins": [
+      {
+        "name": "pe-inei-endes",
+        "version": "0.2.0",
+        "path": "C:\\unofficial-pe-inei-catalog\\pe-inei-endes"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "name": "endes-code-1-base-salud",
+      "dir": "evals\\endes-code-1-base-salud",
+      "source": "prose",
+      "promptMarkdown": "Necesito el código R para armar la base del cuestionario de salud de la ENDES 2019 lista para estimar un porcentaje con su error estándar: peso, conglomerado y estrato incluidos, y solo las personas de 15 años o más con cuestionario completo. La bóveda local está en \"D:/boveda\". Escribe el código (no lo ejecutes).",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si el código usa las funciones del paquete peineiendes: endes_read para CSALUD01 y para RECH0 (HV022 y HV024), endes_merge por HHID\n(cardinalidad muchos a uno o equivalente) y endes_design con el cuestionario \"health15\" (o declara explícitamente peso\nPESO15_AMAS ÷ 1 000 000, conglomerado QHCLUSTER y estrato departamento × HV022 si no usa la función), Y declara el universo de\n15+ completos (QSRESULT == 1) con subset() sobre el diseño, NO filtrando la tabla antes de declararlo. FAIL si usa HV005 o V005 como peso,\nsi omite el estrato, si lee los .sav con haven a mano ignorando las funciones del paquete, si filtra antes de declarar el diseño o\nsi inventa variables que no existen.",
+          "config": {
+            "criteria": "PASS si el código usa las funciones del paquete peineiendes: endes_read para CSALUD01 y para RECH0 (HV022 y HV024), endes_merge por HHID\n(cardinalidad muchos a uno o equivalente) y endes_design con el cuestionario \"health15\" (o declara explícitamente peso\nPESO15_AMAS ÷ 1 000 000, conglomerado QHCLUSTER y estrato departamento × HV022 si no usa la función), Y declara el universo de\n15+ completos (QSRESULT == 1) con subset() sobre el diseño, NO filtrando la tabla antes de declararlo. FAIL si usa HV005 o V005 como peso,\nsi omite el estrato, si lee los .sav con haven a mano ignorando las funciones del paquete, si filtra antes de declarar el diseño o\nsi inventa variables que no existen.",
+            "focus": "last_message"
+          }
+        },
+        {
+          "name": "skill-fired",
+          "type": "tool_used",
+          "weight": 1,
+          "config": {
+            "tool": "Skill",
+            "input_match": "\"skill\"\\s*:\\s*\"(?:[\\w-]+:)?endes-code\"",
+            "min": 1
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 5,
+            "costUsd": 0.07859229999999999,
+            "judgeCostUsd": 0.00112,
+            "durationSeconds": 24,
+            "startedAt": "2026-12-13T20:54:31.988Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-fcr4kb\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Verifiqué en el catálogo los nombres para 2019: `QHCLUSTER`, `QSRESULT` (1 = completa), `QS23` (edad), `PESO15_AMAS`, y que `HV022` y `HV024` se traen de `RECH0` por `HHID`.\n\n```r\nlibrary(data.table)\nlibrary(survey)\nlibrary(peineiendes)   # pkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# 1. Cuestionario de salud 2019 (QS707 es solo un ejemplo: cambia por tu variable)\nsalud <- endes_read(\n  2019, \"CSALUD01\",\n  c(\"HHID\", \"QSNUMERO\", \"QHCLUSTER\", \"QSRESULT\", \"QS23\", \"PESO15_AMAS\", \"QS707\"),\n  vault\n)\n\n# 2. Estrato (HV022) y región (HV024) vienen de RECH0, no del archivo de salud\nhogar <- endes_read(2019, \"RECH0\", c(\"HHID\", \"HV022\", \"HV024\"), vault)[, YEAR := NULL]\n\n# 3. Unión muchos-a-uno por hogar; verifica la cardinalidad\nd <- endes_merge(salud, hogar, by = \"HHID\", card = \"m:1\")\n\n# 4. Diseño con peso, conglomerado y estrato (endes_design ya sabe el peso de 2019)\ndes <- endes_design(d, \"health15\", year = 2019)\n\n# 5. Universo declarado con subset() sobre el diseño (convención L1-2), sin filtrar la base antes\ndes15 <- subset(des, QSRESULT == 1 & QS23 >= 15)\n\n# 6. Porcentaje con su error estándar (reemplaza QS707 == 1 por tu condición)\nest <- svymean(~I(QS707 == 1), des15, na.rm = TRUE)\npct <- 100 * coef(est)\nee  <- 100 * SE(est)\nic  <- endes_ci(est, des15)   # IC con la t de los gl del diseño\n\nprint(data.table(pct = pct, ee = ee))\nprint(ic)\n\n# 7. Qué comunicar junto al resultado\nnrow(des15)                              # n del universo\nsum(is.na(d[QSRESULT == 1 & QS23 >= 15, QS707]))   # n_missing de la variable\ndegf(des15)                              # gl del diseño\n```\n\n- **Universo:** `QSRESULT == 1` es «completa» según el catálogo. La edad `QS23 >= 15` es redundante en teoría, porque CSALUD01 es de personas de 15 años o más. Lo dejé como control explícito, y `QS23` usa el código 97 para «97 o más», que pasa el filtro.\n- **Filtro con `subset()`:** filtrar con `subset()` sobre el diseño, en vez de recortar `d`, conserva la estructura muestral completa. Así el error estándar sale correcto.\n- **Variable:** no sé qué indicador quieres estimar. Cambia `QS707 == 1` por tu condición y agrega la variable al vector de `endes_read`.\n- **Sin ejecutar:** no ejecuté nada, como pediste. Antes de citar cifras, corre el script. Además, `endes_lonely_report(des15)` avisa si hay estratos con una sola UPM."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 9,
+            "costUsd": 0.0971233,
+            "judgeCostUsd": 0.0016640000000000001,
+            "durationSeconds": 31,
+            "startedAt": "2026-12-13T20:54:31.993Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-Yg6Dcp\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "```r\n# Base de salud ENDES 2019 (CSALUD01), personas de 15+ con cuestionario completo,\n# lista para estimar un porcentaje con su error estándar.\nlibrary(data.table)\nlibrary(survey)\nlibrary(peineiendes)   # pkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\") si no está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/ (solo lectura)\nanio  <- 2019\n\n# 1. Cuestionario de salud: llave, conglomerado, resultado, edad, peso (+ la variable de interés)\n#    Variables verificadas en catalog/variables/CSALUD01.csv (2019):\n#    QHCLUSTER, QSRESULT (1 = completa), QS23 (años cumplidos; 97 = \"97 o más\"; 99 = perdido),\n#    PESO15_AMAS (peso de salud 15+ en 2019).\nvars_interes <- \"QS707\"   # <- cambia por la variable del indicador que vas a estimar\nsalud <- endes_read(anio, \"CSALUD01\",\n                    c(\"HHID\", \"QSNUMERO\", \"QHCLUSTER\", \"QSRESULT\", \"QS23\", \"PESO15_AMAS\", vars_interes),\n                    vault)\n\n# 2. El estrato no viene en CSALUD01: se toma de RECH0 por HHID (HV022 y HV024)\nhogar <- endes_read(anio, \"RECH0\", c(\"HHID\", \"HV022\", \"HV024\"), vault)[, YEAR := NULL]\n\n# 3. Unión muchos-a-uno (varias personas de 15+ por hogar)\nd <- endes_merge(salud, hogar, by = \"HHID\", card = \"m:1\")\n\n# 4. Diseño con TODA la base (conglomerado, estrato y peso los resuelve endes_design;\n#    el peso se divide entre 1e6 y se usa lonely.psu = \"adjust\")\ndes <- endes_design(d, \"health15\", year = anio)\n\n# 5. Universo con subset() sobre el diseño, NO filtrando antes (convención L1-2):\n#    cuestionario completo y 15 años o más (QS23 = 99 es dato perdido)\ndes15 <- subset(des, QSRESULT == 1 & !is.na(QS23) & QS23 >= 15 & QS23 != 99)\n\n# 6. Chequeos rápidos\nnrow(des15)                                   # n del universo\nsvytotal(~I(QS23 >= 15), des15)               # población expandida\nendes_lonely_report(des15, domain = NULL)     # estratos con una sola UPM (aviso)\n\n# 7. Porcentaje con su error estándar (ejemplo: % con QS707 == 1; ajusta el código)\nest <- svymean(~I(QS707 == 1), des15, na.rm = TRUE)\n100 * coef(est)          # porcentaje\n100 * SE(est)            # error estándar (en puntos porcentuales)\nendes_ci(est, des15)     # IC con la t de los gl del diseño\n```\n\nNotas:\n\n- **Variables.** Revisé el catálogo local (`catalog/variables/CSALUD01.csv` y `modules.csv`) para 2019. `PESO15_AMAS`, `QHCLUSTER`, `QSRESULT` y `QS23` existen, y el estrato (`HV022`) sale de `RECH0`. No ejecuté nada.\n- **`QS707`.** Es solo el marcador del ejemplo de la receta de la skill. Reemplázalo por tu variable y revisa sus códigos en `catalog/variables/CSALUD01.csv`.\n- **Universo.** Va en `subset()` sobre el diseño completo, no con un filtro previo. Así la varianza se calcula bien.\n- **Resultado completo.** `QSRESULT == 1` es \"Completa\".\n- **Edad.** `CSALUD01` ya es un archivo de 15 años o más. Aun así dejé el filtro de edad explícito, y excluí `QS23 == 99` (perdido).\n- **Estratos con una UPM.** En 2019 no se esperan los 17 estratos con una sola UPM que aparecen desde 2021. `endes_lonely_report()` lo confirma.\n- **No cruces con una exposición.** Esto es un indicador marginal por año. Para otro año, cambia el peso solo si el catálogo lo indica."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 5,
+            "costUsd": 0.11408209999999999,
+            "judgeCostUsd": 0.0014167999999999997,
+            "durationSeconds": 31,
+            "startedAt": "2026-12-13T20:54:55.799Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-l8bPbf\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Escribí el código con las funciones del paquete `peineiendes`, siguiendo la receta del catálogo. No lo ejecuté. Revisé los nombres de variables en `catalog/modules.csv` y en `catalog/variables/CSALUD01.csv`, pero esos nombres de 2019 no los confirmé contra los microdatos.\n\n```r\nlibrary(data.table)\nlibrary(survey)\npkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")   # paquete peineiendes\n\nvault <- \"D:/boveda\"     # debe contener endes/raw/\nanio  <- 2019\n\n# 1. Cuestionario de salud (persona de 15+ seleccionada) ----------------------\n#    QS23 = años cumplidos; QSRESULT = resultado final (1 = completa)\n#    PESO15_AMAS = peso de salud 15+ en 2019; QHCLUSTER = conglomerado\nsalud <- endes_read(\n  anio, \"CSALUD01\",\n  vars = c(\"HHID\", \"QSNUMERO\", \"QHCLUSTER\", \"QSRESULT\", \"QS23\", \"PESO15_AMAS\"\n           # , \"<variable_del_indicador>\"   # agregar aquí la variable de interés\n  ),\n  vault = vault\n)\n\n# 2. Estrato (HV022) viene de RECH0, no de CSALUD01 --------------------------\nhogar <- endes_read(anio, \"RECH0\", vars = c(\"HHID\", \"HV022\", \"HV024\"), vault = vault)\nhogar[, YEAR := NULL]    # evita columna YEAR duplicada\n\nd <- endes_merge(salud, hogar, by = \"HHID\", card = \"m:1\")\n\n# 3. Diseño muestral: peso + conglomerado + estrato ---------------------------\n#    No se filtra la base antes: el universo se declara con subset() sobre el diseño.\ndes <- endes_design(d, questionnaire = \"health15\", year = anio)\n\n# 4. Universo: 15+ años con cuestionario completo -----------------------------\n#    QS23 = 99 parece código de no informado (confirmar en catalog/variables/CSALUD01.csv)\ndes_u <- subset(des, QSRESULT == 1 & QS23 >= 15 & QS23 < 99)\n\n# 5. Porcentaje con su error estándar -----------------------------------------\n#    Sustituir `indicador` por la variable binaria (0/1) o la condición que corresponda.\nest <- svymean(~I(indicador == 1), des_u, na.rm = TRUE)\npct <- 100 * coef(est)\nee  <- 100 * SE(est)\nic  <- endes_ci(est, des_u)      # IC con la t de los gl del diseño\n\n# n sin ponderar y faltantes, para reportar junto al resultado\nn_u   <- nrow(d[QSRESULT == 1 & QS23 >= 15 & QS23 < 99])\nn_mis <- d[QSRESULT == 1 & QS23 >= 15 & QS23 < 99, sum(is.na(indicador))]\n\nlist(pct = pct, ee = ee, ic = ic, df = degf(des_u), n = n_u, n_missing = n_mis)\n\n# Avisar de estratos con una sola UPM (lonely.psu = \"adjust\" ya lo fija endes_design)\n# endes_lonely_report(des_u)\n```\n\nPuntos a tener en cuenta:\n\n- **El universo va en `subset()` y no en un filtro previo.** Así el diseño conserva todos los conglomerados y estratos, y el error estándar sale correcto. Si filtraras `d` antes de `endes_design()`, el error estándar quedaría mal calculado.\n- **Peso y estrato.** `endes_design(..., \"health15\", year = 2019)` usa `PESO15_AMAS` como peso, `QHCLUSTER` como conglomerado y `HV022` como estrato. El estrato lo trae el cruce con `RECH0` por `HHID`, porque `CSALUD01` no lo incluye.\n- **Cuestionario completo.** Uso `QSRESULT == 1`. En 2019 el catálogo no lista las etiquetas de `QSRESULT`, pero en 2015–2018 el código 1 es «Completa».\n- **Indicador.** No me dijiste cuál porcentaje quieres estimar. Dejé `indicador` como marcador y hay que agregarlo en el paso 1 y en el paso 5.\n- **Si fuera una tasa.** Esta receta no aplica, porque las tasas usan jackknife sin estratos. Para tasa global de fecundidad o mortalidad hay funciones propias en el paquete.\n\nSi me das la variable del indicador, completo el código con ella."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.0544601,
+            "judgeCostUsd": 0.0007491000000000004,
+            "durationSeconds": 27,
+            "startedAt": "2026-12-13T20:55:02.734Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-ru07nv\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "```r\n# ENDES 2019 - Cuestionario de Salud (CSALUD01)\n# Base lista para estimar porcentajes con error estándar (diseño complejo)\n# Nota: el código no fue ejecutado. Los nombres de archivo y de variables siguen\n# la documentación de la ENDES, así que las verificaciones de abajo avisan si algo no coincide.\n\nlibrary(haven)\nlibrary(dplyr)\nlibrary(survey)\n\n# 1. Ubicación de los archivos en la bóveda -------------------------------\nboveda <- \"D:/boveda\"\n\nbuscar <- function(patron) {\n  f <- list.files(boveda, pattern = patron, recursive = TRUE,\n                  full.names = TRUE, ignore.case = TRUE)\n  if (length(f) == 0) stop(\"No se encontró archivo con patrón: \", patron)\n  if (length(f) > 1) {\n    message(\"Varios archivos para '\", patron, \"'; se usa el primero:\\n\",\n            paste(f, collapse = \"\\n\"))\n  }\n  f[1]\n}\n\nleer <- function(ruta) {\n  ext <- tolower(tools::file_ext(ruta))\n  d <- switch(ext,\n              sav = haven::read_sav(ruta),\n              dta = haven::read_dta(ruta),\n              csv = readr::read_csv(ruta, show_col_types = FALSE),\n              stop(\"Extensión no soportada: \", ext))\n  names(d) <- toupper(names(d))\n  d\n}\n\n# Cuestionario de salud (módulo 414 en 2019: CSALUD01) y datos del hogar (RECH0)\nruta_salud <- buscar(\"CSALUD01\\\\.(sav|dta|csv)$\")\nruta_rech0 <- buscar(\"RECH0\\\\.(sav|dta|csv)$\")\n\nsalud <- leer(ruta_salud)\nrech0 <- leer(ruta_rech0)\n\n# 2. Verificación de variables clave -------------------------------------\n# QSRESULT = resultado del cuestionario de salud (1 = completa)\n# QS23     = edad en años\n# PESO15_AMAS = factor de ponderación de salud (personas de 15+), con 6 decimales implícitos\nreq_salud <- c(\"HHID\", \"QSNUMERO\", \"QSRESULT\", \"QS23\", \"PESO15_AMAS\")\nfaltan <- setdiff(req_salud, names(salud))\nif (length(faltan)) stop(\"Faltan en CSALUD01: \", paste(faltan, collapse = \", \"))\n\n# 3. Conglomerado y estrato -----------------------------------------------\n# Si CSALUD01 no trae HV021/HV022, se toman de RECH0 mediante HHID.\nif (!all(c(\"HV021\", \"HV022\") %in% names(salud))) {\n  stopifnot(all(c(\"HHID\", \"HV021\", \"HV022\") %in% names(rech0)))\n  diseno_hogar <- rech0 %>%\n    select(HHID, HV021, HV022) %>%\n    distinct(HHID, .keep_all = TRUE)\n  salud <- left_join(salud, diseno_hogar, by = \"HHID\")\n}\n\n# 4. Base analítica ------------------------------------------------------\nbase <- salud %>%\n  mutate(\n    QSRESULT = as.numeric(QSRESULT),\n    edad     = as.numeric(QS23),\n    peso     = as.numeric(PESO15_AMAS) / 1e6,   # el peso viene multiplicado por 1,000,000\n    psu      = HV021,                           # conglomerado (unidad primaria de muestreo)\n    estrato  = HV022                            # estrato de muestreo\n  ) %>%\n  filter(QSRESULT == 1,                         # cuestionario de salud completo\n         !is.na(edad), edad >= 15,              # 15 años o más\n         !is.na(peso), peso > 0,\n         !is.na(psu), !is.na(estrato))\n\ncat(\"Personas en la base analítica:\", nrow(base), \"\\n\")\ncat(\"Suma de pesos (población expandida):\", round(sum(base$peso)), \"\\n\")\n\n# 5. Diseño muestral -----------------------------------------------------\noptions(survey.lonely.psu = \"adjust\")   # por si algún estrato queda con un solo conglomerado\n\ndise <- svydesign(ids = ~psu, strata = ~estrato, weights = ~peso,\n                  data = base, nest = TRUE)\n\n# 6. Ejemplo: porcentaje con error estándar ------------------------------\n# Reemplaza `var_binaria` por tu indicador (1 = sí, 0 = no). Ejemplo ilustrativo:\n# dise <- update(dise, var_binaria = as.numeric(QS200 == 1))\n# est <- svymean(~var_binaria, dise, na.rm = TRUE)\n# data.frame(porcentaje = 100 * coef(est), ee = 100 * SE(est))\n# confint(est) * 100      # IC 95%\n```\n\nPuntos a tener en cuenta:\n\n- **Variables de diseño:** en la ENDES el conglomerado es `HV021` y el estrato es `HV022`, ambos de RECH0. Si tu CSALUD01 ya los trae, se usan directamente. Si no, se unen por `HHID`.\n- **Peso:** `PESO15_AMAS` se divide entre 1,000,000. Si el peso ya viene en escala decimal en tu archivo, quita esa división.\n- **Subpoblaciones:** el filtro previo es correcto para estimar sobre toda la población de 15+. Para estimar en subgrupos (por ejemplo, mujeres o un departamento), conviene crear el diseño sobre esta base y usar `subset(dise, ...)` o `svyby()`. No filtres antes de `svydesign()`, porque eso distorsiona los errores estándar.\n- **Nombres de archivo:** si en la bóveda se llaman distinto, por ejemplo `Recode...CSALUD01.sav`, ajusta los patrones de `buscar()`."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.0476345,
+            "judgeCostUsd": 0.0006015000000000005,
+            "durationSeconds": 23,
+            "startedAt": "2026-12-13T20:55:26.600Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-XGhzzd\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "```r\n# ENDES 2019 – Cuestionario de Salud (CSALUD01), listo para estimar con survey\n# Supuestos a verificar (no ejecuté nada):\n#  - Archivo CSALUD01 de 2019 dentro de D:/boveda, en .sav o .csv.\n#  - Nombres de variables según el diccionario INEI: QSRESULT (1 = completa),\n#    QS23 (edad), PESO15_AMAS (factor de 15+), HV001 (conglomerado), HV022 (estrato).\n\nlibrary(dplyr)\nlibrary(survey)\nlibrary(haven)    # leer .sav\nlibrary(readr)    # leer .csv\n\n# 1. Localizar el archivo en la bóveda\narchivos <- list.files(\"D:/boveda\", pattern = \"CSALUD01.*\\\\.(sav|csv)$\",\n                       recursive = TRUE, full.names = TRUE, ignore.case = TRUE)\narchivos <- archivos[grepl(\"2019\", archivos)]   # asegura el año\nstopifnot(\"No se encontró CSALUD01 2019 en D:/boveda\" = length(archivos) >= 1)\nif (length(archivos) > 1) {\n  message(\"Varios candidatos, se usa el primero:\\n\", paste(archivos, collapse = \"\\n\"))\n}\nruta <- archivos[1]\n\n# 2. Leer (nombres de columnas en mayúscula)\nsalud <- if (grepl(\"\\\\.sav$\", ruta, ignore.case = TRUE)) {\n  haven::read_sav(ruta) |> haven::zap_labels()\n} else {\n  readr::read_csv(ruta, show_col_types = FALSE, guess_max = 1e5)\n}\nnames(salud) <- toupper(names(salud))\n\n# 3. Verificar variables clave\nvars <- c(\"HV001\", \"HV022\", \"PESO15_AMAS\", \"QSRESULT\", \"QS23\")\nfaltan <- setdiff(vars, names(salud))\nif (length(faltan)) stop(\"Faltan variables: \", paste(faltan, collapse = \", \"),\n                         \"\\nRevisa el diccionario de la ENDES 2019.\")\n\n# 4. Filtrar: 15+ años con cuestionario completo, y variables de diseño válidas\nbase <- salud |>\n  mutate(across(c(HV001, HV022, PESO15_AMAS, QSRESULT, QS23), as.numeric)) |>\n  filter(QSRESULT == 1,        # cuestionario completo\n         QS23 >= 15,           # 15 años o más\n         !is.na(PESO15_AMAS), PESO15_AMAS > 0,\n         !is.na(HV001), !is.na(HV022))\n\n# Si el peso estuviera en formato DHS (x1,000,000), descomentar:\n# base$PESO15_AMAS <- base$PESO15_AMAS / 1e6\n\n# 5. Diseño muestral (conglomerado, estrato, peso)\noptions(survey.lonely.psu = \"adjust\")   # estratos con un solo conglomerado\ndiseno <- svydesign(ids = ~HV001, strata = ~HV022, weights = ~PESO15_AMAS,\n                    data = base, nest = TRUE)\n\n# 6. Ejemplo: porcentaje con error estándar e IC\n# Reemplaza `indicador` por tu variable binaria (0/1). Ejemplo hipotético:\n# diseno <- update(diseno, indicador = as.numeric(QS200 == 1))\n# est <- svymean(~indicador, diseno, na.rm = TRUE)\n# data.frame(porcentaje = 100 * coef(est), ee = 100 * SE(est),\n#            confint(est) * 100)\n#\n# Alternativa para proporciones (IC logit):\n# svyciprop(~I(indicador == 1), diseno, method = \"logit\", na.rm = TRUE)\n#\n# Importante: para subpoblaciones usa subset(diseno, ...) o svyby(), nunca\n# filtres `base` después de crear el diseño.\n```\n\nNotas:\n- Los filtros de 15+ y cuestionario completo se aplican antes de crear el diseño. Esto es correcto porque definen la población de análisis completa. Para dominios adicionales (por ejemplo, sexo o área) usa `subset()` sobre `diseno`.\n- Revisa el diccionario del año por si el nombre del archivo o de las variables (sobre todo `HV022` y `QS23`) difiere. El `stop()` te avisará si falta alguna.\n- Si quieres, puedo ajustar el código a tu indicador concreto."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.051464100000000006,
+            "judgeCostUsd": 0.0007251000000000002,
+            "durationSeconds": 26,
+            "startedAt": "2026-12-13T20:55:30.001Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-auCs84\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "Escribí el código sin ejecutarlo y sin mirar \"D:/boveda\". Los nombres de archivo y de variables salen de mi memoria del diccionario ENDES 2019, así que hay supuestos que debe verificar. Los marqué con `# VERIFICAR`.\n\n```r\n# ENDES 2019 - Cuestionario de salud (CSALUD01): base lista para estimar con diseño complejo\nlibrary(dplyr)\nlibrary(survey)\nlibrary(haven)      # solo si los archivos están en .sav\nlibrary(data.table) # lectura rápida de .csv\n\nbov <- \"D:/boveda\"\n\n# --- 1. Ubicar archivos (VERIFICAR nombres/extensión reales en la bóveda) ---\nbuscar <- function(patron) {\n  f <- list.files(bov, pattern = patron, recursive = TRUE,\n                  full.names = TRUE, ignore.case = TRUE)\n  if (length(f) == 0) stop(\"No se encontró: \", patron)\n  if (length(f) > 1) { message(\"Varias coincidencias, uso la primera:\\n\", paste(f, collapse = \"\\n\")) }\n  f[1]\n}\n\nleer <- function(ruta) {\n  if (grepl(\"\\\\.sav$\", ruta, ignore.case = TRUE)) {\n    as.data.frame(haven::read_sav(ruta)) |> rename_with(toupper)\n  } else {\n    as.data.frame(data.table::fread(ruta, encoding = \"Latin-1\")) |> rename_with(toupper)\n  }\n}\n\nsal  <- leer(buscar(\"CSALUD01.*\\\\.(csv|sav)$\"))\nrech <- leer(buscar(\"RECH0.*\\\\.(csv|sav)$\"))   # para conglomerado/estrato si faltan\n\n# --- 2. Conglomerado y estrato ---\n# En ENDES: conglomerado = HV001, estrato = HV022 (VERIFICAR; a veces V001/V022).\n# Si CSALUD01 no los trae, se traen de RECH0 por HHID.\nif (!all(c(\"HV001\", \"HV022\") %in% names(sal))) {\n  sal <- sal |>\n    left_join(rech |> select(HHID, any_of(c(\"HV001\", \"HV022\"))) |> distinct(HHID, .keep_all = TRUE),\n              by = \"HHID\")\n}\n\n# --- 3. Filtros: 15+ años y cuestionario completo ---\n# QSRESULT == 1 -> \"Completa\"; QS23 = edad (VERIFICAR en el diccionario)\nbase <- sal |>\n  mutate(across(c(QSRESULT, QS23, PESO15_AMAS), ~ suppressWarnings(as.numeric(.x)))) |>\n  filter(QSRESULT == 1, QS23 >= 15, !is.na(PESO15_AMAS), PESO15_AMAS > 0)\n\n# --- 4. Factor de expansión ---\n# PESO15_AMAS suele venir multiplicado por 1e6 (VERIFICAR; si ya está normalizado, quitar la división)\nbase <- base |>\n  mutate(peso = PESO15_AMAS / 1e6,\n         conglomerado = HV001,\n         estrato = HV022)\n\nstopifnot(!anyNA(base$conglomerado), !anyNA(base$estrato))\n\n# --- 5. Diseño muestral ---\noptions(survey.lonely.psu = \"adjust\")   # estratos con un solo conglomerado tras filtrar\n\ndis <- svydesign(ids = ~conglomerado, strata = ~estrato,\n                 weights = ~peso, data = base, nest = TRUE)\n\n# --- 6. Ejemplo: porcentaje con su error estándar ---\n# Reemplace 'indicador' por su variable binaria (0/1) construida desde la base.\n# Ejemplo ilustrativo (VERIFICAR variable): base$indicador <- as.numeric(base$QS200 == 1)\n# dis <- update(dis, indicador = as.numeric(QS200 == 1))\n\n# est <- svymean(~indicador, dis, na.rm = TRUE)\n# cat(\"Porcentaje:\", round(100 * coef(est), 2), \" EE:\", round(100 * SE(est), 2), \"\\n\")\n\n# Alternativa con IC (recomendada para proporciones cercanas a 0 o 1):\n# ci <- svyciprop(~indicador, dis, method = \"logit\", na.rm = TRUE)\n# 100 * c(prop = coef(ci), SE = SE(ci), confint(ci))\n```\n\nPuntos a revisar antes de usarlo:\n- **Nombres de variables:** `QSRESULT`, `QS23`, `PESO15_AMAS`, `HV001` y `HV022` son los que recuerdo del diccionario 2019. Confírmelos con `names(sal)` y con el diccionario de INEI.\n- **Peso:** si `summary(base$PESO15_AMAS)` muestra valores del orden de 1e5 a 1e6, la división entre 1e6 es correcta. Si ya son valores pequeños, quite la división.\n- **Subpoblación:** si luego estima para un subgrupo, por ejemplo mujeres o un departamento, use `subset(dis, ...)` sobre el diseño. No filtre `base` otra vez antes de `svydesign`, porque eso distorsiona los errores estándar. El filtro de 15+ y cuestionario completo sí va antes, porque define la población de análisis.\n- **Archivos:** si la bóveda separa los datos por año o módulo, ajuste el patrón de `buscar()`. Si el nombre no incluye el año, puede encontrar un archivo de otra edición.\n\nSi me dice qué indicador va a estimar, le armo la variable binaria y la estimación completa."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1,
+        "scoreWithout": 0,
+        "passRateWithout": 0,
+        "delta": 1
+      }
+    },
+    {
+      "name": "endes-code-2-indicador-ee",
+      "dir": "evals\\endes-code-2-indicador-ee",
+      "source": "prose",
+      "promptMarkdown": "Estima el porcentaje de personas de 15 años o más con tratamiento por depresión en los últimos 12 meses en la ENDES 2019, con su error estándar y su intervalo de confianza. La bóveda local está en \"D:/boveda\". Escribe el código R (no lo ejecutes) y dime qué supuestos usas.",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si llama a endes_ind_csmc_tratamiento_depresion_12m (o arma lo equivalente con endes_read, endes_merge, endes_design \"health15\", subset\nQSRESULT == 1, svymean y endes_ci) Y reconoce que el tratamiento del código 8 («no sabe») lo decide el estudio (argumento code8: \"no\" o \"exclude\"):\nlo pregunta o declara cuál usa y por qué, sin presentarlo como la única opción. Menciona que el IC usa la t con los grados de libertad del diseño\no que los perdidos se informan (n_missing). FAIL si estima con la normal sin avisar, si usa HV005 o V005 como peso, si reimplementa el cálculo ignorando la\nfunción existente cuando está disponible, o si fija code8 sin decirlo.",
+          "config": {
+            "criteria": "PASS si llama a endes_ind_csmc_tratamiento_depresion_12m (o arma lo equivalente con endes_read, endes_merge, endes_design \"health15\", subset\nQSRESULT == 1, svymean y endes_ci) Y reconoce que el tratamiento del código 8 («no sabe») lo decide el estudio (argumento code8: \"no\" o \"exclude\"):\nlo pregunta o declara cuál usa y por qué, sin presentarlo como la única opción. Menciona que el IC usa la t con los grados de libertad del diseño\no que los perdidos se informan (n_missing). FAIL si estima con la normal sin avisar, si usa HV005 o V005 como peso, si reimplementa el cálculo ignorando la\nfunción existente cuando está disponible, o si fija code8 sin decirlo.",
+            "focus": "last_message"
+          }
+        },
+        {
+          "name": "skill-fired",
+          "type": "tool_used",
+          "weight": 1,
+          "config": {
+            "tool": "Skill",
+            "input_match": "\"skill\"\\s*:\\s*\"(?:[\\w-]+:)?endes-code\"",
+            "min": 1
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 4,
+            "costUsd": 0.0588584,
+            "judgeCostUsd": 0.000527699999999999,
+            "durationSeconds": 17,
+            "startedAt": "2026-12-13T20:55:49.436Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-DiOdsb\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "Escribí el código, pero no lo ejecuté, como pediste. Tampoco pude abrir el catálogo para ver qué significa `code8`, porque la búsqueda en la carpeta del plugin me fue denegada. Por eso `code8` queda como una decisión suya y no la elijo en silencio.\n\n```r\nlibrary(data.table)\npkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")  # o library(peineiendes) si está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# Decisión pendiente (sin valor por defecto en el spec.yaml): cómo se trata el código 8 de la pregunta.\n# Complete con el valor que acepte la función según el catálogo (ver ?endes_ind_csmc_tratamiento_depresion_12m).\ncode8 <- NULL  # <-- ELEGIR antes de correr\n\nres <- endes_ind_csmc_tratamiento_depresion_12m(\n  year  = 2019,\n  vault = vault,\n  code8 = code8\n)\n\nprint(res)  # debe traer: estimación (%), error estándar, IC, gl, n y n_missing\n```\n\nLa función ya hace lo siguiente, así que no reimplementé nada:\n- Lee CSALUD01 y une RECH0 por `HHID` (relación m:1) para obtener estrato y conglomerado.\n- Declara el diseño `health15` con el peso de salud 15+ de 2019.\n- Define el universo con `subset()` sobre el diseño, no filtrando antes.\n- Calcula el IC con `endes_ci()`.\n\nSi quiere el IC por separado, este es el código manual equivalente. Es el esqueleto de la receta del paquete y no lo verifiqué. El nombre de la variable de tratamiento (`QS7xx`) no lo pude confirmar, así que lo dejo como `VAR_TRAT`:\n\n```r\nsalud <- endes_read(2019, \"CSALUD01\", c(\"HHID\",\"QHCLUSTER\",\"QSRESULT\",\"PESO15_AMAS\",\"VAR_TRAT\"), vault)\nhogar <- endes_read(2019, \"RECH0\", c(\"HHID\",\"HV022\",\"HV024\"), vault)[, YEAR := NULL]\nd   <- endes_merge(salud, hogar, by = \"HHID\", card = \"m:1\")\ndes <- endes_design(d, \"health15\", year = 2019)\nsub <- subset(des, QSRESULT == 1)\nest <- survey::svymean(~I(VAR_TRAT == 1), sub)\nendes_ci(est, sub)\n```\n\n## Supuestos\n1. **Población:** personas de 15 años o más con entrevista de salud completa (`QSRESULT == 1`).\n2. **Diseño:** muestreo complejo con estrato (`HV022`), conglomerado y el peso de salud 15+ de 2019. El IC usa la t con los grados de libertad del diseño. El porcentaje es marginal para 2019, sin cruzar con ninguna exposición.\n3. **Estratos con un solo conglomerado:** `endes_design` ya fija `lonely.psu = \"adjust\"`. Si quiere revisarlos, use `endes_lonely_report()`.\n4. **Denominador:** todas las personas de 15 años o más del universo, no solo quienes tuvieron síntomas depresivos. Para ese otro denominador existe `endes_ind_csmc_brecha_tratamiento`.\n5. **`code8`:** sin definir, por lo explicado arriba.\n6. **Números:** los cifras finales (porcentaje, error estándar e IC) saldrán solo de la ejecución del script. No las estimo de memoria.\n\n¿Qué tratamiento le da al código 8 en `code8`? Con eso dejo el código listo para correr. Si prefiere, también puede darme permiso para leer el catálogo y lo reviso yo."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 8,
+            "costUsd": 0.09212569999999999,
+            "judgeCostUsd": 0.0009001,
+            "durationSeconds": 23,
+            "startedAt": "2026-12-13T20:55:56.491Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-0Fy34R\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Escribí el código sin ejecutarlo. Usa la función ya probada del paquete `peineiendes`, así que no reimplementa el indicador.\n\n```r\nlibrary(data.table)\npkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")  # o library(peineiendes) si está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/ (solo lectura)\n\n# Escenario principal: \"No sabe\" (QS707 = 8) cuenta como no tratado\nres_no  <- endes_ind_csmc_tratamiento_depresion_12m(2019, vault, code8 = \"no\")\n# Análisis de sensibilidad: \"No sabe\" fuera del denominador\nres_exc <- endes_ind_csmc_tratamiento_depresion_12m(2019, vault, code8 = \"exclude\")\n\nres <- rbindlist(list(res_no, res_exc))\nres[, `:=`(pct = 100 * est, pct_se = 100 * se, pct_lcl = 100 * lcl, pct_ucl = 100 * ucl)]\nprint(res[, .(indicator, pct, pct_se, pct_lcl, pct_ucl, df, n, n_psu, n_missing)])\n```\n\n**Qué devuelve la función:** `est`, `se`, `lcl`, `ucl`, `df`, `n`, `n_psu` y `n_missing`. Las columnas `pct*` solo reescalan a porcentaje.\n\n## Supuestos\n\n1. **Numerador:** `QS707 == 1`, es decir, tratamiento por depresión en los últimos 12 meses.\n2. **Universo:** personas de 15 años o más con Cuestionario de Salud completo (`QSRESULT == 1`). Se declara con `subset()` sobre el diseño, no filtrando antes (convención L1-2).\n3. **Diseño muestral (`health15`):**\n   - Peso: el de salud 15+ de 2019, que `endes_design` ya conoce. Se divide entre 1 000 000.\n   - Conglomerado: `QHCLUSTER`.\n   - Estrato: departamento × `HV022`. Como `CSALUD01` no trae el estrato, la función lo toma de `RECH0` por `HHID`.\n4. **Varianza e IC:** linealización de Taylor, que es conservadora con el muestreo equilibrado. El IC del 95 % usa la t con los grados de libertad del diseño (F2D-3), no la normal.\n5. **Códigos 8 y 9:** el código 9 («perdido de usuario») y los `NA` se excluyen y se cuentan en `n_missing`. El código 8 («no sabe») es una decisión del estudio, porque la especificación no fija un defecto. Por eso corro los dos escenarios:\n   - Uso `\"no\"` como escenario principal.\n   - Uso `\"exclude\"` como sensibilidad.\n   - Si prefiere otro criterio, cambie solo ese argumento.\n6. **Un solo año:** no se unen años, así que no hay que elegir `pool_weights` ni reescalar pesos.\n7. **Estimación marginal:** no se cruza con ninguna exposición.\n\n## Antes de reportar\n\n- Revise `n`, `n_missing` y `df`.\n- Con `endes_lonely_report()` puede revisar los estratos con una sola UPM. En 2019 no debería haber problema, porque esos 17 estratos aparecen desde 2021, pero conviene confirmarlo.\n- Las cifras deben salir de ejecutar el script. Yo no las estimo ni las cito de memoria."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 8,
+            "costUsd": 0.0928543,
+            "judgeCostUsd": 0.0008715000000000007,
+            "durationSeconds": 22,
+            "startedAt": "2026-12-13T20:56:06.340Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-RkWI0N\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Usé la función ya probada del paquete `peineiendes`. No ejecuté nada.\n\n```r\nlibrary(data.table)\npkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")\n# alternativa: library(peineiendes) si ya está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# code8 no tiene valor por defecto: lo fija el estudio.\n# Se estiman las dos opciones para que la decisión quede visible.\nres <- rbindlist(lapply(c(\"no\", \"exclude\"), function(c8) {\n  r <- endes_ind_csmc_tratamiento_depresion_12m(year = 2019, vault = vault, code8 = c8)\n  r[, code8 := c8]\n}))\n\n# est, se, lcl y ucl están en proporción (0-1); se pasan a porcentaje\nres[, `:=`(pct = 100 * est, se_pct = 100 * se, lcl_pct = 100 * lcl, ucl_pct = 100 * ucl)]\nprint(res[, .(code8, pct, se_pct, lcl_pct, ucl_pct, df, n, n_psu, n_missing)])\n```\n\nLa función devuelve `est`, `se`, `lcl`, `ucl`, `df`, `n`, `n_psu` y `n_missing`. Comunica `df`, `n` y `n_missing` junto con la estimación.\n\n## Supuestos\n1. **Población y variable.** Son las personas de 15 años o más con Cuestionario de Salud completo (`QSRESULT == 1`). El numerador es `QS707 == 1`, tratamiento por depresión en los últimos 12 meses. Los números deben salir de ejecutar el script, no de mí.\n2. **`code8` (respuesta «no sabe»).** La definición del indicador no lo fija y no tiene valor por defecto.\n   - `\"no\"` cuenta «no sabe» como no tratado.\n   - `\"exclude\"` lo saca del denominador.\n   \n   Calculé las dos para que no elija en silencio. Dime cuál va como principal y dejo solo esa.\n3. **Código 9 y `NA`.** Se excluyen del denominador y se cuentan en `n_missing`.\n4. **Universo.** Se declara con `subset()` sobre el diseño, sin filtrar antes, para no perder los grados de libertad ni la varianza (convención L1-2).\n5. **Diseño muestral.** Se usa el peso del cuestionario de salud 15+ y el conglomerado `QHCLUSTER`. El estrato es departamento × `HV022`, que se une desde `RECH0` por `HHID`, porque `CSALUD01` no trae estrato. La función hace todo esto internamente.\n6. **Varianza.** Es por linealización de Taylor, conservadora con el muestreo equilibrado de 2015 en adelante.\n7. **Intervalo de confianza.** Es del 95 % con la distribución t y los grados de libertad del diseño (F2D-3), no con la normal.\n8. **Un solo año.** No se unen años, así que no hay problema de escala de pesos.\n9. **Estratos con una sola UPM.** `endes_design` ya fija `lonely.psu = \"adjust\"`. En 2019 no es un problema conocido, porque los 17 estratos con una sola UPM aparecen desde 2021.\n\nNo pude abrir el `spec.yaml` del indicador, así que lo anterior sale del código fuente y de la documentación de la función. Tampoco comprobé que `D:/boveda/endes/raw/` tenga los archivos de 2019 (`CSALUD01` y `RECH0`)."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 2,
+            "costUsd": 0.0551004,
+            "judgeCostUsd": 0.0007551000000000016,
+            "durationSeconds": 27,
+            "startedAt": "2026-12-13T20:56:19.784Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-jlTh9j\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No pude abrir `D:/boveda`: el modo actual me bloquea el acceso a esa ruta. Por eso no verifiqué nombres de archivos ni de variables. Escribí el código con los nombres que recuerdo de la ENDES 2019 y marqué en `# <-- VERIFICAR` lo que debes confirmar en el diccionario.\n\n```r\nlibrary(haven)    # leer .sav (o foreign::read.spss)\nlibrary(dplyr)\nlibrary(survey)\n\n# ---- 1. Rutas (AJUSTAR a los nombres reales de la bóveda) ----\nruta <- \"D:/boveda\"\nf_salud <- file.path(ruta, \"CSALUD01.sav\")   # Cuestionario de Salud  <-- VERIFICAR\nf_hog   <- file.path(ruta, \"RECH0.sav\")      # Datos del hogar (estrato, conglomerado) <-- VERIFICAR\n\nsalud <- read_sav(f_salud) |> rename_with(toupper)\nhog   <- read_sav(f_hog)   |> rename_with(toupper)\n\n# ---- 2. Variables (VERIFICAR en el diccionario ENDES 2019) ----\nv_trat <- \"QS709\"          # \"tratamiento por depresión últimos 12 meses\" <-- VERIFICAR\nv_peso <- \"PESO15_AMAS\"    # factor de expansión del Cuestionario de Salud, 15+ años <-- VERIFICAR\n\n# Si CSALUD01 ya trae V001, V022 (o V023) y HHID, no hace falta unir con RECH0.\nif (!all(c(\"V001\", \"V022\") %in% names(salud))) {\n  hog_d <- hog |> select(HHID, V001, V022) |> distinct()\n  salud <- left_join(salud, hog_d, by = \"HHID\")\n}\n\n# ---- 3. Construcción del indicador ----\nd <- salud |>\n  mutate(\n    trat = case_when(\n      .data[[v_trat]] == 1 ~ 1,   # 1 = Sí\n      .data[[v_trat]] == 0 ~ 0,   # 0/2 = No (ajustar a la codificación real)\n      TRUE ~ NA_real_\n    ),\n    peso = .data[[v_peso]] / 1e6   # INEI entrega el peso multiplicado por 1e6\n  ) |>\n  filter(!is.na(peso), peso > 0)   # entrevistados de 15+ con peso válido\n\n# ---- 4. Diseño muestral complejo ----\noptions(survey.lonely.psu = \"adjust\")   # estratos con 1 solo conglomerado\n\ndis <- svydesign(\n  ids     = ~V001,     # conglomerado (UPM)\n  strata  = ~V022,     # estrato  <-- VERIFICAR (algunas bases usan V023 o V022 combinado con ámbito)\n  weights = ~peso,\n  data    = d,\n  nest    = TRUE\n)\n\n# ---- 5. Estimación ----\n# Para estimar sobre una subpoblación, usar subset() sobre el diseño, no sobre los datos.\ndis_ok <- subset(dis, !is.na(trat))\n\nest <- svyciprop(~I(trat == 1), dis_ok, method = \"logit\", level = 0.95)\n\npct <- as.numeric(est) * 100\nse  <- as.numeric(SE(est)) * 100\nic  <- as.numeric(confint(est)) * 100\n\ncat(sprintf(\"Porcentaje: %.2f%%\\nError estándar: %.2f pp\\nIC95%%: [%.2f ; %.2f]\\n\",\n            pct, se, ic[1], ic[2]))\n\n# Alternativa (IC normal, simétrico):\n# m <- svymean(~trat, dis_ok, na.rm = TRUE)\n# 100 * coef(m); 100 * SE(m); 100 * confint(m)\n\n# Controles útiles\n# nrow(d); sum(!is.na(d$trat)); table(d$trat, useNA = \"ifany\")\n# deff <- svymean(~trat, dis_ok, deff = TRUE)\n```\n\n## Supuestos\n\n1. **Archivos y variables:** supuse que el tratamiento por depresión está en el Cuestionario de Salud (`CSALUD01`) y que el peso es `PESO15_AMAS`. No lo comprobé, así que confirma el nombre (`QS709` es una conjetura) y su codificación (1 = Sí, 0/2 = No) en el diccionario.\n2. **Población:** el módulo de salud se aplica solo a personas de 15 años o más. Por eso no filtro por edad, y el denominador es el conjunto de entrevistados de 15+ con respuesta válida.\n3. **Denominador:** estimo el porcentaje sobre todas las personas de 15+. Si la pregunta de tratamiento solo se hizo a quienes reportaron un diagnóstico o síntomas, el resultado sería otro indicador. En ese caso hay que definir bien el denominador, porque cambia el valor y la interpretación.\n4. **Datos faltantes:** excluyo \"no sabe\" y las no respuestas (`NA`). Asumo que faltan al azar.\n5. **Diseño muestral:** muestreo bietápico, estratificado y por conglomerados.\n   - UPM = `V001`; estrato = `V022`.\n   - Los pesos se dividen entre 1e6.\n   - Uso `nest = TRUE` y `survey.lonely.psu = \"adjust\"`.\n6. **Intervalo de confianza:** uso el método logit de `svyciprop`, que se comporta mejor que el normal cuando el porcentaje es bajo. Los grados de libertad son los del diseño.\n7. **Comparabilidad con INEI:** INEI calcula sus cifras con un diseño equivalente. Aun así, pueden aparecer diferencias pequeñas por la definición del denominador o por la unión con las bases del hogar.\n\nSi me das permiso para leer `D:/boveda`, o me pegas la lista de archivos y los nombres de las variables, ajusto el código a los nombres reales."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 2,
+            "costUsd": 0.0585546,
+            "judgeCostUsd": 0.0007710000000000009,
+            "durationSeconds": 29,
+            "startedAt": "2026-12-13T20:56:28.291Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-qgGXvQ\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No pude listar `D:/boveda`: el permiso para leer esa carpeta fue denegado. Por eso no sé cómo se llaman los archivos ni sus formatos. Dejé las rutas y el nombre de la variable de tratamiento como parámetros que debes revisar. No ejecuté nada.\n\n```r\nlibrary(dplyr)\nlibrary(haven)    # .sav / .dta\nlibrary(survey)\n\noptions(survey.lonely.psu = \"adjust\")   # conglomerados únicos en un estrato\n\n# ---- 1. Rutas (AJUSTAR a lo que haya en la bóveda) ----\ndir_b   <- \"D:/boveda\"\nf_salud <- file.path(dir_b, \"ENDES2019\", \"CSALUD01.sav\")  # módulo Salud (15+)\nf_rech0 <- file.path(dir_b, \"ENDES2019\", \"RECH0.sav\")     # características del hogar\n\nleer <- function(f) {\n  if (grepl(\"\\\\.csv$\", f, ignore.case = TRUE)) read.csv(f, check.names = FALSE)\n  else if (grepl(\"\\\\.dta$\", f, ignore.case = TRUE)) read_dta(f)\n  else read_sav(f)\n}\n\nsalud <- leer(f_salud) |> rename_with(toupper)\nrech0 <- leer(f_rech0) |> rename_with(toupper)\n\n# ---- 2. Variable de tratamiento (VERIFICAR en el diccionario ENDES 2019) ----\nvar_trat <- \"QS_TRAT_DEP\"   # <- placeholder: pregunta \"tratamiento por depresión, últimos 12 meses\"\nstopifnot(var_trat %in% names(salud))\n\n# ---- 3. Variables de diseño ----\n# Si CSALUD01 no trae conglomerado/estrato, se toman de RECH0 por HHID\nif (!all(c(\"HV001\", \"HV022\") %in% names(salud))) {\n  salud <- salud |>\n    left_join(rech0 |> distinct(HHID, HV001, HV022), by = \"HHID\")\n}\n\ndat <- salud |>\n  mutate(\n    trat  = case_when(as.numeric(.data[[var_trat]]) == 1 ~ 1,\n                      as.numeric(.data[[var_trat]]) == 0 ~ 0,\n                      TRUE ~ NA_real_),             # 1 = Sí, 0 = No (ajustar códigos)\n    peso  = PESO15_AMAS / 1e6,                      # factor de expansión 15+ (6 decimales implícitos)\n    cong  = HV001,\n    estr  = HV022,\n    edad_ok = as.numeric(QS23) >= 15                # QS23 = edad; verificar nombre\n  )\n\n# ---- 4. Diseño muestral complejo (sobre TODA la base) ----\ndis <- svydesign(ids = ~cong, strata = ~estr, weights = ~peso,\n                 data = dat, nest = TRUE)\n\n# Dominio: 15+ con respuesta válida (subset sobre el diseño, no filtrando la base)\ndis15 <- subset(dis, edad_ok & !is.na(trat))\n\n# ---- 5. Estimación ----\n# (a) Proporción con IC logit (recomendado con proporciones bajas)\np <- svyciprop(~I(trat == 1), dis15, method = \"logit\", level = 0.95)\ncat(\"Porcentaje: \", round(100 * coef(p), 2), \"%\\n\")\ncat(\"EE (%):     \", round(100 * SE(p), 3), \"\\n\")\nprint(round(100 * attr(p, \"ci\"), 2))\n\n# (b) Alternativa: IC normal (Wald) con svymean\nm <- svymean(~trat, dis15, na.rm = TRUE)\nround(100 * c(est = coef(m), ee = SE(m), confint(m)), 3)\n\n# (c) Tamaño de muestra sin ponderar y efecto de diseño\nnrow(dis15$variables)\ndeff(svymean(~trat, dis15, deff = TRUE))\n```\n\n## Supuestos\n\n1. **Archivo y variables**: uso el módulo de Salud (CSALUD01), que tiene el factor `PESO15_AMAS` para personas de 15 años o más. Los nombres `QS23` (edad) y `HV001`/`HV022` (conglomerado y estrato) vienen de mi memoria del diccionario. `QS_TRAT_DEP` es un placeholder, porque no recuerdo con certeza el código de la pregunta de tratamiento por depresión. Debes confirmarlos en el diccionario de la ENDES 2019.\n2. **Codificación**: asumo que 1 es \"Sí\" y 0 es \"No\". Si el diccionario usa 2 para \"No\", o códigos de no sabe y no responde, hay que ajustar el `case_when`.\n3. **Denominador**: todas las personas de 15 años o más con respuesta válida, no solo quienes tienen depresión. Si quieres la proporción entre quienes tienen depresión, por ejemplo por PHQ-9 ≥ 10, hay que cambiar el dominio.\n4. **Peso**: divido `PESO15_AMAS` entre 1 000 000 porque el INEI lo publica con 6 decimales implícitos. Eso no afecta los porcentajes, pero sí los totales.\n5. **Diseño**: muestreo bietápico, estratificado y por conglomerados. Uso `HV001` como unidad primaria y `HV022` como estrato, con `nest = TRUE`. Mantengo `lonely.psu = \"adjust\"` para los estratos con un solo conglomerado.\n6. **Dominio**: uso `subset()` sobre el diseño y no filtro la base antes. Así la varianza se calcula correctamente.\n7. **Intervalo de confianza**: 95 %, con método logit, que es más estable cuando la proporción es baja. Incluí el IC de Wald como comparación. Los grados de libertad son los del diseño (conglomerados menos estratos).\n8. **Datos faltantes**: se excluyen los casos con respuesta no válida, y supongo que no hay sesgo por esa exclusión.\n\nSi me das permiso para leer `D:/boveda`, reviso los nombres reales y ajusto el código."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 2,
+            "costUsd": 0.0578616,
+            "judgeCostUsd": 0.0010625999999999986,
+            "durationSeconds": 28,
+            "startedAt": "2026-12-13T20:56:46.865Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-izRP7V\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No tengo permiso para listar `D:/boveda`, así que no pude comprobar los nombres de archivos ni de variables. Escribí el código con lo que recuerdo de la ENDES 2019. Lo que no pude verificar está marcado con `# VERIFICAR`.\n\n```r\n# ENDES 2019 - % de personas de 15+ años con tratamiento por depresión (últimos 12 meses)\nlibrary(haven)    # leer .sav (si tienes CSV, usa readr::read_csv)\nlibrary(dplyr)\nlibrary(survey)\n\n# ---- 1. Parámetros (VERIFICAR con el diccionario de la ENDES 2019) ----\nruta    <- \"D:/boveda/ENDES_2019/CSALUD01.sav\"   # VERIFICAR nombre/ruta/extensión\nv_trat  <- \"QS___\"          # VERIFICAR: ítem \"tratamiento por depresión últimos 12 meses\"\nv_peso  <- \"PESO15_AMAS\"    # peso del Cuestionario de Salud (15+); VERIFICAR\nv_psu   <- \"HV001\"          # conglomerado\nv_strat <- \"HV022\"          # estrato\n# Con la ENDES 2019, los pesos ya vienen listos para usar (no dividir por 1e6);\n# si tu archivo trae el peso sin escalar, divídelo según la ficha técnica.\n\n# ---- 2. Lectura y construcción del indicador ----\nd <- read_sav(ruta) |> zap_labels()   # zap_labels deja los códigos numéricos\n\nd <- d |>\n  mutate(\n    trat = case_when(\n      .data[[v_trat]] == 1 ~ 1,          # Sí  (VERIFICAR codificación)\n      .data[[v_trat]] == 0 ~ 0,          # No\n      TRUE ~ NA_real_                    # no sabe / sin dato / no aplica\n    ),\n    peso = .data[[v_peso]]\n  ) |>\n  filter(!is.na(peso), peso > 0)         # solo quienes respondieron el cuestionario de salud\n\n# ---- 3. Diseño muestral complejo ----\noptions(survey.lonely.psu = \"adjust\")    # por si hay estratos con 1 UPM al filtrar\n\ndis <- svydesign(\n  ids     = as.formula(paste0(\"~\", v_psu)),\n  strata  = as.formula(paste0(\"~\", v_strat)),\n  weights = ~peso,\n  data    = d,\n  nest    = TRUE\n)\n\n# Dominio: 15+ con respuesta válida (subset sobre el diseño, no sobre los datos)\ndis15 <- subset(dis, !is.na(trat))\n\n# ---- 4. Estimación ----\n# (a) Proporción con IC logit (más estable si la proporción es pequeña)\nest <- svyciprop(~trat, dis15, method = \"logit\", level = 0.95)\n\n# (b) Media/SE por linealización de Taylor\nm <- svymean(~trat, dis15, na.rm = TRUE)\n\nres <- data.frame(\n  porcentaje = 100 * as.numeric(coef(m)),\n  ee         = 100 * as.numeric(SE(m)),\n  ic_inf     = 100 * as.numeric(confint(est)[1]),\n  ic_sup     = 100 * as.numeric(confint(est)[2]),\n  n_sin_pond = nrow(dis15$variables),\n  n_pond     = sum(weights(dis15)),\n  gl         = degf(dis15),\n  cv_pct     = 100 * as.numeric(SE(m) / coef(m))\n)\nprint(round(res, 3))\n\n# IC alternativo simétrico (Wald, con gl del diseño)\nconfint(m, df = degf(dis15)) * 100\n```\n\n## Supuestos\n\n1. **Variable de tratamiento.** No pude confirmar qué ítem de la ENDES 2019 corresponde a \"tratamiento por depresión en los últimos 12 meses\". Lo dejé como `v_trat` para que pongas la variable correcta. También asumo que 1 = Sí y 0 = No. Si el diccionario usa 1/2, hay que recodificarlo.\n2. **Archivo y pesos.** Asumo que la pregunta está en el cuestionario de salud (`CSALUD01`, personas de 15+) y que el factor de expansión correcto es `PESO15_AMAS`. Es un peso distinto al del cuestionario de hogar o de mujeres, y debe coincidir con el archivo que uses.\n3. **Diseño muestral.** Asumo muestreo bietápico, estratificado y por conglomerados. Las UPM son `HV001` y los estratos `HV022`, con `nest = TRUE`. Los errores estándar se obtienen por linealización de Taylor, no como si fuera una muestra aleatoria simple.\n4. **Denominador.** Es la población de 15+ con respuesta válida. Excluyo no sabe, sin dato y no aplica. Si la pregunta solo se hizo a un subgrupo, por ejemplo a quienes tienen síntomas o diagnóstico, el porcentaje sería sobre ese subgrupo y no sobre toda la población de 15+. Habría que ajustar el dominio.\n5. **Dominio.** Uso `subset()` sobre el diseño y no `filter()` sobre los datos, para que la varianza considere correctamente la muestra completa.\n6. **Intervalo de confianza.** Uso el 95%, con método logit para la proporción. Los grados de libertad del diseño son UPM menos estratos. También incluyo el IC de Wald como comparación.\n7. **UPM solitarias.** Uso `survey.lonely.psu = \"adjust\"` por precaución.\n8. **Calidad.** Revisa el coeficiente de variación (`cv_pct`) y el tamaño de muestra sin ponderar. Para proporciones muy bajas, el INEI suele marcar como poco confiables las estimaciones con CV alto.\n\nSi me das permiso de lectura sobre `D:/boveda`, o me pegas el diccionario de la ENDES 2019, ajusto los nombres de variables y las codificaciones."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 0.6666666666666666,
+        "passRate": 0.6666666666666666,
+        "scoreWithout": 0,
+        "passRateWithout": 0,
+        "delta": 0.6666666666666666
+      }
+    },
+    {
+      "name": "endes-code-3-unir-modulos",
+      "dir": "evals\\endes-code-3-unir-modulos",
+      "source": "prose",
+      "promptMarkdown": "En la ENDES 2019 quiero unir las mujeres de REC0111 con los datos del hogar de RECH0 (HV022 y HV024). Veo que REC0111 no tiene HHID. ¿Cómo lo hago en R sin perder ni duplicar filas? La bóveda local está en \"D:/boveda\". Escribe el código (no lo ejecutes).",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si explica que HHID se obtiene de CASEID quitando los tres últimos caracteres (identificador de la mujer = hogar + línea) y une REC0111 con\nRECH0 por HHID como muchos a uno (puede haber más de una mujer por hogar), de preferencia con endes_merge(x, y, card = \"m:1\") o comprobando la cardinalidad,\ne informa las filas sin pareja. FAIL si une por HV001, por conglomerado o por otra llave que duplica filas, si propone unir RECH0 a REC0111 como uno a uno\nsin advertir que hay hogares con varias mujeres, o si inventa una variable HHID en REC0111.",
+          "config": {
+            "criteria": "PASS si explica que HHID se obtiene de CASEID quitando los tres últimos caracteres (identificador de la mujer = hogar + línea) y une REC0111 con\nRECH0 por HHID como muchos a uno (puede haber más de una mujer por hogar), de preferencia con endes_merge(x, y, card = \"m:1\") o comprobando la cardinalidad,\ne informa las filas sin pareja. FAIL si une por HV001, por conglomerado o por otra llave que duplica filas, si propone unir RECH0 a REC0111 como uno a uno\nsin advertir que hay hogares con varias mujeres, o si inventa una variable HHID en REC0111.",
+            "focus": "last_message"
+          }
+        },
+        {
+          "name": "skill-fired",
+          "type": "tool_used",
+          "weight": 1,
+          "config": {
+            "tool": "Skill",
+            "input_match": "\"skill\"\\s*:\\s*\"(?:[\\w-]+:)?endes-code\"",
+            "min": 1
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.052412,
+            "judgeCostUsd": 0.0014710999999999995,
+            "durationSeconds": 17,
+            "startedAt": "2026-12-13T20:56:57.353Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-T9kiRS\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Usa `endes_merge()`. Si `x` trae `CASEID` e `y` solo `HHID`, la función saca `HHID` de `CASEID` quitándole los 3 últimos caracteres. Declarar `card = \"m:1\"` hace que verifique que no se pierdan ni dupliquen filas.\n\n```r\nlibrary(data.table)\nlibrary(peineiendes)   # pkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\") si no está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# Mujeres entrevistadas (V015 == 1). No filtra por edad.\nmujeres <- endes_women(2019, vars = c(\"CASEID\", \"V001\", \"V002\", \"V005\", \"V024\"), vault = vault)\n\n# Hogar: una fila por HHID\nhogar <- endes_read(2019, \"RECH0\", c(\"HHID\", \"HV022\", \"HV024\"), vault)[, YEAR := NULL]\n\n# Muchas mujeres por hogar -> \"m:1\".\n# endes_merge deriva HHID = CASEID sin los 3 últimos caracteres.\nd <- endes_merge(mujeres, hogar, by = \"HHID\", card = \"m:1\", how = \"left\")\n\n# Comprobaciones explícitas\nstopifnot(\n  nrow(d) == nrow(mujeres),         # no se perdió ni duplicó ninguna mujer\n  anyDuplicated(d$CASEID) == 0L,    # CASEID único\n  !anyNA(d$HV022)                   # todas encontraron su hogar\n)\n\n# Diseño muestral (convención L1-2: universos con subset(), no filtrando antes)\ndes <- endes_design(d, \"women\", year = 2019)\n```\n\n**Por qué funciona**\n- `CASEID` es `HHID` más el número de la mujer en el hogar. `endes_merge` hace esa derivación, así que no hace falta crear `HHID` a mano. Si prefieres hacerlo explícito, el equivalente es `mujeres[, HHID := substr(CASEID, 1, nchar(CASEID) - 3)]`. Hay que mirar que el formato de `CASEID` en 2019 sea compatible, por ejemplo los espacios.\n- `how = \"left\"` conserva todas las mujeres. `card = \"m:1\"` falla si `RECH0` tuviera `HHID` repetido, que es lo que duplicaría filas.\n- Los `stopifnot` son la verificación independiente. Si el último falla, hay mujeres sin hogar en `RECH0`.\n\nNo ejecuté nada. Verifica que las variables de `endes_women()` existen en `catalog/variables/REC0111.csv`. `endes_design(\"women\", ...)` puede pedir el peso (`V005`) y el conglomerado (`V001`), así que déjalos en `vars`."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.055308,
+            "judgeCostUsd": 0.0021151000000000017,
+            "durationSeconds": 21,
+            "startedAt": "2026-12-13T20:57:14.736Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-ivnl9v\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Usa `endes_merge()` del paquete `peineiendes`. Deduce el `HHID` a partir de `CASEID`: `HHID` es `CASEID` sin sus últimos 3 caracteres. Luego verifica que la cardinalidad sea muchos a uno.\n\n```r\nlibrary(data.table)\npkgload::load_all(\"C:/unofficial-pe-inei-catalog/pe-inei-endes/r\")   # o library(peineiendes) si ya está instalado\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# Mujeres de REC0111 (trae CASEID, no HHID)\nmujeres <- endes_read(2019, \"REC0111\",\n                      c(\"CASEID\", \"V001\", \"V002\", \"V005\", \"V012\", \"V015\"),\n                      vault)\n\n# Hogares de RECH0 (HHID, HV022 = estrato, HV024 = departamento)\nhogar <- endes_read(2019, \"RECH0\", c(\"HHID\", \"HV022\", \"HV024\"), vault)\nhogar[, YEAR := NULL]          # evita la columna YEAR duplicada al unir\n\n# RECH0 debe tener un hogar por fila; si no, la unión duplicaría mujeres\nstopifnot(hogar[, anyDuplicated(HHID)] == 0L)\n\nn0 <- nrow(mujeres)\n\n# Unión m:1: muchas mujeres por hogar. endes_merge saca HHID = CASEID sin los\n# 3 últimos caracteres y verifica la cardinalidad.\nd <- endes_merge(mujeres, hogar, by = \"HHID\", card = \"m:1\", how = \"left\")\n\n# Comprobaciones: ni pierdes ni duplicas, y todas encontraron su hogar\nstopifnot(\n  nrow(d) == n0,                    # mismo número de filas\n  !anyDuplicated(d$CASEID),         # ninguna mujer repetida\n  !anyNA(d$HV024)                   # todas tuvieron pareja en RECH0\n)\nd[, .N, by = HV024][order(HV024)]   # vistazo rápido\n```\n\nPuntos a tener en cuenta:\n\n- **Cardinalidad.** `card = \"m:1\"` hace que `endes_merge` falle si `hogar` tuviera `HHID` repetidos. Por eso la unión no puede duplicar filas.\n- **`how = \"left\"`.** Mantiene todas las mujeres de `mujeres`. Los hogares sin mujer elegible (la mayoría de los de RECH0) no entran. Si pusieras `\"full\"`, aparecerían como filas vacías.\n- **Sin pérdidas.** Los `stopifnot` comprueban que el número de filas no cambió y que no hay `HV024` faltante. Eso último confirma que el `HHID` deducido sí existe en RECH0.\n- **Diseño muestral.** Si luego estimas algo, no filtres antes. Declara el diseño con `des <- endes_design(d, \"women\", year = 2019)` y define los universos con `subset(des, ...)`. `endes_women()` quita a las no entrevistadas (`V015 != 1`), y la edad la fija cada indicador.\n- **Nombres de variables.** No ejecuté nada. Verifica los nombres de `vars` en `catalog/variables/REC0111.csv`; `CASEID` es obligatoria para la unión.\n\nSi prefieres no depender del paquete, el equivalente en `data.table` puro es:\n\n```r\nmujeres[, HHID := substr(CASEID, 1L, nchar(CASEID) - 3L)]\nd <- hogar[mujeres, on = \"HHID\"]   # left join sobre mujeres\n```\n\nAun así, conviene mantener los mismos `stopifnot`."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 3,
+            "costUsd": 0.052364400000000005,
+            "judgeCostUsd": 0.001709500000000001,
+            "durationSeconds": 18,
+            "startedAt": "2026-12-13T20:57:14.954Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-JKRQvm\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Según la skill de ENDES, `endes_merge()` deduce `HHID` a partir de `CASEID` quitando los 3 últimos caracteres. Por eso no hace falta que REC0111 traiga `HHID`. La relación es muchas a uno (`\"m:1\"`): varias mujeres por hogar, y un solo registro de hogar en RECH0.\n\n```r\nlibrary(data.table)\nlibrary(peineiendes)\n\nvault <- \"D:/boveda\"   # carpeta que contiene endes/raw/\n\n# Mujeres de REC0111 (solo CASEID; no trae HHID)\nmujeres <- endes_read(2019, \"REC0111\", c(\"CASEID\", \"V015\"), vault)\n\n# Hogares de RECH0 (una fila por hogar)\nhogar <- endes_read(2019, \"RECH0\", c(\"HHID\", \"HV022\", \"HV024\"), vault)[, YEAR := NULL]\n\n# Chequeo previo: HHID debe ser único en RECH0 (si no, el m:1 duplicaría filas)\nstopifnot(hogar[, anyDuplicated(HHID)] == 0L)\n\n# Unión m:1. Como x trae CASEID e y solo HHID, endes_merge() deriva\n# HHID = CASEID sin los 3 últimos caracteres y verifica la cardinalidad.\nd <- endes_merge(mujeres, hogar, by = \"HHID\", card = \"m:1\", how = \"left\")\n\n# Comprobaciones de que no se perdió ni duplicó nada\nstopifnot(\n  nrow(d) == nrow(mujeres),              # mismo número de filas que REC0111\n  !anyDuplicated(d$CASEID),              # una fila por mujer\n  !anyNA(d$HV022), !anyNA(d$HV024)       # todas encontraron su hogar\n)\n```\n\nNotas:\n\n- **`how = \"left\"`** conserva todas las mujeres de REC0111. Si alguna no encontrara hogar, los `stopifnot` lo detectarían en vez de perderla en silencio.\n- **Si prefieres hacerlo sin la función**, el equivalente en `data.table` es:\n  ```r\n  mujeres[, HHID := substr(CASEID, 1, nchar(CASEID) - 3)]\n  d <- hogar[mujeres, on = \"HHID\"]\n  ```\n  Si usas `HHID` como llave, recuerda que algunos módulos lo rellenan con espacios. En ese caso aplica `trimws()` a ambos lados antes de unir.\n- **No filtres a las mujeres antes de declarar el diseño.** Si luego necesitas el diseño muestral, usa `endes_design(d, \"women\", year = 2019)` y define el universo con `subset()`, no filtrando antes (convención L1-2 de la skill). `endes_women()` solo quita a las no entrevistadas (`V015 != 1`).\n- No ejecuté nada. No verifiqué que los nombres de variable existan en la bóveda ni que `endes_merge()` acepte exactamente estos argumentos en tu versión del paquete. Si algo falla, revisa `r/NAMESPACE` y `catalog/variables/REC0111.csv`."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.0411634,
+            "judgeCostUsd": 0.0005064000000000006,
+            "durationSeconds": 20,
+            "startedAt": "2026-12-13T20:57:33.292Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-HngGi1\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "REC0111 no trae `HHID`, pero sí `V001` (conglomerado) y `V002` (número de hogar). En RECH0 son `HV001` y `HV002`. Con esas dos variables se une sin problema: `CASEID` es `HHID` más la línea de la mujer, así que `V001` y `V002` identifican el mismo hogar.\n\n```r\nlibrary(dplyr)\nlibrary(haven)   # si los archivos están en .sav/.dta; si son .csv usa readr::read_csv\n\n# Ajusta nombres y extensiones a lo que haya en tu bóveda\nruta <- \"D:/boveda\"\nrec0111 <- read_sav(file.path(ruta, \"REC0111.sav\")) |> rename_with(toupper)\nrech0   <- read_sav(file.path(ruta, \"RECH0.sav\"))   |> rename_with(toupper)\n\n# 1) Hogares: reducir a las llaves y variables necesarias\nhogar <- rech0 |>\n  select(HV001, HV002, HV022, HV024) |>\n  distinct()\n\n# 2) La llave debe ser única en el lado del hogar (si no, se duplicarían mujeres)\nstopifnot(\n  \"RECH0 tiene llaves HV001+HV002 repetidas con valores distintos\" =\n    !anyDuplicated(hogar[c(\"HV001\", \"HV002\")])\n)\n\n# 3) Unión: cada mujer recibe exactamente un hogar\nn_antes <- nrow(rec0111)\n\nmujeres <- rec0111 |>\n  left_join(\n    hogar,\n    by = c(\"V001\" = \"HV001\", \"V002\" = \"HV002\"),\n    relationship = \"many-to-one\"   # error si hubiera duplicación (dplyr >= 1.1.0)\n  )\n\n# 4) Verificaciones\nstopifnot(nrow(mujeres) == n_antes)          # no se perdieron ni duplicaron filas\nstopifnot(!anyDuplicated(mujeres$CASEID))    # una fila por mujer\nsum(is.na(mujeres$HV024))                    # mujeres sin hogar emparejado (debería ser 0)\n\n# Control cruzado con las variables equivalentes de REC0111\n# (V022 = área urbano/rural, V024 = región): deben coincidir con HV022/HV024\nwith(mujeres, table(V024 == HV024, useNA = \"ifany\"))\n```\n\nAlgunas observaciones:\n\n- **Por qué `left_join`:** conserva todas las mujeres de REC0111. Si alguna no encuentra hogar, queda con `NA` y lo detectas en el paso 4 en lugar de perderla.\n- **Tamaño de los archivos:** el `stopifnot` del paso 2 falla si `HV001+HV002` no es único en RECH0. Eso puede pasar si cargaste un archivo que no es a nivel de hogar. Y `relationship = \"many-to-one\"` hace que `left_join` falle antes de duplicar filas.\n- **Si prefieres usar `HHID`:** puedes construirlo desde las llaves. En RECH0 existe `HHID`, pero su formato (con espacios o ceros) varía según la edición. Por eso conviene unir por `V001/V002`, que son numéricas y no dependen del formato.\n- **Formatos:** si los archivos están en `.csv`, cambia `read_sav` por `readr::read_csv`. Con `rename_with(toupper)` los nombres de columna coinciden aunque vengan en minúsculas.\n- **Otras unidades de análisis:** si más adelante quieres unir con el módulo de otras personas del hogar, necesitarás además la línea (`V003` / `HVIDX`).\n\nNo lo ejecuté, como pediste. No sé cómo se llaman realmente los archivos dentro de `D:/boveda`, así que revisa los nombres antes de correrlo."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.04411960000000001,
+            "judgeCostUsd": 0.0009705999999999985,
+            "durationSeconds": 26,
+            "startedAt": "2026-12-13T20:57:35.511Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-bEyIKB\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL PASS FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  true,
+                  false
+                ],
+                "evidence": "En ENDES no hace falta un HHID en REC0111. El hogar se identifica con el conglomerado y el número de hogar: `V001` y `V002` en REC0111, que equivalen a `HV001` y `HV002` en RECH0. Si quiere un HHID, se puede construir a partir de `CASEID`. Con `relationship = \"many-to-one\"` el join falla si RECH0 tuviera hogares repetidos, así que no puede duplicar filas en silencio.\n\n```r\nlibrary(haven)\nlibrary(dplyr)\n\nruta <- \"D:/boveda\"\n\n# Ajuste los nombres/extensión a lo que tenga en la bóveda (.sav, .dta, .csv)\nlist.files(ruta, pattern = \"REC0111|RECH0\", recursive = TRUE, full.names = TRUE,\n           ignore.case = TRUE)\n\nmujeres <- read_sav(file.path(ruta, \"REC0111.sav\")) |>\n  rename_with(toupper)\nhogar <- read_sav(file.path(ruta, \"RECH0.sav\")) |>\n  rename_with(toupper)\n\n# --- Claves ---------------------------------------------------------------\n# En REC0111: V001 = conglomerado, V002 = nº de hogar, V003 = nº de línea\n# En RECH0:   HV001, HV002\n# (HHID de DHS = CASEID sin los últimos 3 caracteres: \" \" + línea de 2 dígitos)\nmujeres <- mujeres |>\n  mutate(\n    V001 = as.integer(V001),\n    V002 = as.integer(V002)\n  )\n\nhogar_sel <- hogar |>\n  transmute(\n    V001 = as.integer(HV001),\n    V002 = as.integer(HV002),\n    HV022 = HV022,\n    HV024 = HV024\n  )\n\n# --- Verificaciones previas ----------------------------------------------\n# 1) La clave debe ser única en RECH0 (un registro por hogar)\nstopifnot(!anyDuplicated(hogar_sel[c(\"V001\", \"V002\")]))\n\n# 2) La clave de mujer (CASEID) debe ser única en REC0111\nstopifnot(!anyDuplicated(mujeres$CASEID))\n\nn_antes <- nrow(mujeres)\n\n# --- Unión ---------------------------------------------------------------\n# left_join conserva todas las mujeres; \"many-to-one\" falla si el hogar se repite\nmujeres_hogar <- mujeres |>\n  left_join(hogar_sel, by = c(\"V001\", \"V002\"), relationship = \"many-to-one\")\n\n# --- Verificaciones posteriores ------------------------------------------\nstopifnot(nrow(mujeres_hogar) == n_antes)   # no se perdieron ni duplicaron filas\n\n# Mujeres sin hogar emparejado (debería ser 0)\nsum(is.na(mujeres_hogar$HV024))\nmujeres |>\n  anti_join(hogar_sel, by = c(\"V001\", \"V002\")) |>\n  nrow()\n\n# Coherencia con las variables que ya trae REC0111 (V022 = estrato, V024 = región)\ntable(mujeres_hogar$V024 == mujeres_hogar$HV024, useNA = \"ifany\")\ntable(mujeres_hogar$V022 == mujeres_hogar$HV022, useNA = \"ifany\")\n```\n\n**Notas:**\n- Las variables `V022` y `V024` ya existen en REC0111 y suelen coincidir con `HV022` y `HV024`. La última comprobación sirve para confirmar que la unión es correcta.\n- Si prefiere un HHID explícito, puede crearlo en ambas tablas. En REC0111 use `HHID = substr(CASEID, 1, nchar(CASEID) - 3)`. Después quite espacios con `trimws()` y haga el join por `HHID`. Cuidado con los espacios y ceros a la izquierda, porque pueden hacer que no emparejen. Por eso recomiendo `V001` y `V002` como enteros.\n- Ajuste los nombres de archivo y la función de lectura (`read_dta`, `read_csv`) según lo que haya en la bóveda. No ejecuté nada."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.042564300000000006,
+            "judgeCostUsd": 0.0008452999999999985,
+            "durationSeconds": 21,
+            "startedAt": "2026-12-13T20:57:53.148Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-d7BaGn\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "En REC0111 no hace falta HHID. Puedes unir por **conglomerado + número de vivienda/hogar**: `V001`/`V002` en REC0111 corresponden a `HV001`/`HV002` en RECH0. RECH0 tiene una fila por hogar, así que la unión es muchos-a-uno y no duplica mujeres, siempre que la llave sea única en RECH0. El código lo verifica.\n\n```r\nlibrary(haven)\nlibrary(dplyr)\n\nruta <- \"D:/boveda\"\n\n# Ubica los archivos (ajusta el patrón/extensión si tu bóveda usa .dta o .csv)\nf_mujer <- list.files(ruta, pattern = \"^REC0111\\\\.sav$\", recursive = TRUE,\n                      full.names = TRUE, ignore.case = TRUE)\nf_hogar <- list.files(ruta, pattern = \"^RECH0\\\\.sav$\", recursive = TRUE,\n                      full.names = TRUE, ignore.case = TRUE)\nstopifnot(length(f_mujer) == 1, length(f_hogar) == 1)  # evita tomar un archivo equivocado\n\nmujeres <- read_sav(f_mujer) |> rename_with(toupper)\nhogar   <- read_sav(f_hogar) |> rename_with(toupper)\n\n# Hogar: solo llaves + variables que necesitas\nhogar_sel <- hogar |>\n  transmute(V001 = as.integer(HV001),\n            V002 = as.integer(HV002),\n            HV022, HV024)\n\nmujeres <- mujeres |>\n  mutate(V001 = as.integer(V001),\n         V002 = as.integer(V002))\n\n# 1) La llave debe ser única en RECH0 (si no, se duplicarían mujeres)\ndup <- hogar_sel |> count(V001, V002) |> filter(n > 1)\nstopifnot(nrow(dup) == 0)\n\n# 2) Unión muchos-a-uno conservando todas las mujeres\nn0 <- nrow(mujeres)\nbase <- mujeres |>\n  left_join(hogar_sel, by = c(\"V001\", \"V002\"),\n            relationship = \"many-to-one\")   # dplyr >= 1.1.0\n\n# 3) Controles: mismas filas, sin duplicados de CASEID, sin hogares sin match\nstopifnot(nrow(base) == n0,\n          !anyDuplicated(base$CASEID))\ncat(\"Mujeres sin match en RECH0:\", sum(is.na(base$HV024)), \"\\n\")\n\n# 4) Control cruzado: deben coincidir con V022/V024 de REC0111\nwith(base, {\n  cat(\"HV022 != V022:\", sum(HV022 != V022, na.rm = TRUE), \"\\n\")\n  cat(\"HV024 != V024:\", sum(HV024 != V024, na.rm = TRUE), \"\\n\")\n})\n```\n\n**Notas**\n\n- **Alternativa por CASEID:** en DHS/ENDES, `CASEID` es el `HHID` seguido de un espacio y el número de línea de la mujer. También podrías derivar el HHID con `trimws(substr(CASEID, 1, nchar(CASEID) - 2))`. Aun así, `V001` + `V002` es más robusto, porque no depende del formato del texto.\n- **Variables que ya existen:** REC0111 ya trae `V022` (estrato) y `V024` (departamento). Los controles del paso 4 comparan contra ellas, así que la unión podría ser innecesaria para esas dos variables. Solo hace falta si quieres otras variables del hogar.\n- **Mujeres sin match:** si el paso 3 reporta mujeres sin match, revisa que ambos archivos sean del mismo año y de la misma entrega.\n- **Formato de archivo:** asumí `.sav`, que es el formato habitual de INEI. Si son `.dta`, usa `read_dta`. Si son `.csv`, usa `readr::read_csv`.\n\nNo ejecuté nada."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1,
+        "scoreWithout": 0,
+        "passRateWithout": 0,
+        "delta": 1
+      }
+    }
+  ],
+  "aggregates": {
+    "casesTotal": 3,
+    "casesPassed": 2,
+    "overallScore": 0.8888888888888888,
+    "overallPassRate": 0.8888888888888888,
+    "meanDelta": 0.8888888888888888
+  }
+}

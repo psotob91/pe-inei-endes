@@ -1,0 +1,205 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2014,73,REC83,REC83.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2014,73,REC83,REC83.SAV,2,MMIDX,MMIDX,Maternal mortality index,numeric,"",""
+2014,73,REC83,REC83.SAV,3,MM1,MM1,Sex of sibling,haven_labelled_spss,1=Male; 2=Female; 8=DK,vals:9
+2014,73,REC83,REC83.SAV,4,MM2,MM2,Sibling's survival status,haven_labelled_spss,0=Dead; 1=Alive; 8=DK,vals:9
+2014,73,REC83,REC83.SAV,5,MM3,MM3,Sibling's current age,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2014,73,REC83,REC83.SAV,6,MM4,MM4,CMC date of birth of sibling,numeric,"",""
+2014,73,REC83,REC83.SAV,7,MM5,MM5,Sibling's marital status,haven_labelled_spss,0=Never married; 1=Ever married; 8=DK,vals:9
+2014,73,REC83,REC83.SAV,8,MM6,MM6,Years ago sibling died,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2014,73,REC83,REC83.SAV,9,MM7,MM7,Sibling's age at death,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2014,73,REC83,REC83.SAV,10,MM8,MM8,CMC date of death of sibling,numeric,"",""
+2014,73,REC83,REC83.SAV,11,MM9,MM9,Sibling's death & pregnancy,haven_labelled_spss,0=Never pregnant; 1=Death not related; 2=Died while pregnant; 3=Died during delivery; 4=Since delivery; 5=6 weeks after Deliv.; 6=2 months after Deliv; 98=Don't know,vals:99
+2014,73,REC83,REC83.SAV,12,MM10,MM10,Death & pregnancy are related,haven_labelled_spss,0=No; 1=Yes; 8=Don't know,vals:9
+2014,73,REC83,REC83.SAV,13,MM11,MM11,Sibling's cause of death,haven_labelled_spss,1=Pregnancy; 2=Abortion; 3=Delivery; 4=None of the above,vals:99
+2014,73,REC83,REC83.SAV,14,MM12,MM12,Time between delivery & death,haven_labelled_spss,100=; 101=1 day; 201=1 month; 301=1 year; 997=Inconsistent; 998=Don't know,vals:999
+2014,73,REC83,REC83.SAV,15,MM13,MM13,Place of death,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2014,73,REC83,REC83.SAV,16,MM14,MM14,Number of sibling's children,haven_labelled_spss,"",vals:99
+2014,73,REC83,REC83.SAV,17,MM15,MM15,Sibling's year of death,haven_labelled_spss,9998=Don't know,vals:9999
+2014,73,REC83,REC83.SAV,18,MM16,MM16,Place de death 1,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2015,73,REC83,REC83.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2015,73,REC83,REC83.SAV,2,MMIDX,MMIDX,Maternal mortality index,numeric,"",""
+2015,73,REC83,REC83.SAV,3,MM1,MM1,Sex of sibling,haven_labelled_spss,1=Male; 2=Female; 8=DK,vals:9
+2015,73,REC83,REC83.SAV,4,MM2,MM2,Sibling's survival status,haven_labelled_spss,0=Dead; 1=Alive; 8=DK,vals:9
+2015,73,REC83,REC83.SAV,5,MM3,MM3,Sibling's current age,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2015,73,REC83,REC83.SAV,6,MM4,MM4,CMC date of birth of sibling,numeric,"",""
+2015,73,REC83,REC83.SAV,7,MM5,MM5,Sibling's marital status,haven_labelled_spss,0=Never married; 1=Ever married; 8=DK,vals:9
+2015,73,REC83,REC83.SAV,8,MM6,MM6,Years ago sibling died,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2015,73,REC83,REC83.SAV,9,MM7,MM7,Sibling's age at death,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2015,73,REC83,REC83.SAV,10,MM8,MM8,CMC date of death of sibling,numeric,"",""
+2015,73,REC83,REC83.SAV,11,MM9,MM9,Sibling's death & pregnancy,haven_labelled_spss,0=Never pregnant; 1=Death not related; 2=Died while pregnant; 3=Died during delivery; 4=Since delivery; 5=6 weeks after Deliv.; 6=2 months after Deliv; 98=Don't know,vals:99
+2015,73,REC83,REC83.SAV,12,MM10,MM10,Death & pregnancy are related,haven_labelled_spss,0=No; 1=Yes; 8=Don't know,vals:9
+2015,73,REC83,REC83.SAV,13,MM11,MM11,Sibling's cause of death,haven_labelled_spss,1=Pregnancy; 2=Abortion; 3=Delivery; 4=None of the above,vals:99
+2015,73,REC83,REC83.SAV,14,MM12,MM12,Time between delivery & death,haven_labelled_spss,100=; 101=1 day; 201=1 month; 301=1 year; 997=Inconsistent; 998=Don't know,vals:999
+2015,73,REC83,REC83.SAV,15,MM13,MM13,Place of death,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2015,73,REC83,REC83.SAV,16,MM14,MM14,Number of sibling's children,haven_labelled_spss,"",vals:99
+2015,73,REC83,REC83.SAV,17,MM15,MM15,Sibling's year of death,haven_labelled_spss,9998=Don't know,vals:9999
+2015,73,REC83,REC83.SAV,18,MM16,MM16,Place de death 1,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2016,73,REC83,REC83.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2016,73,REC83,REC83.SAV,2,MMIDX,MMIDX,Maternal mortality index,numeric,"",""
+2016,73,REC83,REC83.SAV,3,MM1,MM1,Sex of sibling,haven_labelled_spss,1=Male; 2=Female; 8=DK,vals:9
+2016,73,REC83,REC83.SAV,4,MM2,MM2,Sibling's survival status,haven_labelled_spss,0=Dead; 1=Alive; 8=DK,vals:9
+2016,73,REC83,REC83.SAV,5,MM3,MM3,Sibling's current age,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2016,73,REC83,REC83.SAV,6,MM4,MM4,CMC date of birth of sibling,numeric,"",""
+2016,73,REC83,REC83.SAV,7,MM5,MM5,Sibling's marital status,haven_labelled_spss,0=Never married; 1=Ever married; 8=DK,vals:9
+2016,73,REC83,REC83.SAV,8,MM6,MM6,Years ago sibling died,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2016,73,REC83,REC83.SAV,9,MM7,MM7,Sibling's age at death,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2016,73,REC83,REC83.SAV,10,MM8,MM8,CMC date of death of sibling,numeric,"",""
+2016,73,REC83,REC83.SAV,11,MM9,MM9,Sibling's death & pregnancy,haven_labelled_spss,0=Never pregnant; 1=Death not related; 2=Died while pregnant; 3=Died during delivery; 4=Since delivery; 5=6 weeks after Deliv.; 6=2 months after Deliv; 98=Don't know,vals:99
+2016,73,REC83,REC83.SAV,12,MM10,MM10,Death & pregnancy are related,haven_labelled_spss,0=No; 1=Yes; 8=Don't know,vals:9
+2016,73,REC83,REC83.SAV,13,MM11,MM11,Sibling's cause of death,haven_labelled_spss,1=Pregnancy; 2=Abortion; 3=Delivery; 4=None of the above,vals:99
+2016,73,REC83,REC83.SAV,14,MM12,MM12,Time between delivery & death,haven_labelled_spss,100=; 101=1 day; 201=1 month; 301=1 year; 997=Inconsistent; 998=Don't know,vals:999
+2016,73,REC83,REC83.SAV,15,MM13,MM13,Place of death,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2016,73,REC83,REC83.SAV,16,MM14,MM14,Number of sibling's children,haven_labelled_spss,"",vals:99
+2016,73,REC83,REC83.SAV,17,MM15,MM15,Sibling's year of death,haven_labelled_spss,9998=Don't know,vals:9999
+2016,73,REC83,REC83.SAV,18,MM16,MM16,Place de death 1,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2017,73,REC83,REC83.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2017,73,REC83,REC83.SAV,2,MMIDX,MMIDX,Maternal mortality index,numeric,"",""
+2017,73,REC83,REC83.SAV,3,MM1,MM1,Sex of sibling,haven_labelled_spss,1=Male; 2=Female; 8=DK,vals:9
+2017,73,REC83,REC83.SAV,4,MM2,MM2,Sibling's survival status,haven_labelled_spss,0=Dead; 1=Alive; 8=DK,vals:9
+2017,73,REC83,REC83.SAV,5,MM3,MM3,Sibling's current age,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2017,73,REC83,REC83.SAV,6,MM4,MM4,CMC date of birth of sibling,numeric,"",""
+2017,73,REC83,REC83.SAV,7,MM5,MM5,Sibling's marital status,haven_labelled_spss,0=Never married; 1=Ever married; 8=DK,vals:9
+2017,73,REC83,REC83.SAV,8,MM6,MM6,Years ago sibling died,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2017,73,REC83,REC83.SAV,9,MM7,MM7,Sibling's age at death,haven_labelled_spss,97=97+; 98=Don't know,vals:99
+2017,73,REC83,REC83.SAV,10,MM8,MM8,CMC date of death of sibling,numeric,"",""
+2017,73,REC83,REC83.SAV,11,MM9,MM9,Sibling's death & pregnancy,haven_labelled_spss,0=Never pregnant; 1=Death not related; 2=Died while pregnant; 3=Died during delivery; 4=Since delivery; 5=6 weeks after Deliv.; 6=2 months after Deliv; 98=Don't know,vals:99
+2017,73,REC83,REC83.SAV,12,MM10,MM10,Death & pregnancy are related,haven_labelled_spss,0=No; 1=Yes; 8=Don't know,vals:9
+2017,73,REC83,REC83.SAV,13,MM11,MM11,Sibling's cause of death,haven_labelled_spss,1=Pregnancy; 2=Abortion; 3=Delivery; 4=None of the above,vals:99
+2017,73,REC83,REC83.SAV,14,MM12,MM12,Time between delivery & death,haven_labelled_spss,100=; 101=1 day; 201=1 month; 301=1 year; 997=Inconsistent; 998=Don't know,vals:999
+2017,73,REC83,REC83.SAV,15,MM13,MM13,Place of death,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2017,73,REC83,REC83.SAV,16,MM14,MM14,Number of sibling's children,haven_labelled_spss,"",vals:99
+2017,73,REC83,REC83.SAV,17,MM15,MM15,Sibling's year of death,haven_labelled_spss,9998=Don't know,vals:9999
+2017,73,REC83,REC83.SAV,18,MM16,MM16,Place de death 1,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2018,73,REC83,REC83.SAV,1,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2018,73,REC83,REC83.SAV,2,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2018,73,REC83,REC83.SAV,3,MM1,MM1,Sexo de hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer; 8=No sabe,vals:9
+2018,73,REC83,REC83.SAV,4,MM2,MM2,Condición de supervivencia de hermano(a),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2018,73,REC83,REC83.SAV,5,MM3,MM3,Edad actual de hermano(a),haven_labelled_spss,97=97+; 98=No sabe,vals:99
+2018,73,REC83,REC83.SAV,6,MM4,MM4,Fecha de nacimiento de hermano(a) CMC,numeric,"",""
+2018,73,REC83,REC83.SAV,7,MM5,MM5,Estado conyugal del hermano(a),haven_labelled_spss,0=Nunca casado-a-; 1=Alguna vez casado-a-; 8=No sabe,vals:9
+2018,73,REC83,REC83.SAV,8,MM6,MM6,Cuantos años hace que murió hermano,haven_labelled_spss,97=97+; 98=No sabe,vals:99
+2018,73,REC83,REC83.SAV,9,MM7,MM7,Edad de hermano(a) cuando murió,haven_labelled_spss,97=97+; 98=No sabe,vals:99
+2018,73,REC83,REC83.SAV,10,MM8,MM8,Fecha de muerte de hermano CMC,numeric,"",""
+2018,73,REC83,REC83.SAV,11,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no contada; 2=Murió durante embarazo; 3=Murió durante parto; 4=Desde parto; 5=6 semanas después parto; 6=2 meses después parto; 98=No sabe,vals:99
+2018,73,REC83,REC83.SAV,12,MM10,MM10,Muerte y embarazo están relacionado,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,73,REC83,REC83.SAV,13,MM11,MM11,Causa de muerte de hermana,haven_labelled_spss,1=Embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2018,73,REC83,REC83.SAV,14,MM12,MM12,Tiempo entre parto y muerte,haven_labelled_spss,101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2018,73,REC83,REC83.SAV,15,MM13,MM13,Lugar de muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2018,73,REC83,REC83.SAV,16,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2018,73,REC83,REC83.SAV,17,MM15,MM15,Año de muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2018,73,REC83,REC83.SAV,18,MM16,MM16,Lugar de muerte 1,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropolitana; 4=Resto Costa; 8=No sabe,vals:99
+2019,73,REC83,REC83.sav,1,ID1,ID1,Año,numeric,"",""
+2019,73,REC83,REC83.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2019,73,REC83,REC83.sav,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2019,73,REC83,REC83.sav,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2019,73,REC83,REC83.sav,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2019,73,REC83,REC83.sav,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2019,73,REC83,REC83.sav,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2019,73,REC83,REC83.sav,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2019,73,REC83,REC83.sav,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2019,73,REC83,REC83.sav,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2019,73,REC83,REC83.sav,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2019,73,REC83,REC83.sav,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2019,73,REC83,REC83.sav,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2019,73,REC83,REC83.sav,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2019,73,REC83,REC83.sav,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2019,73,REC83,REC83.sav,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2019,73,REC83,REC83.sav,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2019,73,REC83,REC83.sav,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2019,73,REC83,REC83.sav,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2020,1637,REC83,REC83.sav,1,ID1,ID1,Año,numeric,"",""
+2020,1637,REC83,REC83.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2020,1637,REC83,REC83.sav,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2020,1637,REC83,REC83.sav,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2020,1637,REC83,REC83.sav,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2020,1637,REC83,REC83.sav,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2020,1637,REC83,REC83.sav,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2020,1637,REC83,REC83.sav,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2020,1637,REC83,REC83.sav,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2020,1637,REC83,REC83.sav,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2020,1637,REC83,REC83.sav,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2020,1637,REC83,REC83.sav,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2020,1637,REC83,REC83.sav,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2020,1637,REC83,REC83.sav,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2020,1637,REC83,REC83.sav,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,100=; 101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2020,1637,REC83,REC83.sav,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2020,1637,REC83,REC83.sav,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2020,1637,REC83,REC83.sav,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2020,1637,REC83,REC83.sav,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2021,1637,REC83,REC83.SAV,1,ID1,ID1,Año,numeric,"",""
+2021,1637,REC83,REC83.SAV,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2021,1637,REC83,REC83.SAV,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2021,1637,REC83,REC83.SAV,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2021,1637,REC83,REC83.SAV,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2021,1637,REC83,REC83.SAV,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2021,1637,REC83,REC83.SAV,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2021,1637,REC83,REC83.SAV,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2021,1637,REC83,REC83.SAV,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2021,1637,REC83,REC83.SAV,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2021,1637,REC83,REC83.SAV,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2021,1637,REC83,REC83.SAV,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2021,1637,REC83,REC83.SAV,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2021,1637,REC83,REC83.SAV,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2021,1637,REC83,REC83.SAV,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,100=; 101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2021,1637,REC83,REC83.SAV,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2021,1637,REC83,REC83.SAV,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2021,1637,REC83,REC83.SAV,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2021,1637,REC83,REC83.SAV,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2022,1637,REC83,REC83.sav,1,ID1,ID1,Año,numeric,"",""
+2022,1637,REC83,REC83.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2022,1637,REC83,REC83.sav,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2022,1637,REC83,REC83.sav,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2022,1637,REC83,REC83.sav,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2022,1637,REC83,REC83.sav,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2022,1637,REC83,REC83.sav,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2022,1637,REC83,REC83.sav,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2022,1637,REC83,REC83.sav,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2022,1637,REC83,REC83.sav,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2022,1637,REC83,REC83.sav,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2022,1637,REC83,REC83.sav,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2022,1637,REC83,REC83.sav,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2022,1637,REC83,REC83.sav,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2022,1637,REC83,REC83.sav,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2022,1637,REC83,REC83.sav,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2022,1637,REC83,REC83.sav,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2022,1637,REC83,REC83.sav,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2022,1637,REC83,REC83.sav,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2023,1637,REC83,REC83_2023.sav,1,ID1,ID1,Año,numeric,"",""
+2023,1637,REC83,REC83_2023.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2023,1637,REC83,REC83_2023.sav,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2023,1637,REC83,REC83_2023.sav,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2023,1637,REC83,REC83_2023.sav,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2023,1637,REC83,REC83_2023.sav,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2023,1637,REC83,REC83_2023.sav,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2023,1637,REC83,REC83_2023.sav,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2023,1637,REC83,REC83_2023.sav,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2023,1637,REC83,REC83_2023.sav,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2023,1637,REC83,REC83_2023.sav,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2023,1637,REC83,REC83_2023.sav,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2023,1637,REC83,REC83_2023.sav,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2023,1637,REC83,REC83_2023.sav,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2023,1637,REC83,REC83_2023.sav,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2023,1637,REC83,REC83_2023.sav,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2023,1637,REC83,REC83_2023.sav,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2023,1637,REC83,REC83_2023.sav,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2023,1637,REC83,REC83_2023.sav,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99
+2024,1637,REC83,REC83_2024.sav,1,ID1,ID1,Año,numeric,"",""
+2024,1637,REC83,REC83_2024.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2024,1637,REC83,REC83_2024.sav,3,MMIDX,MMIDX,Índice de mortalidad materna,numeric,"",""
+2024,1637,REC83,REC83_2024.sav,4,MM1,MM1,Sexo del hermano(a),haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2024,1637,REC83,REC83_2024.sav,5,MM2,MM2,Estado de supervivencia de su hermana(o),haven_labelled_spss,0=Muerto; 1=Vivo; 8=No sabe,vals:9
+2024,1637,REC83,REC83_2024.sav,6,MM3,MM3,Edad actual de su hermana(o),haven_labelled_spss,97=Más de 97; 98=No sabe,vals:99
+2024,1637,REC83,REC83_2024.sav,7,MM4,MM4,CMC fecha de nacimiento del hermano(a),numeric,"",""
+2024,1637,REC83,REC83_2024.sav,8,MM5,MM5,Estado civil del hermano(a),haven_labelled_spss,0=Soltero; 1=Casado; 8=No sabe,vals:9
+2024,1637,REC83,REC83_2024.sav,9,MM6,MM6,Cuantos años hace que murio,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2024,1637,REC83,REC83_2024.sav,10,MM7,MM7,Edad del hermano(a) al morir,haven_labelled_spss,97=97 ó más; 98=No sabe,vals:99
+2024,1637,REC83,REC83_2024.sav,11,MM8,MM8,CMC fecha de fallecimiento de su hermano(a),numeric,"",""
+2024,1637,REC83,REC83_2024.sav,12,MM9,MM9,Muerte de hermana y embarazo,haven_labelled_spss,0=Nunca embarazada; 1=Muerte no relacionada con embarazo; 2=Murió mientras estaba embarazada; 3=Murió durante el parto; 4=Desde el parto; 5=6 semanas después parto; 6=Murió dos meses despues de interrumpir el embarazo o del parto,vals:99
+2024,1637,REC83,REC83_2024.sav,13,MM10,MM10,La muerte y el embarazo están relacionados,haven_labelled_spss,0=No sabe; 1=Si; 8=No sabe,vals:9
+2024,1637,REC83,REC83_2024.sav,14,MM11,MM11,Su muerte fue a causa de:,haven_labelled_spss,1=El embarazo; 2=Aborto; 3=Parto; 4=Ninguno,vals:99
+2024,1637,REC83,REC83_2024.sav,15,MM12,MM12,Tiempo entre el parto y su muerte,haven_labelled_spss,101=1 día; 201=1 mes; 301=1 año; 997=Inconsistente; 998=No sabe,vals:999
+2024,1637,REC83,REC83_2024.sav,16,MM13,MM13,Lugar de la muerte,haven_labelled_spss,1=Ciudad; 2=Pueblo; 3=Campo; 8=No sabe,vals:99
+2024,1637,REC83,REC83_2024.sav,17,MM14,MM14,Número de hijos de hermana,haven_labelled_spss,"",vals:99
+2024,1637,REC83,REC83_2024.sav,18,MM15,MM15,Año de la muerte de hermana,haven_labelled_spss,9998=No sabe,vals:9999
+2024,1637,REC83,REC83_2024.sav,19,MM16,MM16,Lugar de la muerte,haven_labelled_spss,1=Selva; 2=Sierra; 3=Lima Metropplitana; 4=Resto Costa; 8=No sabe,vals:99

@@ -1,0 +1,42 @@
+# spec.yaml — nivel E2. Fase 2, sesión C, 2026-12-13 (Sonnet 5.5). Marcas: [V] verificado (fuente y página del visor PDF), derived (script del repo),
+# [C: motivo] sin verificar, [P] propuesta. Los documentos del INEI y del DHS se citan, no se republican (LEGAL.md).
+id: mortalidad-infantil
+level: E2
+status: draft
+authored: 2026-12-13
+authored_by: "sonnet 5.5 (sesión C de la fase 2)"
+decision: F2D-11 (indicador prioritario 7)
+title: Mortalidad neonatal, posneonatal e infantil (por 1000 nacidos vivos), método DHS
+definition: >
+  Probabilidad de morir calculada con la tabla de vida de cohorte sintética de la guía DHS (cap. 8): segmentos de edad
+  [0,1), [1,3), [3,6) y [6,12) meses; periodo de 5 años antes de la entrevista sin el mes de la entrevista (0-4: t1 = V008 - 60,
+  t2 = V008; 5-9: t1 = V008 - 120, t2 = V008 - 60). Neonatal = q del segmento [0,1); infantil = 1 - Π(1 - q); posneonatal =
+  infantil - neonatal [V: guía DHS-8 p347-350; knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §2].
+cohorts: "A nacidos en [t1-a2, t1-a1), B en [t1-a1, t2-a2), C en [t2-a2, t2-a1); A y C a la mitad, B entera [V: guía DHS-8 p348-349]"
+last_period_rule: "SC-1 (Percy, 2026-12-13, «Texto de la guía DHS»): en el periodo que termina en la entrevista (0-4) el numerador cuenta TODAS las muertes de C; el denominador de C sigue en 1/2 [V: guía DHS-8 p349]. La variante del código Stata (niño de C que muere cuenta como expuesto entero) NO se usa"
+numerator: "muertes en el segmento (B5 == 0 y a1 <= B7 < a2) × peso de cohorte (0,5 / 1 / 0,5 o 1 en C del último periodo)"
+denominator: "sobrevivientes al inicio del segmento (B5 == 1 o B7 >= a1) × peso de cohorte (0,5 / 1 / 0,5)"
+variables:
+  - {file: REC21, variable: "CASEID, BIDX, B3, B5, B7", years: "2009-2024", availability: "catalog/availability.csv (derived)"}
+  - {file: REC0111, variable: "V005, V008, V001, V015", years: "2009-2024", availability: "catalog/availability.csv (derived)"}
+sources:
+  - "dhs-Guide_to_DHS_Statistics_DHS-8: 345-351 (8.3-8.9)  [V]"
+  - "inei-2024-InformePrincipal_ENDES_2024_Lib2016: 318-319 (jackknife), 34 y 354 (periodos de cinco años)  [V]"
+  - "knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §2, §4-§6 (reviewed; erratas de la DHS-8 en §6)"
+design:
+  weight: "V005 / 1e6 de la madre (F2D-8, SB-3); los hijos no tienen peso propio [V: manual de muestreo DHS-6 p39]"
+  cluster: V001 de la madre
+  strata: "no se usa: jackknife sin estratos (SB-1)"
+universe:
+  file: "REC21 unido a REC0111 por CASEID (m:1)"
+  filter: "madres entrevistadas (V015 == 1, V005 > 0; F2D-6); los hijos de cada periodo entran por su cohorte"
+  missing: "B7 se imputa en el recode DHS; en la ENDES no se imputa aquí: un fallecido sin B7 no cuenta como muerte ni como expuesto; B3 tiene 2-3 perdidos en 2015, 2020 y 2024 (derived): la función se detiene por defecto; b3_missing = 'dhs' imputa con los rangos lógicos de Croft 1991 como el DHS (sin datos auxiliares, semilla fija; n_imputed_b3) y 'exclude' los excluye (n_missing_b3); método del INEI en consulta Q049 (RV2-D15). Con 'dhs' la estimación nacional 2015, 2020 y 2024 es idéntica a 'exclude' a la precisión publicada (docs/fase2/b3_sensibilidad.csv, derived)"
+implementation: {function: "endes_ind_mortalidad", file: "r/R/ind_mortalidad.R", learn: "learn/ind-mortalidad.qmd", tests: "r/tests/testthat/test-ind-tasas.R", stepbystep: "r/inst/pasoapaso/ind_mortalidad.R"}
+estimator: {type: rate, survey_call: "jackknife JK1 con totales ponderados por conglomerado (RV2-D14; == survey::withReplicates en las pruebas): 1000 * (1 - prod(1 - q)) con q_s = sum(w N_s) / sum(w D_s)", reported: "est por mil, se, lcl/ucl con t(gl), ±2 EE, n_rep_dropped, n_children, n_missing_b3, n_imputed_b3", measures: [infantil, neonatal, posneonatal], periods: ["0-4", "5-9"]}
+variance: {method: jackknife-jk1, variance: "'jk1' (mse = TRUE, centrado en la estimación completa r) es la fórmula publicada [V: manual de muestreo DHS-6 p89; INEI 2024 p319] y se usa para análisis y para replicar (RV2-D1, reabre SB-2); 'jk1_mean' (centrado en la media de las réplicas) queda como opción técnica sin uso por defecto. Réplica sin tasa finita: la función se detiene y n_rep_dropped lo informa (RV2-D4)", lonely_psu: "no aplica: sin estratos (SB-1)", df: "degf del diseño replicado (F2D-3)"}
+validation: {pointblank: "indicators/mortalidad-infantil/validation.yaml", runner: "endes_validate('mortalidad-infantil', year, vault, 'indicators')", thresholds: "enteros: warn 1, stop 10 (P12b)"}
+years_pooled: {rule: "pool_weights = 'none' por defecto; 'inei' o 'dhs' para unir años (F2D-9, SB-4); con 'dhs' el factor del año sale de las mujeres 15-49 entrevistadas y pasa a sus hijos (RV2-D3). El INEI publica el quinquenio de muestras de dos años (2023-2024): Q043 abierta"}
+replication: {target: "Informe principal INEI 2024: Principales indicadores p29 (neonatal e infantil, columnas de dos años de muestra según la nota 4/ de p34) y Cuadros B.2.34, B.2.35 y B.2.36 p354-356 (2023-2024, 5 años previos: V, EE, CV, IC)", tolerance: "0,5 unidades del último decimal publicado (F3A-7)", state: discrepancy, s1_2026_12_13: "E3(a) parcial, derived: 20 de 25 estimaciones puntuales coinciden (21 si se corrige el defecto de rbindlist, S1-2); las tres de 2023-2024 coinciden (7; 6; 13); el EE, el CV y el IC publicados NO se reproducen (R 1,00; 0,93; 1,37 frente a 1,620 impreso en las tres tablas); posneonatal solo existe en B.2.35; docs/fase3/replicas/resultado.csv; decisiones S1-2, S1-5; consulta Q053", external_check: "pe-bd-demography reproduce 503 de 535 tasas nacionales de mortalidad en la niñez (derived externo, no re-ejecutado aquí)"}
+cross_software: {software: "Stata 19.5 (cadena independiente S2, stata/out/mortalidad-infantil.csv) frente al paquete v0.2.2; docs/fase3/comparacion/ (derived, scripts/fase3_comparar_stata.R, 2026-12-14)", result: "186 filas (conjunto × periodo × medida): puntual |Δ| ≤ 2e-13 en 186/186; EE |Δ| ≤ 1e-8 en 13/186 (máx 9e-7) pero 186/186 dentro de 5e-8 relativo con réplicas en float32; conglomerado de años unidos: R usa año-V001 y Stata lo informa como variante principal (cluster=year_V001), así que no difieren; la variante V001 sin año (sensibilidad) mueve el EE hasta 0,003 (TGF) y 0,066 (mortalidad)", fact: "Stata guarda las réplicas del jackknife en precisión simple (float): al redondear a float32 las réplicas de R, el EE de TGF 2013 sale 0,0491783566 frente a 0,0491783575 de Stata (derived, scripts/fase3_diag_float_stata.R), mientras que en doble precisión es 0,0491782315. El método es el mismo", state: passed-with-software-fact, e3_gate: "no sube: la parte (a) sigue en discrepancy (S1; decisiones S1-1, S1-3, S1-5); queda en E2"}
+not_this: "no se corrige el apilamiento de la edad al morir en 12 meses (sesgo negativo en la infantil; la guía estima que no llega al 5 %) [V: guía DHS-8 p350-351]; la mortalidad perinatal (B6) no está en las cinco tasas"
+open: [Q013, Q043, Q047, Q048]

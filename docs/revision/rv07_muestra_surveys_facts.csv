@@ -1,0 +1,16 @@
+i,year,field,value,source,page
+1,2015,panel,panel de conglomerados entre semestres continuos que no involucra las mismas viviendas,endes-2015-FICHA_TECNICA_2015,4
+2,2022,marco,CPV 2017,endes-2022-FICHA_TECNICA-ENDES_2022,1-2
+3,2024,poblacion_objetivo,mujeres de 12 a 49 y menores de 5; una persona de 15+ por hogar; menores de 12,endes-2024-FICHA_TECNICA-ENDES_2024,2
+4,2020,pesos_adicionales,"HV005A (niño, RECH6), V005A (mujer, REC0111), V005V (violencia, REC84DV)",endes-2020-FichaTecnica,11-12
+5,2016,muestra_viviendas_programadas,35910,endes-2016-FICHA_TECNICA_2016,2 (cuadro p3)
+6,2012,muestra_viviendas_programadas,27889,endes-2012-Ficha_tecnica,2-3
+7,2018,muestra_viviendas_programadas,36760,endes-2018-FichaTecnica,2
+8,2020,muestra_viviendas_ejecutadas,37390,endes-2020-FichaTecnica,2
+9,2024,panel_hv001,la ficha declara la misma numeración de HV001 con 2023,endes-2024-FICHA_TECNICA-ENDES_2024,3
+10,2017,poblacion_objetivo,hogares (residentes y no residentes que pernoctaron); mujeres 15-49 y menores de 5; una persona de 15+ por hogar; menores de 12,endes-2017-FichaTecnica,1
+11,2024,marco,CPV 2017; UPM con probabilidad proporcional al tamaño (viviendas ocupadas); viviendas por muestreo equilibrado,endes-2024-FICHA_TECNICA-ENDES_2024,2-3
+12,2022,modo_entrevista,entrevista directa presencial,endes-2022-FICHA_TECNICA-ENDES_2022,9
+13,common,unidad_primaria_de_muestreo,conglomerado (urbano) o Área de Empadronamiento Rural (rural); unidad secundaria = vivienda particular,endes-2024-FICHA_TECNICA-ENDES_2024,3
+14,2018,marco,Censos 2007 + Actualización SISFOH 2012-2013,endes-2018-FichaTecnica,2
+15,2012,muestra_conglomerados,1426 (incluye 713 de panel); muestra maestra 2012-2014: 2852,endes-2012-Ficha_tecnica,2-3

@@ -1,0 +1,854 @@
+year,year_previo,file,variable,familia,label,codes,na_spss,cambio_codigos,cambio_perdidos,cambio_texto
+2014,,CSALUD01,QS700A,PHQ QS7*,Ultimos 14dias Poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700A,PHQ QS7*,Ultimos 14dias Poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700A,PHQ QS7*,Ultimos 14dias Poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700A,PHQ QS7*,Ultimos 14dias Poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700A,PHQ QS7*,Ultimos 14dias Poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700B,PHQ QS7*,Deprimido,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700B,PHQ QS7*,Deprimido,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700B,PHQ QS7*,Deprimido,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700B,PHQ QS7*,Deprimido,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700B,PHQ QS7*,Deprimido,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700C,PHQ QS7*,No pudo Dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700C,PHQ QS7*,No pudo Dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700C,PHQ QS7*,No pudo Dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700C,PHQ QS7*,No pudo Dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700C,PHQ QS7*,No pudo Dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700D,PHQ QS7*,Cansado,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700D,PHQ QS7*,Cansado,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700D,PHQ QS7*,Cansado,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700D,PHQ QS7*,Cansado,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700D,PHQ QS7*,Cansado,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700E,PHQ QS7*,Poco apetito/comer en exceso,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700E,PHQ QS7*,Poco apetito/comer en exceso,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700E,PHQ QS7*,Poco apetito/comer en exceso,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700E,PHQ QS7*,Poco apetito/comer en exceso,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700E,PHQ QS7*,Poco apetito/comer en exceso,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700F,PHQ QS7*,Poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700F,PHQ QS7*,Poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700F,PHQ QS7*,Poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700F,PHQ QS7*,Poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700F,PHQ QS7*,Poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700G,PHQ QS7*,Moverse,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700G,PHQ QS7*,Moverse,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700G,PHQ QS7*,Moverse,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700G,PHQ QS7*,Moverse,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700G,PHQ QS7*,Moverse,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700H,PHQ QS7*,Morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700H,PHQ QS7*,Morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700H,PHQ QS7*,Morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700H,PHQ QS7*,Morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700H,PHQ QS7*,Morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS700I,PHQ QS7*,Sentirse mal,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS700I,PHQ QS7*,Sentirse mal,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS700I,PHQ QS7*,Sentirse mal,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS700I,PHQ QS7*,Sentirse mal,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS700I,PHQ QS7*,Sentirse mal,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS702,PHQ QS7*,"Estas molestias, cuanto le dificulta realizar su cosas",1=Mucho; 2=Poco; 3=Nada,"",FALSE,,
+2015,2014,CSALUD01,QS702,PHQ QS7*,"Estas molestias, cuanto le dificulta realizar su cosas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS702,PHQ QS7*,"Estas molestias, cuanto le dificulta realizar su cosas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS702,PHQ QS7*,"Estas molestias, cuanto le dificulta realizar su cosas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS702,PHQ QS7*,"Estas molestias, cuanto le dificulta realizar su cosas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS703,PHQ QS7*,Ultimos 12 meses tuvo estas molestias,1=Si; 2=No,"",FALSE,,
+2015,2014,CSALUD01,QS703,PHQ QS7*,Ultimos 12 meses tuvo estas molestias,1=Si; 2=No,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS703,PHQ QS7*,Ultimos 12 meses tuvo estas molestias,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS703,PHQ QS7*,Ultimos 12 meses tuvo estas molestias,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS703,PHQ QS7*,Ultimos 12 meses tuvo estas molestias,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704A,PHQ QS7*,Ultimos 12 meses tuvo poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704A,PHQ QS7*,Ultimos 12 meses tuvo poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704A,PHQ QS7*,Ultimos 12 meses tuvo poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704A,PHQ QS7*,Ultimos 12 meses tuvo poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704A,PHQ QS7*,Ultimos 12 meses tuvo poco interes,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704B,PHQ QS7*,Se sintio deprimido(a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704B,PHQ QS7*,Se sintio deprimido(a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704B,PHQ QS7*,Se sintio deprimido(a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704B,PHQ QS7*,Se sintio deprimido(a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704B,PHQ QS7*,Se sintio deprimido(a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704C,PHQ QS7*,Tuvo problemas para dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704C,PHQ QS7*,Tuvo problemas para dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704C,PHQ QS7*,Tuvo problemas para dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704C,PHQ QS7*,Tuvo problemas para dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704C,PHQ QS7*,Tuvo problemas para dormir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704D,PHQ QS7*,Se sintio cansado (a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704D,PHQ QS7*,Se sintio cansado (a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704D,PHQ QS7*,Se sintio cansado (a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704D,PHQ QS7*,Se sintio cansado (a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704D,PHQ QS7*,Se sintio cansado (a),0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704E,PHQ QS7*,Tuvo poco apetito,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704E,PHQ QS7*,Tuvo poco apetito,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704E,PHQ QS7*,Tuvo poco apetito,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704E,PHQ QS7*,Tuvo poco apetito,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704E,PHQ QS7*,Tuvo poco apetito,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704F,PHQ QS7*,Dificultad en poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704F,PHQ QS7*,Dificultad en poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704F,PHQ QS7*,Dificultad en poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704F,PHQ QS7*,Dificultad en poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704F,PHQ QS7*,Dificultad en poner atencion,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704G,PHQ QS7*,Poco movimiento,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704G,PHQ QS7*,Poco movimiento,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704G,PHQ QS7*,Poco movimiento,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704G,PHQ QS7*,Poco movimiento,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704G,PHQ QS7*,Poco movimiento,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704H,PHQ QS7*,Pensamiento de morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704H,PHQ QS7*,Pensamiento de morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704H,PHQ QS7*,Pensamiento de morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704H,PHQ QS7*,Pensamiento de morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704H,PHQ QS7*,Pensamiento de morir,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704I,PHQ QS7*,Sentirse mal de si misma,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),"",FALSE,,
+2015,2014,CSALUD01,QS704I,PHQ QS7*,Sentirse mal de si misma,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS704I,PHQ QS7*,Sentirse mal de si misma,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704I,PHQ QS7*,Sentirse mal de si misma,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704I,PHQ QS7*,Sentirse mal de si misma,0=Para Nada; 1=Varios dias (1 a 6 dias); 2=La mayoria de dias (7 a 11 dias); 3=Casi todos los dias (12 a + dias),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS704T,PHQ QS7*,Texto Preg 704,"","",FALSE,,
+2015,2014,CSALUD01,QS704T,PHQ QS7*,Texto Preg 704,"","",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS704T,PHQ QS7*,Texto Preg 704,"","",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS704T,PHQ QS7*,Texto Preg 704,"","",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS704T,PHQ QS7*,Texto Preg 704,"","",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS706,PHQ QS7*,Dificultad para realizar su trabajo,1=Mucho; 2=Poco; 3=Nada,"",FALSE,,
+2015,2014,CSALUD01,QS706,PHQ QS7*,Dificultad para realizar su trabajo,1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS706,PHQ QS7*,Dificultad para realizar su trabajo,1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS706,PHQ QS7*,Dificultad para realizar su trabajo,1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS706,PHQ QS7*,Dificultad para realizar su trabajo,1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS707,PHQ QS7*,En 12 meses recibio tratamiento,1=Si; 2=No; 8=No sabe/no recuerda,"",FALSE,,
+2015,2014,CSALUD01,QS707,PHQ QS7*,En 12 meses recibio tratamiento,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS707,PHQ QS7*,En 12 meses recibio tratamiento,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS707,PHQ QS7*,En 12 meses recibio tratamiento,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS707,PHQ QS7*,En 12 meses recibio tratamiento,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS708,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,,
+2015,2014,CSALUD01,QS708,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS708,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS708,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS708,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS708,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS708,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS708,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS708,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto del MINSA; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS708X,PHQ QS7*,Otro lugar sector publico,"","",FALSE,,
+2015,2014,CSALUD01,QS708X,PHQ QS7*,Otro lugar sector publico,"","",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS708X,PHQ QS7*,Otro lugar sector publico,"","",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS708X,PHQ QS7*,Otro lugar sector publico,"","",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS708X,PHQ QS7*,Otro lugar sector publico,"","",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS709,PHQ QS7*,Ultimos 12 meses ha estado casado(a) o conviviendo,1=Si; 2=No,"",FALSE,,
+2015,2014,CSALUD01,QS709,PHQ QS7*,Ultimos 12 meses ha estado casado(a) o conviviendo,1=Si; 2=No,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS709,PHQ QS7*,Ultimos 12 meses ha estado casado(a) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS709,PHQ QS7*,Ultimos 12 meses ha estado casado(a) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS709,PHQ QS7*,Ultimos 12 meses ha estado casado(a) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS710,PHQ QS7*,Ultimos 12 meses cuantas veces su pareja la golpeo,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),"",FALSE,,
+2015,2014,CSALUD01,QS710,PHQ QS7*,Ultimos 12 meses cuantas veces su pareja la golpeo,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS710,PHQ QS7*,Ultimos 12 meses cuantas veces su pareja la golpeo,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS710,PHQ QS7*,Ultimos 12 meses cuantas veces su pareja la golpeo,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS710,PHQ QS7*,Ultimos 12 meses cuantas veces su pareja la golpeo,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS711,PHQ QS7*,Ultimos 12 meses cuantas veces la agredio con un objeto,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),"",FALSE,,
+2015,2014,CSALUD01,QS711,PHQ QS7*,Ultimos 12 meses cuantas veces la agredio con un objeto,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS711,PHQ QS7*,Ultimos 12 meses cuantas veces la agredio con un objeto,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS711,PHQ QS7*,Ultimos 12 meses cuantas veces la agredio con un objeto,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS711,PHQ QS7*,Ultimos 12 meses cuantas veces la agredio con un objeto,1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o mas),vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,TRUE,FALSE,TRUE
+2020,2019,CSALUD01,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS713,PHQ QS7*,Ultimos 12 meses momentos resaca dificulto realizar actividades,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS713,PHQ QS7*,Ultimos 12 meses momentos resaca dificulto realizar actividades,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS713,PHQ QS7*,Ultimos 12 meses momentos resaca dificulto realizar actividades,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS713,PHQ QS7*,Ultimos 12 meses momentos resaca dificulto realizar actividades,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS713,PHQ QS7*,Ultimos 12 meses momentos resaca dificulto realizar actividades,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS714,PHQ QS7*,Ultimos 12 meses molestias con familia o amigos por el consumo alcohol,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS714,PHQ QS7*,Ultimos 12 meses molestias con familia o amigos por el consumo alcohol,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS714,PHQ QS7*,Ultimos 12 meses molestias con familia o amigos por el consumo alcohol,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS714,PHQ QS7*,Ultimos 12 meses molestias con familia o amigos por el consumo alcohol,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS714,PHQ QS7*,Ultimos 12 meses molestias con familia o amigos por el consumo alcohol,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS715,PHQ QS7*,Siguio bebiendo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS715,PHQ QS7*,Siguio bebiendo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS715,PHQ QS7*,Siguio bebiendo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS715,PHQ QS7*,Siguio bebiendo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS715,PHQ QS7*,Siguio bebiendo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS716,PHQ QS7*,Ultimos 12 meses hubo momentos tuvo situaciones en que podia hacerse daño,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS716,PHQ QS7*,Ultimos 12 meses hubo momentos tuvo situaciones en que podia hacerse daño,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS716,PHQ QS7*,Ultimos 12 meses hubo momentos tuvo situaciones en que podia hacerse daño,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS716,PHQ QS7*,Ultimos 12 meses hubo momentos tuvo situaciones en que podia hacerse daño,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS716,PHQ QS7*,Ultimos 12 meses hubo momentos tuvo situaciones en que podia hacerse daño,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS717,PHQ QS7*,Detenido mas de una vez,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS717,PHQ QS7*,Detenido mas de una vez,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS717,PHQ QS7*,Detenido mas de una vez,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS717,PHQ QS7*,Detenido mas de una vez,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS717,PHQ QS7*,Detenido mas de una vez,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS719,PHQ QS7*,Tuvo tantas ganas de beber que no pudo resistirse,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS719,PHQ QS7*,Tuvo tantas ganas de beber que no pudo resistirse,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS719,PHQ QS7*,Tuvo tantas ganas de beber que no pudo resistirse,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS719,PHQ QS7*,Tuvo tantas ganas de beber que no pudo resistirse,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS719,PHQ QS7*,Tuvo tantas ganas de beber que no pudo resistirse,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS720,PHQ QS7*,Hubo momentos que no conseguia ponerse alegre,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS720,PHQ QS7*,Hubo momentos que no conseguia ponerse alegre,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS720,PHQ QS7*,Hubo momentos que no conseguia ponerse alegre,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS720,PHQ QS7*,Hubo momentos que no conseguia ponerse alegre,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS720,PHQ QS7*,Hubo momentos que no conseguia ponerse alegre,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS721,PHQ QS7*,Momentos que  sintio cansancio,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS721,PHQ QS7*,Momentos que  sintio cansancio,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS721,PHQ QS7*,Momentos que  sintio cansancio,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS721,PHQ QS7*,Momentos que  sintio cansancio,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS721,PHQ QS7*,Momentos que  sintio cansancio,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS722,PHQ QS7*,Momentos que tomo para evitar tener problemas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS722,PHQ QS7*,Momentos que tomo para evitar tener problemas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS722,PHQ QS7*,Momentos que tomo para evitar tener problemas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS722,PHQ QS7*,Momentos que tomo para evitar tener problemas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS722,PHQ QS7*,Momentos que tomo para evitar tener problemas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS723,PHQ QS7*,Hubo momentos que continuo bebiendo a pesar de promesa de no hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS723,PHQ QS7*,Hubo momentos que continuo bebiendo a pesar de promesa de no hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS723,PHQ QS7*,Hubo momentos que continuo bebiendo a pesar de promesa de no hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS723,PHQ QS7*,Hubo momentos que continuo bebiendo a pesar de promesa de no hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS723,PHQ QS7*,Hubo momentos que continuo bebiendo a pesar de promesa de no hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS724,PHQ QS7*,Momentos en que bebio masdias de lo que se habia propuesto,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS724,PHQ QS7*,Momentos en que bebio masdias de lo que se habia propuesto,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS724,PHQ QS7*,Momentos en que bebio masdias de lo que se habia propuesto,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS724,PHQ QS7*,Momentos en que bebio masdias de lo que se habia propuesto,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS724,PHQ QS7*,Momentos en que bebio masdias de lo que se habia propuesto,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS725,PHQ QS7*,Momentos en que se emborracho y no queria hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS725,PHQ QS7*,Momentos en que se emborracho y no queria hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS725,PHQ QS7*,Momentos en que se emborracho y no queria hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS725,PHQ QS7*,Momentos en que se emborracho y no queria hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS725,PHQ QS7*,Momentos en que se emborracho y no queria hacerlo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS726,PHQ QS7*,Intento beber menos o dejar y no pudo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS726,PHQ QS7*,Intento beber menos o dejar y no pudo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS726,PHQ QS7*,Intento beber menos o dejar y no pudo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS726,PHQ QS7*,Intento beber menos o dejar y no pudo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS726,PHQ QS7*,Intento beber menos o dejar y no pudo,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS727,PHQ QS7*,Periodos largos que se paso bebiendo nole dio tiempo para nada mas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS727,PHQ QS7*,Periodos largos que se paso bebiendo nole dio tiempo para nada mas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS727,PHQ QS7*,Periodos largos que se paso bebiendo nole dio tiempo para nada mas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS727,PHQ QS7*,Periodos largos que se paso bebiendo nole dio tiempo para nada mas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS727,PHQ QS7*,Periodos largos que se paso bebiendo nole dio tiempo para nada mas,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS728,PHQ QS7*,Periodos de un mes o mas que dejo sus actividades por beber,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS728,PHQ QS7*,Periodos de un mes o mas que dejo sus actividades por beber,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS728,PHQ QS7*,Periodos de un mes o mas que dejo sus actividades por beber,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,TRUE,FALSE
+2017,2016,CSALUD01,QS728,PHQ QS7*,Periodos de un mes o mas que dejo sus actividades por beber,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS728,PHQ QS7*,Periodos de un mes o mas que dejo sus actividades por beber,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS729,PHQ QS7*,Momentos que siguio bebiendo aun teniendo problemas fisicos/emocionales,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,,
+2015,2014,CSALUD01,QS729,PHQ QS7*,Momentos que siguio bebiendo aun teniendo problemas fisicos/emocionales,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS729,PHQ QS7*,Momentos que siguio bebiendo aun teniendo problemas fisicos/emocionales,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS729,PHQ QS7*,Momentos que siguio bebiendo aun teniendo problemas fisicos/emocionales,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS729,PHQ QS7*,Momentos que siguio bebiendo aun teniendo problemas fisicos/emocionales,1=Si; 2=No; 8=No sabe/no recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS730,PHQ QS7*,Recibio tratamientos para el consumo excesivo de alcohol,1=Si; 2=No; 8=No sabe/no recuerda,"",FALSE,,
+2015,2014,CSALUD01,QS730,PHQ QS7*,Recibio tratamientos para el consumo excesivo de alcohol,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,TRUE,FALSE
+2016,2015,CSALUD01,QS730,PHQ QS7*,Recibio tratamientos para el consumo excesivo de alcohol,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS730,PHQ QS7*,Recibio tratamientos para el consumo excesivo de alcohol,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS730,PHQ QS7*,Recibio tratamientos para el consumo excesivo de alcohol,1=Si; 2=No; 8=No sabe/no recuerda,vals:9,FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,FALSE,FALSE
+2014,,CSALUD01,QS731,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,,
+2015,2014,CSALUD01,QS731,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS731,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS731,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS731,PHQ QS7*,Donde recibio tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FFAA Y PNP; D=Hospital / Otro Municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clinica/Posta de ONG; J=Hospital / Otro de Iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2019,2018,CSALUD01,QS731,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FF.AA. y PNP.; D=Hospital/Otro municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clínica/Posta ONG; J=Hospital/Otro iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,TRUE
+2020,2019,CSALUD01,QS731,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FF.AA. y PNP.; D=Hospital/Otro municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clínica/Posta ONG; J=Hospital/Otro iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2021,2020,CSALUD01,QS731,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FF.AA. y PNP.; D=Hospital/Otro municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clínica/Posta ONG; J=Hospital/Otro iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2022,2021,CSALUD01,QS731,PHQ QS7*,Donde recibió tratamiento,A=Hospital MINSA; B=Hospital ESSALUD; C=Hospital FF.AA. y PNP.; D=Hospital/Otro municipal; E=Centro/Puesto de Salud; F=Policlinico /Posta de ESSALUD/UBAP; G=Clinica Particular; H=Consultorio Particular; I=Clínica/Posta ONG; J=Hospital/Otro iglesia; X=Otro; Y=No sabe/No recuerda,"",FALSE,FALSE,FALSE
+2014,,CSALUD01,QS731X,PHQ QS7*,Otro,"","",FALSE,,
+2015,2014,CSALUD01,QS731X,PHQ QS7*,Otro,"","",FALSE,FALSE,FALSE
+2016,2015,CSALUD01,QS731X,PHQ QS7*,Otro,"","",FALSE,FALSE,FALSE
+2017,2016,CSALUD01,QS731X,PHQ QS7*,Otro,"","",FALSE,FALSE,FALSE
+2018,2017,CSALUD01,QS731X,PHQ QS7*,Otro,"","",FALSE,FALSE,FALSE
+2023,,CSALUD01_2023,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,,
+2023,,CSALUD01_2023,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,,
+2023,,CSALUD01_2023,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,,
+2023,,CSALUD01_2023,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,,
+2023,,CSALUD01_2023,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,,
+2023,,CSALUD01_2023,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,FALSE,,
+2023,,CSALUD01_2023,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2023,,CSALUD01_2023,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700A,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700B,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Deprimido,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700C,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700D,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Cansado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700E,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700F,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700G,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Moverse,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700H,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS700I,PHQ QS7*,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS702,PHQ QS7*,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS703,PHQ QS7*,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",1=Si; 2=No,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704A,PHQ QS7*,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704B,PHQ QS7*,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704C,PHQ QS7*,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704D,PHQ QS7*,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704E,PHQ QS7*,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704F,PHQ QS7*,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704G,PHQ QS7*,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704H,PHQ QS7*,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704I,PHQ QS7*,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,0=Para Nada; 1=Varios días (de 1 a 6 días); 2=La mayoria de días (de 7 a 11 días); 3=Casi todos los días (de 12 a más días),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS704T,PHQ QS7*,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),"","",FALSE,,
+2024,,CSALUD01_2024,QS706,PHQ QS7*,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",1=Mucho; 2=Poco; 3=Nada,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS707,PHQ QS7*,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS709,PHQ QS7*,Últimos 12 meses ha estado casada(o) o conviviendo,1=Si; 2=No,vals:9,FALSE,,
+2024,,CSALUD01_2024,QS710,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó con el pie, el puño o alguna otra parte del cuerpo (cabeza, codo, rodilla)",1=Nunca/no; 2=Rara vez (1 - 2 veces); 3=A veces (3 - 5 veces); 4=A menudo (6 veces o más),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS711,PHQ QS7*,"Últimos 12 meses cuantas veces su pareja le golpeó, agredió con un objeto como: correa, palo, cuchillo o arma",1=Nunca/no; 2=Rara vez (1 - 2 veces); 8=A veces (3 - 5 veces); 9=A menudo (6 veces o más),vals:9,FALSE,,
+2024,,CSALUD01_2024,QS713,PHQ QS7*,"Últimos 12 meses hubo momentos en que la bebida o la resaca le dificultaron realizar sus actividades o sus responsabilidades en los estudios, en el trabajo o en la casa",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS714,PHQ QS7*,"Últimos 12 meses hubo momentos en que el consumo de alcohol le provocó discusiones u otros problemas con su familia, amigos, vecinos o compañeros de trabajo",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS715,PHQ QS7*,Siguió bebiendo a pesar que le provocaba estos problemas con estas personas,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS716,PHQ QS7*,Últimos 12 meses hubo momentos que estuvo bajo los efectos del alcohol en situaciones en que podía hacerse daño,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS717,PHQ QS7*,Le han detenido más de una vez por alterar el orden o manejar bajo los efectos del alcohol,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS719,PHQ QS7*,Últimos 12 meses hubo momentos en que tuvo tantas ganas de beber que no pudo resistirse a tomar una copa o le resultó difícil pensar en otra cosa,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS720,PHQ QS7*,Últimos 12 meses hubo momentos que necesitó beber más cantidad de alcohol para sentir el mismo efecto o  notó que ya no conseguía ponerse alegre con la misma cantidad que bebía habitualmente,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS721,PHQ QS7*,"Últimos 12 meses hubo momentos en que tuvo síntomas como cansancio, dolores de cabeza, diarrea, temblores o problemas emocionales cuando bebió menos, dejaba de beber o estaba sin beber",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS722,PHQ QS7*,"Últimos 12 meses hubo momentos en que tomó un vaso, copa o botella para evitar tener problemas",1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS723,PHQ QS7*,Últimos 12 meses hubo momentos en que continúo bebiendo a pesar que se había prometido que no lo haría o bebió mucho más de los que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS724,PHQ QS7*,Últimos 12 meses hubo momentos en que bebió más frecuentemente o durante más días seguidos de lo que se había propuesto,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS725,PHQ QS7*,Últimos 12 meses hubo momentos en que empezó a beber y se emborrachó cuando no quería hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS726,PHQ QS7*,Últimos 12 meses hubo momentos en qué intentó beber menos o dejar de beber y no pudo hacerlo,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS727,PHQ QS7*,Últimos 12 meses hubieron períodos de varios días o más en los que pasó tanto tiempo bebiendo o recuperándose de los efectos del alcohol que no le dio tiempo para nada más,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS728,PHQ QS7*,Últimos 12 meses tuvo un período de un mes o más que dejó de hacer actividades importantes o las redujo considerablemente a causa de la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS729,PHQ QS7*,Últimos 12 meses hubo momentos en que siguió bebiendo aunque sabía que tenía un problema físico o emocional grave que puede haber sido provocado o empeorados por la bebida,1=Si; 2=No; 8=No sabe/No recuerda; 9=Rehusa,"",FALSE,,
+2024,,CSALUD01_2024,QS730,PHQ QS7*,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,1=Si; 2=No; 8=No sabe/No recuerda,vals:9,FALSE,,
+2009,,REC43,H11,EDA H11*,Tuvo diarrea recientemente,"0=No; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,FALSE,,
+2010,2009,REC43,H11,EDA H11*,Tuvo diarrea recientemente,"0=No; 1=Sí, últimas 24 horas; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,TRUE,FALSE,FALSE
+2011,2010,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H11,EDA H11*,Tuvo diarrea recientemente,"0=No; 1=Sí, últimas 24 horas; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H11,EDA H11*,Had diarrhea recently,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H11,EDA H11*,Tuvo diarrea recientemente,"0=No; 1=Si, últimas 24 horas; 2=Si, últimas 2 semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H11B,EDA H11*,Sangre en las deposiciones,0=No; 1=Sí; 8=No sabe,vals:9,FALSE,,
+2010,2009,REC43,H11B,EDA H11*,Sangre en las deposiciones,0=No; 1=Sí; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H11B,EDA H11*,Sangre en las deposiciones,0=No; 1=Sí; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H11B,EDA H11*,Blood in the stools,0=No; 1=Yes; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H11B,EDA H11*,Sangre en las deposiciones,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si,vals:9,TRUE,FALSE,TRUE
+2020,2019,REC43,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si,vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H22,Fiebre H22,Tuvo fiebre en las últimas dos semanas,0=No; 1=Sí; 8=NS,vals:9,FALSE,,
+2010,2009,REC43,H22,Fiebre H22,Tuvo fiebre en las últimas dos semanas,0=No; 1=Sí; 8=NS,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H22,Fiebre H22,Tuvo fiebre en las últimas dos semanas,0=No; 1=Sí; 8=NS,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H22,Fiebre H22,Had fever in last two weeks,0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H22,Fiebre H22,Tuvo fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H31,IRA H31*,Tuvo tos en las últimas dos semanas,"0=No; 1=Sí, últimas 24 horas; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,FALSE,,
+2010,2009,REC43,H31,IRA H31*,Tuvo tos en las últimas dos semanas,"0=No; 1=Sí, últimas 24 horas; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H31,IRA H31*,Tuvo tos en las últimas dos semanas,"0=No; 1=Sí, últimas 24 horas; 2=Sí, últimas 2 semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H31,IRA H31*,Had cough in last two weeks,"0=No; 1=Yes, last 24 hours; 2=Yes, last two weeks; 8=Don't know",vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H31,IRA H31*,Tuvo tos en las últimas dos semanas,"0=No; 1=Si, últimas 24 horas; 2=Si, últimas 2 semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H31B,IRA H31*,Respiraciones cortas y agitadas,0=No; 1=Sí; 8=NS,vals:9,FALSE,,
+2010,2009,REC43,H31B,IRA H31*,Respiraciones cortas y agitadas,0=No; 1=Sí; 8=NS,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H31B,IRA H31*,Respiraciones cortas y agitadas,0=No; 1=Sí; 8=NS,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H31B,IRA H31*,"Short, rapid breaths",0=No; 1=Yes; 8=DK,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H31B,IRA H31*,Respiraciones cortas y agitadas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H31C,IRA H31*,Problema en pecho o nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,,
+2010,2009,REC43,H31C,IRA H31*,Problema en pecho o nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H31C,IRA H31*,Problema en pecho o nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H31C,IRA H31*,Problem in the chest or blocked or running nose,1=Chest only; 2=Nose only; 3=Both; 6=Other; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H31C,IRA H31*,Problema en pecho o nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H31D,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para beber,0=Nada de beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2010,2009,REC43,H31D,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para beber,0=Nada de beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H31D,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para beber,0=Nada de beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H31D,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to drink,0=Nothing to drink; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H31D,IRA H31*,"Tuvo fiebre, tos en últimas 2 semanas: cantidad ofrecida para beber",0=Nada de beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2009,,REC43,H31E,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para comer,0=Detuvo la comida; 1=Nunca le dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2010,2009,REC43,H31E,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para comer,0=Detuvo la comida; 1=Nunca le dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC43,H31E,IRA H31*,Tuvo fiebre/tos en últimas 2 semanas: cantidad ofrecida para comer,0=Detuvo la comida; 1=Nunca le dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC43,H31E,IRA H31*,Had fever/cough in last 2 weeks: Amount offered to eat,0=Stopped food; 1=Never gave food; 2=Much less; 3=Somewhat less; 4=About the same; 5=More; 8=Don't know,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC43,H31E,IRA H31*,"Tuvo fiebre, tos en últimas 2 semanas: cantidad ofrecida para comer",0=Detuvo la comida; 1=Nunca le dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC43,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,TRUE
+2020,2019,REC43,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC43,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC43,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,FALSE,FALSE
+2023,,REC43_2023,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,,
+2023,,REC43_2023,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2023,,REC43_2023,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2023,,REC43_2023,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,,
+2023,,REC43_2023,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2023,,REC43_2023,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,,
+2023,,REC43_2023,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2023,,REC43_2023,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H11,EDA H11*,"En los últimos 14 dìas, ha tenido diarrea la niña(o)","0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,,
+2024,,REC43_2024,H11B,EDA H11*,Había sangre en las deposiciones de la niña(o),0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H22,Fiebre H22,Ha tenido fiebre en las últimas dos semanas,0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H31,IRA H31*,Ha tenido tos en las últimas dos semanas,"0=No; 1=Sí, las últimas 24 horas; 2=Sí, las últimas dos semanas; 8=No sabe",vals:9,FALSE,,
+2024,,REC43_2024,H31B,IRA H31*,"Cuando estuvo enfermo con tos, respiraba más rápido con respiraciones cortas y rápidas",0=No; 1=Si; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H31C,IRA H31*,La respiración rápida o difícil era por un problema en el pecho o porque tenía la nariz tupida,1=Solo pecho; 2=Solo nariz; 3=Ambos; 6=Otro; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H31D,IRA H31*,"Le dió usted la misma cantidad de bebidas que antes de la fiebre o tos, más bebidas o menos bebidas",0=Nada para beber; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2024,,REC43_2024,H31E,IRA H31*,"Le dió la misma cantidad de comida que antes de la fiebre o tos, le dio más o le dio menos comida",0=Nada de comer; 1=Nunca dio comida; 2=Mucho menos; 3=Algo menos; 4=La misma cantidad; 5=Más; 8=No sabe,vals:9,FALSE,,
+2009,,REC44,HW53,Hemoglobina 53/56/57,Nivel de Hemoglobina (g/dl - 1 decimal),"",vals:999,FALSE,,
+2010,2009,REC44,HW53,Hemoglobina 53/56/57,Nivel de Hemoglobina (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2011,2010,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW53,Hemoglobina 53/56/57,Nivel de Hemoglobina (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g-dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2019,2018,REC44,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2021,2020,REC44,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2009,,REC44,HW56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),"",vals:9999,FALSE,,
+2010,2009,REC44,HW56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,FALSE
+2011,2010,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:9999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),"",vals:999,FALSE,TRUE,TRUE
+2019,2018,REC44,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,"",vals:999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,"",vals:9999,FALSE,TRUE,FALSE
+2021,2020,REC44,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,"",vals:9999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,"",vals:9999,FALSE,FALSE,FALSE
+2009,,REC44,HW57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9,FALSE,,
+2010,2009,REC44,HW57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2011,2010,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,TRUE
+2012,2011,REC44,HW57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,TRUE
+2013,2012,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,TRUE
+2014,2013,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2015,2014,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2016,2015,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2017,2016,REC44,HW57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2018,2017,REC44,HW57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9,FALSE,FALSE,TRUE
+2019,2018,REC44,HW57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2020,2019,REC44,HW57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2021,2020,REC44,HW57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2022,2021,REC44,HW57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2009,,REC44,HW70,Antropometria 70-73,Talla/Edad Desviación Estándar (de acuerdo con OMS),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,,
+2010,2009,REC44,HW70,Antropometria 70-73,Talla/Edad Desviación Estándar (de acuerdo con OMS),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2011,2010,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW70,Antropometria 70-73,Talla/Edad Desviación Estándar (de acuerdo con OMS),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW70,Antropometria 70-73,T-E Desviación Standard (de acuerdo con WHO),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,REC44,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,REC44,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,REC44,HW71,Antropometria 70-73,Wt/A Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,,
+2010,2009,REC44,HW71,Antropometria 70-73,Peso/Edad Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW71,Antropometria 70-73,Peso/Edad Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW71,Antropometria 70-73,P-E Desviación Standard (de acuerdo con WHO),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,REC44,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,REC44,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,,
+2010,2009,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2011,2010,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW72,Antropometria 70-73,P-T Desviación Standard (de acuerdo con WHO),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,REC44,HW73,Antropometria 70-73,IMC Desviación Estándar (de acuerdo con OMS,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,,
+2010,2009,REC44,HW73,Antropometria 70-73,IMC Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,REC44,HW73,Antropometria 70-73,IMC Desviación Estándar (de acuerdo con OMS),9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,REC44,HW73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,REC44,HW73,Antropometria 70-73,BMI Desviación Standard (de acuerdo con WHO),9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,REC44,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,REC44,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,REC44,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,REC44,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2023,,REC44_2023,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,,
+2023,,REC44_2023,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,"",vals:9999,FALSE,,
+2023,,REC44_2023,HW57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,,
+2023,,REC44_2023,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,REC44_2023,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,REC44_2023,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,REC44_2023,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,REC44_2024,HW53,Hemoglobina 53/56/57,Nivel de hemoglobina (g /dl -1 decimal),"",vals:999,FALSE,,
+2024,,REC44_2024,HW56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal RM 363-2022-MINSA,"",vals:999,FALSE,,
+2024,,REC44_2024,HW57,Hemoglobina 53/56/57,Nivel de anemia RM 363-2022-MINSA,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9,FALSE,,
+2024,,REC44_2024,HW70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,REC44_2024,HW71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,REC44_2024,HW72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,REC44_2024,HW73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2009,,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina(g-dl - 1 decimal),"",vals:999,FALSE,,
+2010,2009,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina(g-dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2011,2010,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina(g-dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC53,Hemoglobina 53/56/57,Hemoglobin level (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g-dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2009,,RECH6,HC56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),"",vals:999,FALSE,,
+2010,2009,RECH6,HC56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2011,2010,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC56,Hemoglobina 53/56/57,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC56,Hemoglobina 53/56/57,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),"",vals:999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),"",vals:999,FALSE,FALSE,FALSE
+2009,,RECH6,HC57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9,FALSE,,
+2010,2009,RECH6,HC57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9,FALSE,FALSE,FALSE
+2011,2010,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC57,Hemoglobina 53/56/57,Anemia level,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC57,Hemoglobina 53/56/57,Nivel de Anemia,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2020,2019,RECH6,HC57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,FALSE,FALSE
+2009,,RECH6,HC70,Antropometria 70-73,Desviación estándard Talla/edad (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en años fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,,
+2010,2009,RECH6,HC70,Antropometria 70-73,Desviación estándar Talla/edad (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en años fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC70,Antropometria 70-73,Desviación estándard Talla/edad (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en años fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC70,Antropometria 70-73,Ht/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC70,Antropometria 70-73,Altura/Edad Desviación Standard (de acuerdo con WHO),9996=Altura fuera de límite posible; 9997=Edad en años fuera de límite posible; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,RECH6,HC71,Antropometria 70-73,Desviación estándard Peso/Edad (de acuerdo con OMS),9996=Peso fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,,
+2010,2009,RECH6,HC71,Antropometria 70-73,Desviación estándar Peso/Edad (de acuerdo con OMS),9996=Peso fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC71,Antropometria 70-73,Desviación estándard Peso/Edad (de acuerdo con OMS),9996=Peso fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC71,Antropometria 70-73,Wt/A Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC71,Antropometria 70-73,Peso/Edad Desviación Standard (de acuerdo con WHO),9996=Altura fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,RECH6,HC72,Antropometria 70-73,Wt/Ht Desviación estándard (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,,
+2010,2009,RECH6,HC72,Antropometria 70-73,Peso/Talla Desviación estándar (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC72,Antropometria 70-73,Wt/Ht Desviación estándard (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de limite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC72,Antropometria 70-73,Wt/Ht Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC72,Antropometria 70-73,Peso/Altura Desviación Standard (de acuerdo con WHO),9996=Altura fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2009,,RECH6,HC73,Antropometria 70-73,Desviación estándard - Indice de Masa Corporal (IMC) (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,,
+2010,2009,RECH6,HC73,Antropometria 70-73,Desviación estándar - Indice de Masa Corporal (IMC) (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2011,2010,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2012,2011,RECH6,HC73,Antropometria 70-73,Desviación estándard - Indice de Masa Corporal (IMC) (de acuerdo con OMS),9996=Talla fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2013,2012,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2014,2013,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2015,2014,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2016,2015,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2017,2016,RECH6,HC73,Antropometria 70-73,BMI Standard deviations (according to WHO),9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999,FALSE,FALSE,FALSE
+2018,2017,RECH6,HC73,Antropometria 70-73,BMI Desviación Standard (de acuerdo con WHO),9996=Altura fuera de límite posible; 9997=Edad en días fuera de límite posible; 9998=Flagged cases,vals:9999,FALSE,FALSE,TRUE
+2019,2018,RECH6,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,TRUE
+2020,2019,RECH6,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2021,2020,RECH6,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2022,2021,RECH6,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,FALSE,FALSE
+2023,,RECH6_2023,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,,
+2023,,RECH6_2023,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),"",vals:999,FALSE,,
+2023,,RECH6_2023,HC57,Hemoglobina 53/56/57,Nivel de anemia,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,,
+2023,,RECH6_2023,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,RECH6_2023,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,RECH6_2023,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2023,,RECH6_2023,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,RECH6_2024,HC53,Hemoglobina 53/56/57,Nivel de hemoglobina (g/dl-1 decimal),"",vals:999,FALSE,,
+2024,,RECH6_2024,HC56,Hemoglobina 53/56/57,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal) RM 363-2022-MINSA,"",vals:999,FALSE,,
+2024,,RECH6_2024,HC57,Hemoglobina 53/56/57,Nivel de anemia RM 363-2022-MINSA,1=Grave; 2=Moderar; 3=Leve; 4=Sin anemia,vals:9,FALSE,,
+2024,,RECH6_2024,HC70,Antropometria 70-73,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,RECH6_2024,HC71,Antropometria 70-73,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,RECH6_2024,HC72,Antropometria 70-73,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,
+2024,,RECH6_2024,HC73,Antropometria 70-73,Desviación Estándar del IMC (según la OMS),9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999,FALSE,,

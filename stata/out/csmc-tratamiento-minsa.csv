@@ -1,0 +1,74 @@
+indicator,year,measure,variant,est,se,df,lcl,ucl,n_den,n_missing,n_lonely_strata,method,software,note
+csmc-tratamiento-minsa,2014,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2015,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"excluido: QSRESULT perdido en CSALUD01 2015 (RV2-D12, Q050)"
+csmc-tratamiento-minsa,2016,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2017,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2018,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2019,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2020,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2021,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,"no aplica: EA solo existe desde 2022 (csmc-solo, solo 2023-2024)"
+csmc-tratamiento-minsa,2022,prop,rule=csmc-solo,,,,,,,,,taylor,Stata 19.5,no estimado: EA ambiguo en el texto de 708 de 2022 (Q036)
+csmc-tratamiento-minsa,2023,prop,rule=csmc-solo;den=all-15plus;code8=excluir,.0019807159741486,.00035931335834210002,3013,.0012761917172210461,.0026852402310761541,31511,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=csmc-solo;den=all-15plus;code8=excluir,.0023842545539637001,.00038792659809610002,3012,.0016236267387548949,.0031448823691725054,30743,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=csmc-solo;den=all-15plus;code8=no_tratado,.0019790254706536,.0003589980174883,3013,.001275119518822543,.002682931422484657,31534,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=csmc-solo;den=all-15plus;code8=no_tratado,.0023832818214957999,.00038777293359209999,3012,.0016229553042555441,.0031436083387360557,30761,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=csmc-solo;den=tratados;code8=na,.046782226661730097,.0083259411775899999,2881,.030456823242787041,.06310763008067316,1195,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=csmc-solo;den=tratados;code8=na,.0508368737634627,.0081238641232732004,2913,.034907774100447514,.066765973426477887,1236,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2015,prop,rule=minsa-amplio,,,,,,,,,taylor,Stata 19.5,"excluido: QSRESULT perdido en CSALUD01 2015 (RV2-D12, Q050)"
+csmc-tratamiento-minsa,2022,prop,rule=minsa-amplio,,,,,,,,,taylor,Stata 19.5,no estimado: EA ambiguo en el texto de 708 de 2022 (Q036)
+csmc-tratamiento-minsa,2014,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.0135903512691165,.0013552810460199,1509,.010931916936593204,.016248785601639795,14238,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.013528593549942,.00086191457226080003,3102,.011838612623847274,.015218574476036726,31904,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.0135818198441231,.0010161129252509,3101,.011589497479644953,.015574142208601247,32888,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.0120492378249032,.00087752667959330004,3006,.010328624337859079,.013769851311947322,34055,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.0146988801478315,.0010662875297467,3005,.012608152887518176,.016789607408144822,33079,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.012440283004653101,.00097044273107010004,3001,.010537482769718933,.014343083239587268,32000,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.013246988230900199,.0010898718292285999,3013,.011110020253487857,.015383956208312542,31758,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.0192440859196891,.001263869962988,3013,.016765950816013366,.021722221023364834,31511,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-amplio;den=all-15plus;code8=excluir,.023678299130246799,.0015029886922366001,3012,.020731311192656969,.02662528706783663,30743,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2014,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.013587608277187999,.0013550183872412,1509,.010929689159657995,.016245527394718004,14241,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.0135220857636629,.00086152114274240001,3102,.011832876246247476,.015211295281078323,31920,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.0135729984846661,.0010156201056661001,3101,.011581642405977702,.015564354563354497,32901,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.0120405344289818,.00087699080288219998,3006,.010320971664061523,.013760097193902077,34077,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.014690934411613701,.0010657338192990001,3005,.012601292841130776,.016780575982096625,33094,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.0124345240321796,.00097007458237080004,3001,.010532445646571614,.014336602417787586,32012,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.013232996355590001,.0010888175418716001,3013,.011098095573842762,.015367897137337239,31787,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.019227661457560299,.0012628260754912,3013,.016751573158006718,.02170374975711388,31534,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-amplio;den=all-15plus;code8=no_tratado,.0236686388151135,.0015024069446228001,3012,.020722791540264147,.026614486089962853,30761,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2014,prop,rule=minsa-amplio;den=tratados;code8=na,.38972541781256798,.034080579177360598,1470,.32287366661402289,.45657716901111306,477,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-amplio;den=tratados;code8=na,.40687782649761639,.021377829060672801,3102,.36496169638847276,.44879395660676003,1014,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-amplio;den=tratados;code8=na,.42414444949901398,.0278926302708409,3084,.36945443491456759,.47883446408346036,899,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-amplio;den=tratados;code8=na,.39121339972228242,.023448434104379998,2802,.34523545268675182,.43719134675781302,958,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-amplio;den=tratados;code8=na,.4424540335596262,.0253506221990909,2848,.39274660217491603,.49216146494433638,987,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-amplio;den=tratados;code8=na,.37036189835123312,.0241317743956703,2784,.32304391796173398,.41767987874073226,876,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-amplio;den=tratados;code8=na,.37398745015253132,.025244660842032401,2818,.32448756346298635,.42348733684207629,907,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-amplio;den=tratados;code8=na,.45452311242134591,.024108743804675301,2881,.40725098304399254,.50179524179869928,1195,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-amplio;den=tratados;code8=na,.50486668959767911,.024046935198332502,2913,.4577159714724266,.55201740772293162,1236,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2015,prop,rule=minsa-primer-nivel,,,,,,,,,taylor,Stata 19.5,"excluido: QSRESULT perdido en CSALUD01 2015 (RV2-D12, Q050)"
+csmc-tratamiento-minsa,2022,prop,rule=minsa-primer-nivel,,,,,,,,,taylor,Stata 19.5,no estimado: EA ambiguo en el texto de 708 de 2022 (Q036)
+csmc-tratamiento-minsa,2014,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0085396859561033996,.0010201549671075001,1509,.0065386139297386693,.010540757982468129,14238,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0065510588277188,.00060162285875750001,3102,.0053714394214290648,.0077306782340085351,31904,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0060479138629951001,.00059816136516169997,3101,.004875081360068154,.0072207463659220462,32888,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0046738969946854003,.00046436795997139999,3006,.0037633859031613683,.0055844080862094327,34055,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0064768424261998003,.00059206596063800005,3005,.0053159468804143996,.007637737971985201,33079,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0051579621501014004,.00054594318143139997,3001,.0040875014411599526,.0062284228590428481,32000,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0045397913154650001,.00055079985700790001,3013,.0034598095920890717,.0056197730388409285,31758,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0108088638196782,.00082250969298719998,3013,.0091961265895866874,.012421601049769714,31511,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-primer-nivel;den=all-15plus;code8=excluir,.0120471936907601,.00091412070941589998,3012,.010254829770748888,.013839557610771311,30743,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2014,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0085379623590318005,.0010199555910624001,1509,.0065372814162175507,.01053864330184605,14241,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0065479075104296,.00060132300149489998,3102,.0053688760429805036,.0077269389778786965,31920,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0060439857574272997,.00059782303521209999,3101,.004871816627938886,.0072161548869157134,32901,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0046705209491103997,.00046404777264510001,3006,.0037606376659992898,.00558040423222151,34077,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0064733412559796998,.0005917529471767,3005,.0053130594525087581,.0076336230594506414,33094,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0051555743778914998,.00054570874846129999,3001,.004085573334519488,.0062255754212635116,32012,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0045349962486231996,.00055020962860519997,3013,.003456171816556307,.0056138206806900922,31787,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.0107996386595328,.00082183169608360002,3013,.0091882308129824734,.012411046506083127,31534,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-primer-nivel;den=all-15plus;code8=no_tratado,.012042278654976301,.00091374816066769999,3012,.01025064521063186,.013833912099320741,30761,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2014,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.24488937859859139,.027060313489350601,1470,.19180843371997794,.29797032347720487,477,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2016,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.19702569725673119,.016771443953714899,3102,.16414144016556709,.2299099543478953,1014,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2017,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.1888693213043513,.018614554670846599,3084,.15237114036743804,.22536750224126456,899,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2018,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.15175160120613759,.0147808620353202,2802,.1227691246461146,.1807340777661606,958,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2019,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.1949607743842309,.016680863038654299,2848,.16225298329256327,.22766856547589853,987,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2020,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.15355861702027471,.016085486637089599,2784,.12201793009151253,.1850993039490369,876,<10,0,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2021,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.1281668669664085,.0153364541789964,2818,.098095053016120481,.15823868091669652,907,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2023,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.25529289598692329,.018437830678057401,2881,.21914022356598031,.29144556840786628,1195,<10,17,taylor,Stata 19.5,
+csmc-tratamiento-minsa,2024,prop,rule=minsa-primer-nivel;den=tratados;code8=na,.25686924403394379,.018313487700325599,2913,.22096054758982442,.29277794047806316,1236,<10,17,taylor,Stata 19.5,

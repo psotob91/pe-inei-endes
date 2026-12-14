@@ -1,0 +1,87 @@
+---
+title: "Tutorial de punta a punta (datos de ejemplo)"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+::: {.callout-warning}
+## Todas las cifras de esta página son datos de ejemplo
+Salen de la **bóveda sintética** del paquete (`endes_example_vault()`): códigos, nombres y llaves de la ENDES con valores
+inventados a mano. **No son estimaciones de la ENDES** ni de ningún indicador real. Sirven para aprender el flujo y se
+regeneran en cada render; con microdatos reales se cambia solo `vault`.
+:::
+
+Proyecto no oficial, sin afiliación al INEI ni a The DHS Program. El flujo tiene cuatro pasos: **leer, unir, declarar el
+diseño y estimar con su error estándar**. Cada función tiene su página con el paso a paso (menú superior).
+
+## 1. Leer
+
+`endes_read()` toma un módulo de la bóveda local y devuelve un `data.table` con nombres en MAYÚSCULAS y la columna `YEAR`.
+Aquí, mujeres (REC0111) y hogares (RECH0) de 2019 de la bóveda de ejemplo.
+
+```{r}
+mujeres <- endes_read(2019, "REC0111", c("CASEID", "V001", "V005", "V012", "V015", "V022", "V023", "V024", "V025"), vault)
+hogares <- endes_read(2019, "RECH0",   c("HHID", "HV001", "HV022"), vault)
+c(mujeres = nrow(mujeres), hogares = nrow(hogares))
+```
+
+## 2. Unir
+
+Cada mujer pertenece a un hogar (`m:1`). `endes_merge()` deduce la llave (`HHID` es `CASEID` sin sus 3 últimos caracteres),
+comprueba la cardinalidad declarada y avisa de las filas sin pareja.
+
+```{r}
+unido <- endes_merge(mujeres, hogares, card = "m:1")
+dim(unido)
+```
+
+Si declaráramos `card = "1:1"` fallaría: un hogar de 2019 tiene dos mujeres. Esa comprobación es el objetivo de la función.
+
+## 3. Declarar el diseño
+
+`endes_design()` aplica la convención del catálogo (peso ÷ 1 000 000, estrato = año × departamento × estrato, UPM = año ×
+conglomerado) y no filtra filas.
+
+```{r}
+dis <- endes_design(mujeres, "women")
+survey::degf(dis)
+```
+
+Los universos se declaran después, con `subset()`: por ejemplo mujeres de 15 a 49 años con entrevista completa
+(`V015 == 1`).
+
+```{r}
+dis_15_49 <- subset(dis, V012 >= 15 & V012 <= 49 & V015 == 1)
+```
+
+## 4. Estimar con su error estándar
+
+Una proporción simple con `survey` (linealización de Taylor): mujeres del universo que viven en el área rural.
+
+```{r}
+mujeres[, rural := as.numeric(V025 == 2)]
+dis <- endes_design(mujeres, "women")
+dis_15_49 <- subset(dis, V012 >= 15 & V012 <= 49 & V015 == 1)
+est <- survey::svymean(~rural, dis_15_49)
+data.frame(estimacion = coef(est), EE = survey::SE(est), gl = survey::degf(dis_15_49))
+endes_ci(est, dis_15_49)
+```
+
+El intervalo usa la t con los grados de libertad del diseño (F2D-3), no la normal.
+
+### Un indicador del catálogo
+
+Los indicadores son funciones que hacen estos cuatro pasos por ti. La tasa global de fecundidad usa jackknife (un
+conglomerado menos) y necesita más conglomerados que la bóveda mínima, así que aquí se usa la variante `copies = 3`.
+
+```{r}
+v3 <- endes_example_vault(copies = 3L)
+tgf <- suppressWarnings(suppressMessages(endes_ind_tgf(2019, v3)))
+tgf[, 1:min(8, ncol(tgf))]
+```
+
+Las cifras de arriba son de ejemplo. Qué nivel de evidencia tiene cada indicador real está en el [tablero](tablero.qmd); qué
+hacer al unir años o con estratos de una sola UPM, en las [pautas](pautas.qmd).

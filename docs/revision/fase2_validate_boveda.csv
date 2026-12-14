@@ -1,0 +1,739 @@
+year,indicator,step,assertion,column,n,n_failed,warn,stop,eval_error,label
+2014,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,28793,0,FALSE,FALSE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2014,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,14241,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2014,csmc-brecha-tratamiento,8,rows_distinct,HHID,28793,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2014,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2014,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,14241,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2014,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,4297,0,FALSE,FALSE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,4297,0,FALSE,FALSE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,4297,0,FALSE,FALSE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,4297,0,FALSE,FALSE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,4297,0,FALSE,FALSE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,4297,0,FALSE,FALSE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,4297,0,FALSE,FALSE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,4297,0,FALSE,FALSE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,4297,0,FALSE,FALSE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2014,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,14241,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2014,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,28793,0,FALSE,FALSE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2014,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,14241,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2014,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,28793,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2014,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2014,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,14241,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,14241,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,14241,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,14241,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,14241,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,14241,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,14241,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,14241,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,14241,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2014,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,7948,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2014,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,28793,0,FALSE,FALSE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2014,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,14241,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2014,csmc-tratamiento-alcohol,8,rows_distinct,HHID,28793,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2014,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2014,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2014,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,14241,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2014,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,12568,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2014,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,28793,0,FALSE,FALSE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2014,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,14241,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2014,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,28793,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2014,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2014,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,14241,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2014,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2014,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,28793,0,FALSE,FALSE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2014,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,14241,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2014,csmc-tratamiento-minsa,8,rows_distinct,HHID,28793,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2014,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2014,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,14241,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2014,csmc-tratamiento-minsa,11,col_vals_regex,QS708,14241,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2014,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,mortalidad-infantil,7,col_vals_gt,V005,47633,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2014,mortalidad-infantil,8,col_vals_between,V012,47633,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2014,mortalidad-infantil,9,col_vals_between,V012,47633,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2014,mortalidad-infantil,10,col_vals_gt,V008,47633,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2014,mortalidad-infantil,11,col_vals_not_null,V011,47633,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2014,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2014,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2014,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2014,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2014,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",47633,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2014,mortalidad-infantil,17,col_vals_in_set,B5,47633,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2014,mortalidad-infantil,18,col_vals_not_null,B3,47633,0,FALSE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2014,mortalidad-infantil,19,col_vals_not_null,B7,2407,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2014,mortalidad-infantil,20,col_vals_lt,B3,47633,23817,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2014,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2014,tgf,7,col_vals_gt,V005,24872,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2014,tgf,8,col_vals_between,V012,25761,889,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2014,tgf,9,col_vals_between,V012,25761,889,TRUE,TRUE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2014,tgf,10,col_vals_gt,V008,24872,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2014,tgf,11,col_vals_not_null,V011,24872,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2014,tgf,12,col_vals_lt,V011,24872,12436,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]
+2015,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,34583,34583,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2015,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,0,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2015,csmc-brecha-tratamiento,8,rows_distinct,HHID,34583,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2015,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2015,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,0,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2015,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,0,0,FALSE,FALSE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,0,0,FALSE,FALSE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,0,0,FALSE,FALSE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,0,0,FALSE,FALSE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,0,0,FALSE,FALSE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,0,0,FALSE,FALSE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,0,0,FALSE,FALSE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,0,0,FALSE,FALSE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,0,0,FALSE,FALSE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2015,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,0,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2015,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,34583,34583,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2015,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,0,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2015,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,34583,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2015,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2015,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,0,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,0,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,0,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,0,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,0,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,0,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,0,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,0,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,0,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2015,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,0,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2015,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,34583,34583,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2015,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,0,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2015,csmc-tratamiento-alcohol,8,rows_distinct,HHID,34583,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2015,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2015,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2015,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,0,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2015,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,0,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2015,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,34583,34583,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2015,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,0,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2015,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,34583,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2015,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2015,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,0,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2015,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2015,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,34583,34583,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2015,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,0,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2015,csmc-tratamiento-minsa,8,rows_distinct,HHID,34583,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2015,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2015,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,0,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2015,csmc-tratamiento-minsa,11,col_vals_regex,QS708,0,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2015,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,mortalidad-infantil,7,col_vals_gt,V005,74559,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2015,mortalidad-infantil,8,col_vals_between,V012,74559,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2015,mortalidad-infantil,9,col_vals_between,V012,74559,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2015,mortalidad-infantil,10,col_vals_gt,V008,74559,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2015,mortalidad-infantil,11,col_vals_not_null,V011,74559,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2015,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2015,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2015,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2015,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2015,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",74559,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2015,mortalidad-infantil,17,col_vals_in_set,B5,74559,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2015,mortalidad-infantil,18,col_vals_not_null,B3,74559,3,TRUE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2015,mortalidad-infantil,19,col_vals_not_null,B7,3012,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2015,mortalidad-infantil,20,col_vals_lt,B3,74556,37278,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2015,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2015,tgf,7,col_vals_gt,V005,35766,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2015,tgf,8,col_vals_between,V012,36655,889,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2015,tgf,9,col_vals_between,V012,36655,889,TRUE,TRUE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2015,tgf,10,col_vals_gt,V008,35766,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2015,tgf,11,col_vals_not_null,V011,35766,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2015,tgf,12,col_vals_lt,V011,35766,17883,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]
+2019,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,34971,1504,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2019,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,33094,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2019,csmc-brecha-tratamiento,8,rows_distinct,HHID,34971,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2019,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2019,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,33094,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2019,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,9042,0,FALSE,FALSE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,9042,0,FALSE,FALSE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,9042,0,FALSE,FALSE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,9042,0,FALSE,FALSE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,9042,0,FALSE,FALSE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,9042,0,FALSE,FALSE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,9042,0,FALSE,FALSE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,9042,0,FALSE,FALSE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,9042,0,FALSE,FALSE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2019,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,33094,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2019,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,34971,1504,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2019,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,33094,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2019,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,34971,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2019,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2019,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,33094,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,33094,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,33094,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,33094,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,33094,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,33094,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,33094,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,33094,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,33094,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2019,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,16752,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2019,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,34971,1504,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2019,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,33094,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2019,csmc-tratamiento-alcohol,8,rows_distinct,HHID,34971,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2019,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2019,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2019,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,33094,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2019,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,30025,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2019,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,34971,1504,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2019,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,33094,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2019,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,34971,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2019,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2019,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,33094,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2019,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2019,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,34971,1504,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2019,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,33094,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2019,csmc-tratamiento-minsa,8,rows_distinct,HHID,34971,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2019,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2019,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,33094,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2019,csmc-tratamiento-minsa,11,col_vals_regex,QS708,33094,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2019,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,mortalidad-infantil,7,col_vals_gt,V005,65793,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2019,mortalidad-infantil,8,col_vals_between,V012,65793,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2019,mortalidad-infantil,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2019,mortalidad-infantil,10,col_vals_gt,V008,65793,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2019,mortalidad-infantil,11,col_vals_not_null,V011,65793,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2019,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2019,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2019,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2019,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2019,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",65793,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2019,mortalidad-infantil,17,col_vals_in_set,B5,65793,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2019,mortalidad-infantil,18,col_vals_not_null,B3,65793,0,FALSE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2019,mortalidad-infantil,19,col_vals_not_null,B7,2017,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2019,mortalidad-infantil,20,col_vals_lt,B3,65793,32897,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2019,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2019,tgf,7,col_vals_gt,V005,36922,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2019,tgf,8,col_vals_between,V012,38335,1413,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2019,tgf,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2019,tgf,10,col_vals_gt,V008,36922,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2019,tgf,11,col_vals_not_null,V011,36922,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2019,tgf,12,col_vals_lt,V011,36922,18461,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]
+2020,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,34403,1588,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2020,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,32012,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2020,csmc-brecha-tratamiento,8,rows_distinct,HHID,34403,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2020,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2020,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,32012,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2020,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,12335,7575,TRUE,TRUE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,12335,7575,TRUE,TRUE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,12335,7575,TRUE,TRUE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,12335,7575,TRUE,TRUE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,12335,7575,TRUE,TRUE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,12335,7575,TRUE,TRUE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,12335,7575,TRUE,TRUE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,12335,7575,TRUE,TRUE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,12335,7575,TRUE,TRUE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2020,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,32012,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2020,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,34403,1588,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2020,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,32012,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2020,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,34403,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2020,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2020,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,32012,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,32012,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,32012,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,32012,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,32012,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,32012,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,32012,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,32012,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,32012,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2020,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,17065,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2020,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,34403,1588,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2020,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,32012,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2020,csmc-tratamiento-alcohol,8,rows_distinct,HHID,34403,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2020,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2020,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2020,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,32012,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2020,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,14185,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2020,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,34403,1588,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2020,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,32012,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2020,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,34403,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2020,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2020,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,32012,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2020,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2020,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,34403,1588,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2020,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,32012,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2020,csmc-tratamiento-minsa,8,rows_distinct,HHID,34403,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2020,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2020,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,32012,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2020,csmc-tratamiento-minsa,11,col_vals_regex,QS708,32012,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2020,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,mortalidad-infantil,7,col_vals_gt,V005,61446,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2020,mortalidad-infantil,8,col_vals_between,V012,61446,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2020,mortalidad-infantil,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2020,mortalidad-infantil,10,col_vals_gt,V008,61446,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2020,mortalidad-infantil,11,col_vals_not_null,V011,61446,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2020,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2020,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2020,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2020,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2020,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",61446,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2020,mortalidad-infantil,17,col_vals_in_set,B5,61446,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2020,mortalidad-infantil,18,col_vals_not_null,B3,61446,2,TRUE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2020,mortalidad-infantil,19,col_vals_not_null,B7,1761,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2020,mortalidad-infantil,20,col_vals_lt,B3,61444,30722,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2020,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2020,tgf,7,col_vals_gt,V005,35430,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2020,tgf,8,col_vals_between,V012,37895,2465,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2020,tgf,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2020,tgf,10,col_vals_gt,V008,35430,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2020,tgf,11,col_vals_not_null,V011,35430,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2020,tgf,12,col_vals_lt,V011,35430,17715,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]
+2022,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,34301,2162,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2022,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,31507,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2022,csmc-brecha-tratamiento,8,rows_distinct,HHID,34301,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2022,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2022,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,31507,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2022,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,10197,0,FALSE,FALSE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,10197,0,FALSE,FALSE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,10197,0,FALSE,FALSE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,10197,0,FALSE,FALSE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,10197,0,FALSE,FALSE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,10197,0,FALSE,FALSE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,10197,0,FALSE,FALSE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,10197,0,FALSE,FALSE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,10197,0,FALSE,FALSE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2022,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,31507,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2022,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,34301,2162,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2022,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,31507,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2022,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,34301,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2022,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2022,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,31507,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,31507,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,31507,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,31507,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,31507,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,31507,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,31507,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,31507,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,31507,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2022,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,17673,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2022,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,34301,2162,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2022,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,31507,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2022,csmc-tratamiento-alcohol,8,rows_distinct,HHID,34301,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2022,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2022,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2022,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,31507,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2022,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,28732,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2022,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,34301,2162,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2022,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,31507,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2022,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,34301,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2022,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2022,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,31507,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2022,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2022,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,34301,2162,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2022,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,31507,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2022,csmc-tratamiento-minsa,8,rows_distinct,HHID,34301,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2022,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2022,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,31507,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2022,csmc-tratamiento-minsa,11,col_vals_regex,QS708,0,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2022,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,mortalidad-infantil,7,col_vals_gt,V005,63980,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2022,mortalidad-infantil,8,col_vals_between,V012,63980,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2022,mortalidad-infantil,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2022,mortalidad-infantil,10,col_vals_gt,V008,63980,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2022,mortalidad-infantil,11,col_vals_not_null,V011,63980,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2022,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2022,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2022,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2022,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2022,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",63980,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2022,mortalidad-infantil,17,col_vals_in_set,B5,63980,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2022,mortalidad-infantil,18,col_vals_not_null,B3,63980,0,FALSE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2022,mortalidad-infantil,19,col_vals_not_null,B7,1773,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2022,mortalidad-infantil,20,col_vals_lt,B3,63980,31990,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2022,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2022,tgf,7,col_vals_gt,V005,35787,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2022,tgf,8,col_vals_between,V012,38105,2318,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2022,tgf,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2022,tgf,10,col_vals_gt,V008,35787,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2022,tgf,11,col_vals_not_null,V011,35787,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2022,tgf,12,col_vals_lt,V011,35787,17894,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]
+2024,csmc-brecha-tratamiento,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-brecha-tratamiento,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-brecha-tratamiento,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-brecha-tratamiento,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-brecha-tratamiento,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-brecha-tratamiento,6,col_vals_in_set,QSRESULT,34018,2563,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2024,csmc-brecha-tratamiento,7,col_vals_gt,PESO15,30761,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2024,csmc-brecha-tratamiento,8,rows_distinct,HHID,34018,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2024,csmc-brecha-tratamiento,9,col_exists,QS703,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,10,col_exists,QS704A,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,11,col_exists,QS704B,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,12,col_exists,QS704C,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,13,col_exists,QS704D,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,14,col_exists,QS704E,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,15,col_exists,QS704F,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,16,col_exists,QS704G,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,17,col_exists,QS704H,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,18,col_exists,QS704I,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,19,col_exists,QS707,1,0,FALSE,FALSE,FALSE,"QS703, QS704A-I y QS707 existen [V: Cuestionario de Salud 2019 p16 preguntas 703-707]"
+2024,csmc-brecha-tratamiento,20,col_vals_in_set,QS703,30761,0,FALSE,FALSE,FALSE,"QS703 en 1 si, 2 no (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 703]"
+2024,csmc-brecha-tratamiento,21,col_vals_in_set,QS704A,9784,0,FALSE,FALSE,FALSE,QS704A de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,22,col_vals_in_set,QS704B,9784,0,FALSE,FALSE,FALSE,QS704B de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,23,col_vals_in_set,QS704C,9784,0,FALSE,FALSE,FALSE,QS704C de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,24,col_vals_in_set,QS704D,9784,0,FALSE,FALSE,FALSE,QS704D de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,25,col_vals_in_set,QS704E,9784,0,FALSE,FALSE,FALSE,QS704E de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,26,col_vals_in_set,QS704F,9784,0,FALSE,FALSE,FALSE,QS704F de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,27,col_vals_in_set,QS704G,9784,0,FALSE,FALSE,FALSE,QS704G de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,28,col_vals_in_set,QS704H,9784,0,FALSE,FALSE,FALSE,QS704H de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,29,col_vals_in_set,QS704I,9784,0,FALSE,FALSE,FALSE,QS704I de 0 a 3 si QS703 es si (9 perdido) [V: Cuestionario de Salud 2019 p16 pregunta 704
+2024,csmc-brecha-tratamiento,30,col_vals_in_set,QS707,30761,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2024,csmc-sintomas-depresivos-9items,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-sintomas-depresivos-9items,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-sintomas-depresivos-9items,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-sintomas-depresivos-9items,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-sintomas-depresivos-9items,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-sintomas-depresivos-9items,6,col_vals_in_set,QSRESULT,34018,2563,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2024,csmc-sintomas-depresivos-9items,7,col_vals_gt,PESO15,30761,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2024,csmc-sintomas-depresivos-9items,8,rows_distinct,HHID,34018,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2024,csmc-sintomas-depresivos-9items,9,col_exists,QS700A,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,10,col_exists,QS700B,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,11,col_exists,QS700C,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,12,col_exists,QS700D,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,13,col_exists,QS700E,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,14,col_exists,QS700F,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,15,col_exists,QS700G,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,16,col_exists,QS700H,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,17,col_exists,QS700I,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,18,col_exists,QS702,1,0,FALSE,FALSE,FALSE,items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta 700]
+2024,csmc-sintomas-depresivos-9items,19,col_vals_in_set,QS700A,30761,0,FALSE,FALSE,FALSE,QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,20,col_vals_in_set,QS700B,30761,0,FALSE,FALSE,FALSE,QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,21,col_vals_in_set,QS700C,30761,0,FALSE,FALSE,FALSE,QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,22,col_vals_in_set,QS700D,30761,0,FALSE,FALSE,FALSE,QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,23,col_vals_in_set,QS700E,30761,0,FALSE,FALSE,FALSE,QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,24,col_vals_in_set,QS700F,30761,0,FALSE,FALSE,FALSE,QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,25,col_vals_in_set,QS700G,30761,0,FALSE,FALSE,FALSE,QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,26,col_vals_in_set,QS700H,30761,0,FALSE,FALSE,FALSE,QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,27,col_vals_in_set,QS700I,30761,0,FALSE,FALSE,FALSE,QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019 p15 pregunta 700; ca
+2024,csmc-sintomas-depresivos-9items,28,col_vals_in_set,QS702,16162,0,FALSE,FALSE,FALSE,"QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700 es 1-3 (filtro 701)"
+2024,csmc-tratamiento-alcohol,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-alcohol,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-alcohol,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-alcohol,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-alcohol,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-alcohol,6,col_vals_in_set,QSRESULT,34018,2563,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2024,csmc-tratamiento-alcohol,7,col_vals_gt,PESO15,30761,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2024,csmc-tratamiento-alcohol,8,rows_distinct,HHID,34018,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2024,csmc-tratamiento-alcohol,9,col_exists,QS206,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2024,csmc-tratamiento-alcohol,10,col_exists,QS730,1,0,FALSE,FALSE,FALSE,QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730; filtro por la 206]
+2024,csmc-tratamiento-alcohol,11,col_vals_in_set,QS206,30761,0,FALSE,FALSE,FALSE,"QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv; lineage.csv "
+2024,csmc-tratamiento-alcohol,12,col_vals_in_set,QS730,28217,0,FALSE,FALSE,FALSE,"QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V: Cuestionario de Sal"
+2024,csmc-tratamiento-depresion-12m,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-depresion-12m,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-depresion-12m,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-depresion-12m,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-depresion-12m,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-depresion-12m,6,col_vals_in_set,QSRESULT,34018,2563,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2024,csmc-tratamiento-depresion-12m,7,col_vals_gt,PESO15,30761,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2024,csmc-tratamiento-depresion-12m,8,rows_distinct,HHID,34018,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2024,csmc-tratamiento-depresion-12m,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2024,csmc-tratamiento-depresion-12m,10,col_vals_in_set,QS707,30761,0,FALSE,FALSE,FALSE,"QS707 en 1 si, 2 no, 8 no sabe, 9 perdido de usuario [V: Cuestionario de Salud 2019 p16 pr"
+2024,csmc-tratamiento-minsa,1,col_exists,QSRESULT,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-minsa,2,col_exists,PESO15,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-minsa,3,col_exists,QHCLUSTER,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-minsa,4,col_exists,HV022,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-minsa,5,col_exists,HV024,1,0,FALSE,FALSE,FALSE,columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]
+2024,csmc-tratamiento-minsa,6,col_vals_in_set,QSRESULT,34018,2563,TRUE,TRUE,FALSE,"QSRESULT: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]"
+2024,csmc-tratamiento-minsa,7,col_vals_gt,PESO15,30761,0,FALSE,FALSE,FALSE,"peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv, weight_"
+2024,csmc-tratamiento-minsa,8,rows_distinct,HHID,34018,0,FALSE,FALSE,FALSE,"una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves de CSALUD01]"
+2024,csmc-tratamiento-minsa,9,col_exists,QS707,1,0,FALSE,FALSE,FALSE,QS707 existe [V: Cuestionario de Salud 2019 p16 pregunta 707]
+2024,csmc-tratamiento-minsa,10,col_vals_in_set,QS707,30761,0,FALSE,FALSE,FALSE,"QS707 en 1, 2, 8 o 9 [V: Cuestionario de Salud 2019 p16 pregunta 707]"
+2024,csmc-tratamiento-minsa,11,col_vals_regex,QS708,0,0,FALSE,FALSE,FALSE,"QS708 solo letras A-J, X o Y [V: Cuestionario de Salud 2019 p17 pregunta 708; catalog/qs70"
+2024,mortalidad-infantil,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,mortalidad-infantil,7,col_vals_gt,V005,60693,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2024,mortalidad-infantil,8,col_vals_between,V012,60693,0,FALSE,FALSE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2024,mortalidad-infantil,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2024,mortalidad-infantil,10,col_vals_gt,V008,60693,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2024,mortalidad-infantil,11,col_vals_not_null,V011,60693,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2024,mortalidad-infantil,12,col_exists,BIDX,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2024,mortalidad-infantil,13,col_exists,B3,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2024,mortalidad-infantil,14,col_exists,B5,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2024,mortalidad-infantil,15,col_exists,B7,1,0,FALSE,FALSE,FALSE,columnas de REC21 [V: catalog/availability.csv; guia DHS-8 p347 seccion 8.5]
+2024,mortalidad-infantil,16,rows_distinct,"CASEID, BIDX",60693,0,FALSE,FALSE,FALSE,un nacimiento por CASEID y BIDX [V: catalog/modules.csv]
+2024,mortalidad-infantil,17,col_vals_in_set,B5,60693,0,FALSE,FALSE,FALSE,"B5 (vivo): 0 no, 1 si [V: catalog/variables/REC21.csv]"
+2024,mortalidad-infantil,18,col_vals_not_null,B3,60693,3,TRUE,FALSE,FALSE,"B3 (fecha de nacimiento, CMC) sin perdidos; la guia supone fechas imputadas (hay 2-3 perdi"
+2024,mortalidad-infantil,19,col_vals_not_null,B7,1551,0,FALSE,FALSE,FALSE,"B7 (edad a la muerte, meses) presente en los fallecidos [V: guia DHS-8 p347 seccion 8.5]"
+2024,mortalidad-infantil,20,col_vals_lt,B3,60690,30345,TRUE,TRUE,FALSE,el nacimiento ocurre antes de la entrevista: B3 menor que V008 [V: guia DHS-8 p347 seccion
+2024,tgf,1,col_exists,CASEID,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,2,col_exists,V005,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,3,col_exists,V008,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,4,col_exists,V011,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,5,col_exists,V012,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,6,col_exists,V015,1,0,FALSE,FALSE,FALSE,columnas de REC0111 para las tasas [V: catalog/availability.csv]
+2024,tgf,7,col_vals_gt,V005,34252,0,FALSE,FALSE,FALSE,F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor que 0 [V: knowledge/
+2024,tgf,8,col_vals_between,V012,37117,2865,TRUE,TRUE,FALSE,F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv; 12-14 solo desde 201
+2024,tgf,9,col_vals_between,V012,0,0,FALSE,FALSE,FALSE,F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]
+2024,tgf,10,col_vals_gt,V008,34252,0,FALSE,FALSE,FALSE,"V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion 8.4]"
+2024,tgf,11,col_vals_not_null,V011,34252,0,FALSE,FALSE,FALSE,"V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas [V: guia DHS-8 p210 "
+2024,tgf,12,col_vals_lt,V011,34252,17126,TRUE,TRUE,FALSE,la mujer nace antes de la entrevista: V011 menor que V008 [V: guia DHS-8 p210 seccion 5.2]

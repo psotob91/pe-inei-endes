@@ -1,0 +1,14 @@
+variable,error_abs_medio,sesgo_medio,cor
+dsm_H1_deterioro,0.02,0,0.998
+corte_ge14,0.09,0.01,0.956
+dsm_H2,0.12,0.12,0.976
+dsm_H1,0.39,0.39,0.983
+corte_ge15,0.59,-0.59,0.947
+corte_ge13,0.65,0.65,0.949
+cie10_leve_deterioro,0.69,0.69,0.962
+cie10_moderado,1.12,-1.12,0.923
+cie10_leve,1.27,1.27,0.954
+corte_ge12,1.57,1.57,0.95
+casi_todos_5,1.85,-1.85,0.956
+cie10_grave,2.77,-2.77,0.771
+corte_ge10,3.75,3.75,0.932

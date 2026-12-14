@@ -1,0 +1,505 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2009,74,REC44,REC44.SAV,1,CASEID,CASEID,Identificación de la mujer,character,"",""
+2009,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Índice en historia de nacimiento,numeric,"",""
+2009,74,REC44,REC44.SAV,3,HW1,HW1,Edad en meses,numeric,"",""
+2009,74,REC44,REC44.SAV,4,HW2,HW2,Peso en kilogramos (1 dec),haven_labelled_spss,"",vals:999
+2009,74,REC44,REC44.SAV,5,HW3,HW3,Talla en centímetros (1 dec),haven_labelled_spss,"",vals:9999
+2009,74,REC44,REC44.SAV,6,HW4,HW4,Talla/Edad Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,7,HW5,HW5,Talla/Edad Desviación Estándar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,8,HW6,HW6,Talla/Edad porcentaje de referencia mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2009,74,REC44,REC44.SAV,9,HW7,HW7,Peso/Edad Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,10,HW8,HW8,Peso/Edad Desviación Estándar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,11,HW9,HW9,Peso/Edad Porcentaje de referencia mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2009,74,REC44,REC44.SAV,12,HW10,HW10,Peso/Talla Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,13,HW11,HW11,Peso/Talla Desviación Estándar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,14,HW12,HW12,Peso/Talla Porcentaje de referencia mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2009,74,REC44,REC44.SAV,15,HW13,HW13,Razón de no medición,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2009,74,REC44,REC44.SAV,16,HW15,HW15,Talla: acostado o parado,haven_labelled_spss,1=Acostado; 2=Parado,vals:9
+2009,74,REC44,REC44.SAV,17,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2009,74,REC44,REC44.SAV,18,HW17,HW17,Fecha medición (día),numeric,"",""
+2009,74,REC44,REC44.SAV,19,HW18,HW18,Fecha medición (mes),numeric,"",""
+2009,74,REC44,REC44.SAV,20,HW19,HW19,Fecha medición (año),numeric,"",""
+2009,74,REC44,REC44.SAV,21,HW51,HW51,Número de línea de padres o apoderado,haven_labelled,0=No en el hogar,""
+2009,74,REC44,REC44.SAV,22,HW52,HW52,Leyó declaración de consentimiento,haven_labelled_spss,1=Aceptada; 2=Rechazada,vals:9
+2009,74,REC44,REC44.SAV,23,HW53,HW53,Nivel de Hemoglobina (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2009,74,REC44,REC44.SAV,24,HW55,HW55,Resultado de medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2009,74,REC44,REC44.SAV,25,HW56,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2009,74,REC44,REC44.SAV,26,HW57,HW57,Nivel de Anemia,haven_labelled_spss,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9
+2009,74,REC44,REC44.SAV,27,HW58,HW58,De acuerdo con referencia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,74,REC44,REC44.SAV,28,HW70,HW70,Talla/Edad Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,30,HW72,HW72,Peso/Talla Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2009,74,REC44,REC44.SAV,31,HW73,HW73,IMC Desviación Estándar (de acuerdo con OMS,haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2010,74,REC44,REC44.SAV,1,CASEID,CASEID,Identificación de la mujer,character,"",""
+2010,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Índice en historia de nacimiento,numeric,"",""
+2010,74,REC44,REC44.SAV,3,HW1,HW1,Edad en meses,numeric,"",""
+2010,74,REC44,REC44.SAV,4,HW2,HW2,Peso en kilogramos (1 dec),haven_labelled_spss,"",vals:999
+2010,74,REC44,REC44.SAV,5,HW3,HW3,Talla en centímetros (1 dec),haven_labelled_spss,"",vals:9999
+2010,74,REC44,REC44.SAV,6,HW4,HW4,Talla/Edad Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,7,HW5,HW5,Talla/Edad Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,8,HW6,HW6,Talla/Edad porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2010,74,REC44,REC44.SAV,9,HW7,HW7,Peso/Edad Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,10,HW8,HW8,Peso/Edad Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,11,HW9,HW9,Peso/Edad Porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2010,74,REC44,REC44.SAV,12,HW10,HW10,Peso/Talla Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,13,HW11,HW11,Peso/Talla Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,14,HW12,HW12,Peso/Talla Porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2010,74,REC44,REC44.SAV,15,HW13,HW13,Razón de no medición,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2010,74,REC44,REC44.SAV,16,HW15,HW15,Talla: acostado o parado,haven_labelled_spss,1=Acostado; 2=Parado,vals:9
+2010,74,REC44,REC44.SAV,17,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2010,74,REC44,REC44.SAV,18,HW17,HW17,Fecha medición (día),numeric,"",""
+2010,74,REC44,REC44.SAV,19,HW18,HW18,Fecha medición (mes),numeric,"",""
+2010,74,REC44,REC44.SAV,20,HW19,HW19,Fecha medición (año),numeric,"",""
+2010,74,REC44,REC44.SAV,21,HW51,HW51,Número de línea de padres o apoderado,haven_labelled,0=No en el hogar,""
+2010,74,REC44,REC44.SAV,22,HW52,HW52,Leyó declaración de consentimiento,haven_labelled_spss,1=Aceptada; 2=Rechazada,vals:9
+2010,74,REC44,REC44.SAV,23,HW53,HW53,Nivel de Hemoglobina (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2010,74,REC44,REC44.SAV,24,HW55,HW55,Resultado de medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2010,74,REC44,REC44.SAV,25,HW56,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2010,74,REC44,REC44.SAV,26,HW57,HW57,Nivel de Anemia,haven_labelled_spss,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9
+2010,74,REC44,REC44.SAV,27,HW58,HW58,De acuerdo con referencia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,74,REC44,REC44.SAV,28,HW70,HW70,Talla/Edad Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,29,HW71,HW71,Peso/Edad Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,30,HW72,HW72,Peso/Talla Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2010,74,REC44,REC44.SAV,31,HW73,HW73,IMC Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2011,74,REC44,REC44.sav,1,CASEID,CASEID,Case Identification,character,"",""
+2011,74,REC44,REC44.sav,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2011,74,REC44,REC44.sav,3,HW1,HW1,Age in months,numeric,"",""
+2011,74,REC44,REC44.sav,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2011,74,REC44,REC44.sav,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2011,74,REC44,REC44.sav,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2011,74,REC44,REC44.sav,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2011,74,REC44,REC44.sav,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2011,74,REC44,REC44.sav,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2011,74,REC44,REC44.sav,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2011,74,REC44,REC44.sav,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2011,74,REC44,REC44.sav,18,HW17,HW17,Date measured (day),numeric,"",""
+2011,74,REC44,REC44.sav,19,HW18,HW18,Date measured (month),numeric,"",""
+2011,74,REC44,REC44.sav,20,HW19,HW19,Date measured (year),numeric,"",""
+2011,74,REC44,REC44.sav,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2011,74,REC44,REC44.sav,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2011,74,REC44,REC44.sav,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2011,74,REC44,REC44.sav,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2011,74,REC44,REC44.sav,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2011,74,REC44,REC44.sav,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2011,74,REC44,REC44.sav,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,74,REC44,REC44.sav,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2011,74,REC44,REC44.sav,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2012,74,REC44,REC44.sav,1,CASEID,CASEID,Identificación de la mujer,character,"",""
+2012,74,REC44,REC44.sav,2,HWIDX,HWIDX,Índice en historia de nacimiento,numeric,"",""
+2012,74,REC44,REC44.sav,3,HW1,HW1,Edad en meses,numeric,"",""
+2012,74,REC44,REC44.sav,4,HW2,HW2,Peso en kilogramos (1 dec),haven_labelled_spss,"",vals:999
+2012,74,REC44,REC44.sav,5,HW3,HW3,Talla en centímetros (1 dec),haven_labelled_spss,"",vals:9999
+2012,74,REC44,REC44.sav,6,HW4,HW4,Talla/Edad Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,7,HW5,HW5,Talla/Edad Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,8,HW6,HW6,Talla/Edad porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2012,74,REC44,REC44.sav,9,HW7,HW7,Peso/Edad Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,10,HW8,HW8,Peso/Edad Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,11,HW9,HW9,Peso/Edad Porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2012,74,REC44,REC44.sav,12,HW10,HW10,Peso/Talla Percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,13,HW11,HW11,Peso/Talla Desviación Estándar,haven_labelled_spss,9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,14,HW12,HW12,Peso/Talla Porcentaje de referencia mediana,haven_labelled_spss,99998=Casos marcados,vals:99999
+2012,74,REC44,REC44.sav,15,HW13,HW13,Razón de no medición,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2012,74,REC44,REC44.sav,16,HW15,HW15,Talla: acostado o parado,haven_labelled_spss,1=Acostado; 2=Parado,vals:9
+2012,74,REC44,REC44.sav,17,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,74,REC44,REC44.sav,18,HW17,HW17,Fecha medición (día),numeric,"",""
+2012,74,REC44,REC44.sav,19,HW18,HW18,Fecha medición (mes),numeric,"",""
+2012,74,REC44,REC44.sav,20,HW19,HW19,Fecha medición (año),numeric,"",""
+2012,74,REC44,REC44.sav,21,HW51,HW51,Número de línea de padres o apoderado,haven_labelled,0=No en el hogar,""
+2012,74,REC44,REC44.sav,22,HW52,HW52,Leyó declaración de consentimiento,haven_labelled_spss,1=Aceptada; 2=Rechazada,vals:9
+2012,74,REC44,REC44.sav,23,HW53,HW53,Nivel de Hemoglobina (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2012,74,REC44,REC44.sav,24,HW55,HW55,Resultado de medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2012,74,REC44,REC44.sav,25,HW56,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2012,74,REC44,REC44.sav,26,HW57,HW57,Nivel de Anemia,haven_labelled_spss,1=Severa; 2=Moderada; 3=Leve; 4=Sin anemia,vals:9
+2012,74,REC44,REC44.sav,27,HW58,HW58,De acuerdo con referencia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,74,REC44,REC44.sav,28,HW70,HW70,Talla/Edad Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,29,HW71,HW71,Peso/Edad Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,30,HW72,HW72,Peso/Talla Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2012,74,REC44,REC44.sav,31,HW73,HW73,IMC Desviación Estándar (de acuerdo con OMS),haven_labelled_spss,9996=Altura fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Casos marcados,vals:9999
+2013,74,REC44,REC44.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2013,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2013,74,REC44,REC44.SAV,3,HW1,HW1,Age in months,numeric,"",""
+2013,74,REC44,REC44.SAV,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2013,74,REC44,REC44.SAV,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2013,74,REC44,REC44.SAV,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2013,74,REC44,REC44.SAV,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2013,74,REC44,REC44.SAV,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2013,74,REC44,REC44.SAV,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2013,74,REC44,REC44.SAV,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2013,74,REC44,REC44.SAV,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2013,74,REC44,REC44.SAV,18,HW17,HW17,Date measured (day),numeric,"",""
+2013,74,REC44,REC44.SAV,19,HW18,HW18,Date measured (month),numeric,"",""
+2013,74,REC44,REC44.SAV,20,HW19,HW19,Date measured (year),numeric,"",""
+2013,74,REC44,REC44.SAV,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2013,74,REC44,REC44.SAV,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2013,74,REC44,REC44.SAV,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2013,74,REC44,REC44.SAV,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2013,74,REC44,REC44.SAV,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2013,74,REC44,REC44.SAV,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2013,74,REC44,REC44.SAV,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,74,REC44,REC44.SAV,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2013,74,REC44,REC44.SAV,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2014,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2014,74,REC44,REC44.SAV,3,HW1,HW1,Age in months,numeric,"",""
+2014,74,REC44,REC44.SAV,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2014,74,REC44,REC44.SAV,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2014,74,REC44,REC44.SAV,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2014,74,REC44,REC44.SAV,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2014,74,REC44,REC44.SAV,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2014,74,REC44,REC44.SAV,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2014,74,REC44,REC44.SAV,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2014,74,REC44,REC44.SAV,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2014,74,REC44,REC44.SAV,18,HW17,HW17,Date measured (day),numeric,"",""
+2014,74,REC44,REC44.SAV,19,HW18,HW18,Date measured (month),numeric,"",""
+2014,74,REC44,REC44.SAV,20,HW19,HW19,Date measured (year),numeric,"",""
+2014,74,REC44,REC44.SAV,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2014,74,REC44,REC44.SAV,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2014,74,REC44,REC44.SAV,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2014,74,REC44,REC44.SAV,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2014,74,REC44,REC44.SAV,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2014,74,REC44,REC44.SAV,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2014,74,REC44,REC44.SAV,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,74,REC44,REC44.SAV,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2014,74,REC44,REC44.SAV,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2015,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2015,74,REC44,REC44.SAV,3,HW1,HW1,Age in months,numeric,"",""
+2015,74,REC44,REC44.SAV,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2015,74,REC44,REC44.SAV,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2015,74,REC44,REC44.SAV,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2015,74,REC44,REC44.SAV,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2015,74,REC44,REC44.SAV,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2015,74,REC44,REC44.SAV,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2015,74,REC44,REC44.SAV,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2015,74,REC44,REC44.SAV,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2015,74,REC44,REC44.SAV,18,HW17,HW17,Date measured (day),numeric,"",""
+2015,74,REC44,REC44.SAV,19,HW18,HW18,Date measured (month),numeric,"",""
+2015,74,REC44,REC44.SAV,20,HW19,HW19,Date measured (year),numeric,"",""
+2015,74,REC44,REC44.SAV,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2015,74,REC44,REC44.SAV,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2015,74,REC44,REC44.SAV,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2015,74,REC44,REC44.SAV,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2015,74,REC44,REC44.SAV,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2015,74,REC44,REC44.SAV,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2015,74,REC44,REC44.SAV,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,74,REC44,REC44.SAV,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2015,74,REC44,REC44.SAV,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2016,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2016,74,REC44,REC44.SAV,3,HW1,HW1,Age in months,numeric,"",""
+2016,74,REC44,REC44.SAV,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2016,74,REC44,REC44.SAV,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2016,74,REC44,REC44.SAV,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2016,74,REC44,REC44.SAV,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2016,74,REC44,REC44.SAV,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2016,74,REC44,REC44.SAV,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2016,74,REC44,REC44.SAV,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2016,74,REC44,REC44.SAV,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2016,74,REC44,REC44.SAV,18,HW17,HW17,Date measured (day),numeric,"",""
+2016,74,REC44,REC44.SAV,19,HW18,HW18,Date measured (month),numeric,"",""
+2016,74,REC44,REC44.SAV,20,HW19,HW19,Date measured (year),numeric,"",""
+2016,74,REC44,REC44.SAV,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2016,74,REC44,REC44.SAV,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2016,74,REC44,REC44.SAV,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2016,74,REC44,REC44.SAV,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2016,74,REC44,REC44.SAV,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2016,74,REC44,REC44.SAV,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2016,74,REC44,REC44.SAV,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,74,REC44,REC44.SAV,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2016,74,REC44,REC44.SAV,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2017,74,REC44,REC44.SAV,2,HWIDX,HWIDX,Index to birth history,numeric,"",""
+2017,74,REC44,REC44.SAV,3,HW1,HW1,Age in months,numeric,"",""
+2017,74,REC44,REC44.SAV,4,HW2,HW2,Weight in kilograms (1 dec.),haven_labelled_spss,"",vals:999
+2017,74,REC44,REC44.SAV,5,HW3,HW3,Height in centimeters (1 dec.),haven_labelled_spss,"",vals:9999
+2017,74,REC44,REC44.SAV,6,HW4,HW4,Ht/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,7,HW5,HW5,Ht/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,8,HW6,HW6,Ht/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2017,74,REC44,REC44.SAV,9,HW7,HW7,Wt/A Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,10,HW8,HW8,Wt/A Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,11,HW9,HW9,Wt/A Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2017,74,REC44,REC44.SAV,12,HW10,HW10,Wt/Ht Percentile,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,13,HW11,HW11,Wt/Ht Standard deviations,haven_labelled_spss,9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,14,HW12,HW12,Wt/Ht Percent of ref. median,haven_labelled_spss,99998=Flagged cases,vals:99999
+2017,74,REC44,REC44.SAV,15,HW13,HW13,Reason not measured,haven_labelled_spss,0=Measured; 1=Dead; 2=Sick; 3=Not present; 4=Refused; 5=Mother refused; 6=Other; 7=No measurement found in HH,vals:9
+2017,74,REC44,REC44.SAV,16,HW15,HW15,Height: lying or standing,haven_labelled_spss,1=Lying; 2=Standing,vals:9
+2017,74,REC44,REC44.SAV,17,HW16,HW16,Day of birth of child,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2017,74,REC44,REC44.SAV,18,HW17,HW17,Date measured (day),numeric,"",""
+2017,74,REC44,REC44.SAV,19,HW18,HW18,Date measured (month),numeric,"",""
+2017,74,REC44,REC44.SAV,20,HW19,HW19,Date measured (year),numeric,"",""
+2017,74,REC44,REC44.SAV,21,HW51,HW51,Line no. of parent/caretaker,haven_labelled,0=Not in household,""
+2017,74,REC44,REC44.SAV,22,HW52,HW52,Read consent statement,haven_labelled_spss,1=Granted; 2=Refused,vals:9
+2017,74,REC44,REC44.SAV,23,HW53,HW53,Hemoglobin level (g/dl - 1 decimal),haven_labelled_spss,"",vals:999
+2017,74,REC44,REC44.SAV,24,HW55,HW55,Result of measuring (Hemoglobin),haven_labelled_spss,0=Measured; 1=Dead; 2=; 3=Not present; 4=Refused; 5=; 6=Other; 7=No measurement found in HH,vals:9
+2017,74,REC44,REC44.SAV,25,HW56,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,"",vals:9999
+2017,74,REC44,REC44.SAV,26,HW57,HW57,Anemia level,haven_labelled_spss,1=Severe; 2=Moderate; 3=Mild; 4=Not anemic,vals:9
+2017,74,REC44,REC44.SAV,27,HW58,HW58,Agrees to referral,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,74,REC44,REC44.SAV,28,HW70,HW70,Ht/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,29,HW71,HW71,Wt/A Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,30,HW72,HW72,Wt/Ht Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2017,74,REC44,REC44.SAV,31,HW73,HW73,BMI Standard deviations (according to WHO),haven_labelled_spss,9996=Height out of plausible limits; 9997=Age in days out of plausible limits; 9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,1,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2018,74,REC44,REC44.SAV,2,HWIDX,HWIDX,índice historia de nacimiento,numeric,"",""
+2018,74,REC44,REC44.SAV,3,HW1,HW1,Edad en meses,numeric,"",""
+2018,74,REC44,REC44.SAV,4,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2018,74,REC44,REC44.SAV,5,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2018,74,REC44,REC44.SAV,6,HW4,HW4,T/E Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,7,HW5,HW5,T/E Desviación Estandar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,8,HW6,HW6,T/E Porcentaje de ref mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2018,74,REC44,REC44.SAV,9,HW7,HW7,P/E Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,10,HW8,HW8,P/E Desviación estandar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,11,HW9,HW9,P/E Porcentaje de ref mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2018,74,REC44,REC44.SAV,12,HW10,HW10,P/T Percentil,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,13,HW11,HW11,P/T Desviación estandar,haven_labelled_spss,9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,14,HW12,HW12,P/T Porcentaje de ref mediana,haven_labelled_spss,99998=Flagged cases,vals:99999
+2018,74,REC44,REC44.SAV,15,HW13,HW13,Razón de no medición,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazo; 5=Madre rechazo; 6=Otro; 7=Medición no encontrada en HH,vals:9
+2018,74,REC44,REC44.SAV,16,HW15,HW15,Talla: acostado o parado,haven_labelled_spss,1=Acostado; 2=Parado,vals:9
+2018,74,REC44,REC44.SAV,17,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2018,74,REC44,REC44.SAV,18,HW17,HW17,Fecha medida (día),numeric,"",""
+2018,74,REC44,REC44.SAV,19,HW18,HW18,Fecha medida (mes),numeric,"",""
+2018,74,REC44,REC44.SAV,20,HW19,HW19,Fecha medida (año),numeric,"",""
+2018,74,REC44,REC44.SAV,21,HW51,HW51,Número se línea de padres o apoderado,haven_labelled,0=No en el hogar,""
+2018,74,REC44,REC44.SAV,22,HW52,HW52,Leyó declaración de consentimiento,haven_labelled_spss,1=Aceptada; 2=Rechazada,vals:9
+2018,74,REC44,REC44.SAV,23,HW53,HW53,Nivel de hemoglobina (g-dl - 1 decimal),haven_labelled_spss,"",vals:999
+2018,74,REC44,REC44.SAV,24,HW55,HW55,Resultado de medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Medida no encontrada HH,vals:9
+2018,74,REC44,REC44.SAV,25,HW56,HW56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,"",vals:999
+2018,74,REC44,REC44.SAV,26,HW57,HW57,Nivel de Anemia,haven_labelled_spss,1=Severa; 2=Moderada; 3=Leve; 4=No anémico,vals:9
+2018,74,REC44,REC44.SAV,27,HW58,HW58,De acuerdo con remisión,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,74,REC44,REC44.SAV,28,HW70,HW70,T-E Desviación Standard (de acuerdo con WHO),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,29,HW71,HW71,P-E Desviación Standard (de acuerdo con WHO),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,30,HW72,HW72,P-T Desviación Standard (de acuerdo con WHO),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2018,74,REC44,REC44.SAV,31,HW73,HW73,BMI Desviación Standard (de acuerdo con WHO),haven_labelled_spss,9996=Talla fuera de límites permitidos; 9997=Edad en días fuera de límites permitidos; 9998=Flagged cases,vals:9999
+2019,74,REC44,REC44.sav,1,ID1,ID1,Año,numeric,"",""
+2019,74,REC44,REC44.sav,2,CASEID,CASEID,Identificación de caso,character,"",""
+2019,74,REC44,REC44.sav,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2019,74,REC44,REC44.sav,4,HW1,HW1,Edad en meses,numeric,"",""
+2019,74,REC44,REC44.sav,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2019,74,REC44,REC44.sav,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2019,74,REC44,REC44.sav,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2019,74,REC44,REC44.sav,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2019,74,REC44,REC44.sav,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2019,74,REC44,REC44.sav,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2019,74,REC44,REC44.sav,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2019,74,REC44,REC44.sav,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2019,74,REC44,REC44.sav,19,HW17,HW17,Día de la medición,numeric,"",""
+2019,74,REC44,REC44.sav,20,HW18,HW18,Mes de la medición,numeric,"",""
+2019,74,REC44,REC44.sav,21,HW19,HW19,Año de la medición,numeric,"",""
+2019,74,REC44,REC44.sav,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2019,74,REC44,REC44.sav,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2019,74,REC44,REC44.sav,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2019,74,REC44,REC44.sav,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2019,74,REC44,REC44.sav,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,"",vals:999
+2019,74,REC44,REC44.sav,27,HW57,HW57,Nivel de anemia,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2019,74,REC44,REC44.sav,28,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,74,REC44,REC44.sav,29,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,30,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,31,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2019,74,REC44,REC44.sav,32,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,1,ID1,ID1,Año,numeric,"",""
+2020,1638,REC44,REC44.sav,2,CASEID,CASEID,Identificación de caso,character,"",""
+2020,1638,REC44,REC44.sav,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2020,1638,REC44,REC44.sav,4,HW1,HW1,Edad en meses,numeric,"",""
+2020,1638,REC44,REC44.sav,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2020,1638,REC44,REC44.sav,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2020,1638,REC44,REC44.sav,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2020,1638,REC44,REC44.sav,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2020,1638,REC44,REC44.sav,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2020,1638,REC44,REC44.sav,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2020,1638,REC44,REC44.sav,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2020,1638,REC44,REC44.sav,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2020,1638,REC44,REC44.sav,19,HW17,HW17,Día de la medición,numeric,"",""
+2020,1638,REC44,REC44.sav,20,HW18,HW18,Mes de la medición,numeric,"",""
+2020,1638,REC44,REC44.sav,21,HW19,HW19,Año de la medición,numeric,"",""
+2020,1638,REC44,REC44.sav,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2020,1638,REC44,REC44.sav,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2020,1638,REC44,REC44.sav,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2020,1638,REC44,REC44.sav,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2020,1638,REC44,REC44.sav,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,"",vals:9999
+2020,1638,REC44,REC44.sav,27,HW57,HW57,Nivel de anemia,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2020,1638,REC44,REC44.sav,28,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1638,REC44,REC44.sav,29,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,30,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,31,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2020,1638,REC44,REC44.sav,32,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,1,ID1,ID1,Año,numeric,"",""
+2021,1638,REC44,REC44.SAV,2,CASEID,CASEID,Identificación de caso,character,"",""
+2021,1638,REC44,REC44.SAV,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2021,1638,REC44,REC44.SAV,4,HW1,HW1,Edad en meses,numeric,"",""
+2021,1638,REC44,REC44.SAV,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2021,1638,REC44,REC44.SAV,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2021,1638,REC44,REC44.SAV,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2021,1638,REC44,REC44.SAV,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2021,1638,REC44,REC44.SAV,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2021,1638,REC44,REC44.SAV,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2021,1638,REC44,REC44.SAV,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2021,1638,REC44,REC44.SAV,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2021,1638,REC44,REC44.SAV,19,HW17,HW17,Día de la medición,numeric,"",""
+2021,1638,REC44,REC44.SAV,20,HW18,HW18,Mes de la medición,numeric,"",""
+2021,1638,REC44,REC44.SAV,21,HW19,HW19,Año de la medición,numeric,"",""
+2021,1638,REC44,REC44.SAV,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2021,1638,REC44,REC44.SAV,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2021,1638,REC44,REC44.SAV,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2021,1638,REC44,REC44.SAV,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2021,1638,REC44,REC44.SAV,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,"",vals:9999
+2021,1638,REC44,REC44.SAV,27,HW57,HW57,Nivel de anemia,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2021,1638,REC44,REC44.SAV,28,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1638,REC44,REC44.SAV,29,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,30,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,31,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2021,1638,REC44,REC44.SAV,32,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,1,ID1,ID1,Año,numeric,"",""
+2022,1638,REC44,REC44.sav,2,CASEID,CASEID,Identificación de caso,character,"",""
+2022,1638,REC44,REC44.sav,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2022,1638,REC44,REC44.sav,4,HW1,HW1,Edad en meses,numeric,"",""
+2022,1638,REC44,REC44.sav,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2022,1638,REC44,REC44.sav,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2022,1638,REC44,REC44.sav,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2022,1638,REC44,REC44.sav,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2022,1638,REC44,REC44.sav,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2022,1638,REC44,REC44.sav,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2022,1638,REC44,REC44.sav,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2022,1638,REC44,REC44.sav,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2022,1638,REC44,REC44.sav,19,HW17,HW17,Día de la medición,numeric,"",""
+2022,1638,REC44,REC44.sav,20,HW18,HW18,Mes de la medición,numeric,"",""
+2022,1638,REC44,REC44.sav,21,HW19,HW19,Año de la medición,numeric,"",""
+2022,1638,REC44,REC44.sav,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2022,1638,REC44,REC44.sav,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2022,1638,REC44,REC44.sav,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2022,1638,REC44,REC44.sav,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2022,1638,REC44,REC44.sav,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,"",vals:9999
+2022,1638,REC44,REC44.sav,27,HW57,HW57,Nivel de anemia,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2022,1638,REC44,REC44.sav,28,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1638,REC44,REC44.sav,29,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,30,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,31,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2022,1638,REC44,REC44.sav,32,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,1,ID1,ID1,Año,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,2,CASEID,CASEID,Identificación de caso,character,"",""
+2023,1638,REC44,REC44_2023.sav,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,4,HW1,HW1,Edad en meses,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2023,1638,REC44,REC44_2023.sav,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2023,1638,REC44,REC44_2023.sav,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2023,1638,REC44,REC44_2023.sav,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2023,1638,REC44,REC44_2023.sav,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2023,1638,REC44,REC44_2023.sav,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2023,1638,REC44,REC44_2023.sav,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2023,1638,REC44,REC44_2023.sav,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2023,1638,REC44,REC44_2023.sav,19,HW17,HW17,Día de la medición,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,20,HW18,HW18,Mes de la medición,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,21,HW19,HW19,Año de la medición,numeric,"",""
+2023,1638,REC44,REC44_2023.sav,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2023,1638,REC44,REC44_2023.sav,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2023,1638,REC44,REC44_2023.sav,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2023,1638,REC44,REC44_2023.sav,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2023,1638,REC44,REC44_2023.sav,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,"",vals:9999
+2023,1638,REC44,REC44_2023.sav,27,HW57,HW57,Nivel de anemia,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2023,1638,REC44,REC44_2023.sav,28,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1638,REC44,REC44_2023.sav,29,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,30,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,31,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2023,1638,REC44,REC44_2023.sav,32,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,1,ID1,ID1,Año,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,2,CASEID,CASEID,Identificación de caso,character,"",""
+2024,1638,REC44,REC44_2024.sav,3,HWIDX,HWIDX,Número de orden de la historia del nacimiento,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,4,HW1,HW1,Edad en meses,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,5,HW2,HW2,Peso en kilogramos (1 decimal),haven_labelled_spss,"",vals:999
+2024,1638,REC44,REC44_2024.sav,6,HW3,HW3,Talla en centímetros (1 decimal),haven_labelled_spss,"",vals:9999
+2024,1638,REC44,REC44_2024.sav,7,HW4,HW4,Talla/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,8,HW5,HW5,Talla/Edad de las Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,9,HW6,HW6,Talla/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2024,1638,REC44,REC44_2024.sav,10,HW7,HW7,Peso/Edad percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,11,HW8,HW8,Peso/Edad Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,12,HW9,HW9,Peso/Edad porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2024,1638,REC44,REC44_2024.sav,13,HW10,HW10,Peso/Talla percentil,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,14,HW11,HW11,Peso/Talla Desviación Estándar de la mediana de referencia,haven_labelled_spss,9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,15,HW12,HW12,Peso/Talla porcentaje de la mediana de referencia,haven_labelled_spss,99998=Casos marcados,vals:99999
+2024,1638,REC44,REC44_2024.sav,16,HW13,HW13,Razón por la cual el niño no se midió,haven_labelled_spss,0=Medido; 1=Muerto; 2=Enfermo; 3=No presente; 4=Rechazó; 5=Madre rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2024,1638,REC44,REC44_2024.sav,17,HW15,HW15,El niño se midió acostado o de pie,haven_labelled_spss,1=Acostado; 2=De pie,vals:9
+2024,1638,REC44,REC44_2024.sav,18,HW16,HW16,Día de nacimiento del niño,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2024,1638,REC44,REC44_2024.sav,19,HW17,HW17,Día de la medición,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,20,HW18,HW18,Mes de la medición,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,21,HW19,HW19,Año de la medición,numeric,"",""
+2024,1638,REC44,REC44_2024.sav,22,HW51,HW51,Número de orden del padre o responsable,haven_labelled,0=No en el hogar,""
+2024,1638,REC44,REC44_2024.sav,23,HW52,HW52,Leyó la declaración de consentimiento para la medición de hemoglobina,haven_labelled_spss,1=Aceptó; 2=Rechazó/Otro,vals:9
+2024,1638,REC44,REC44_2024.sav,24,HW53,HW53,Nivel de hemoglobina (g /dl -1 decimal),haven_labelled_spss,"",vals:999
+2024,1638,REC44,REC44_2024.sav,25,HW55,HW55,Resultado de la medición (Hemoglobina),haven_labelled_spss,0=Medido; 1=Muerto; 3=No presente; 4=Rechazó; 6=Otro; 7=Ninguna medida encontrada en HH,vals:9
+2024,1638,REC44,REC44_2024.sav,26,HW56,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal RM 363-2022-MINSA,haven_labelled_spss,"",vals:999
+2024,1638,REC44,REC44_2024.sav,27,HW56A,HW56A,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,"",vals:999
+2024,1638,REC44,REC44_2024.sav,28,HW57,HW57,Nivel de anemia RM 363-2022-MINSA,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2024,1638,REC44,REC44_2024.sav,29,HW57A,HW57A,Nivel de Anemia NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,1=Grave; 2=Moderado; 3=Leve; 4=Sin anemia,vals:9
+2024,1638,REC44,REC44_2024.sav,30,HW58,HW58,Está de acuerdocon enviar los datos a un especialista,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1638,REC44,REC44_2024.sav,31,HW70,HW70,Talla/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,32,HW71,HW71,Peso/Edad de la Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,33,HW72,HW72,Peso/Talla Desviación Estándar de la mediana de referencia (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999
+2024,1638,REC44,REC44_2024.sav,34,HW73,HW73,Desviación Estándar del IMC (según la OMS),haven_labelled_spss,9996=Altura fuera de los límites plausibles.; 9997=Edad en días fuera de límites plausibles; 9998=Casos marcados,vals:9999

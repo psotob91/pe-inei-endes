@@ -1,0 +1,47 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2010,64,RECH11,RECH11.SAV,1,HHID,HHID,Identificación del Caso,character,"",""
+2010,64,RECH11,RECH11.SAV,2,SLNPM,SLNPM,Número de linea,numeric,"",""
+2010,64,RECH11,RECH11.SAV,3,SHP116,SHP116,Línea en listado del hogar,numeric,"",""
+2010,64,RECH11,RECH11.SAV,4,SHP118,SHP118,Edad en años,numeric,"",""
+2010,64,RECH11,RECH11.SAV,5,SHP120,SHP120,Presión arterial sistólica (mm de Hg) - primera medición,numeric,"",""
+2010,64,RECH11,RECH11.SAV,6,SHP120B,SHP120B,Presión arterial sistólica (mm de Hg) - segunda medición,numeric,"",""
+2010,64,RECH11,RECH11.SAV,7,SHP121,SHP121,Presión arterial diastólica (mm de Hg) - primera medición,numeric,"",""
+2010,64,RECH11,RECH11.SAV,8,SHP121B,SHP121B,Presión arterial diastólica (mm de Hg) - segunda medición,numeric,"",""
+2010,64,RECH11,RECH11.SAV,9,SHP121AH,SHP121AH,Hora de la medición: Hora,numeric,"",""
+2010,64,RECH11,RECH11.SAV,10,SHP121AM,SHP121AM,Hora de la medición: Minutos,numeric,"",""
+2010,64,RECH11,RECH11.SAV,11,SHP122,SHP122,Resultado de la medición,haven_labelled,1=Medida; 2=No presente; 3=Rechazó; 6=Otro,""
+2010,64,RECH11,RECH11.SAV,12,SHP123,SHP123,Presión arterial sistólica (mm de Hg) - Promedio,numeric,"",""
+2010,64,RECH11,RECH11.SAV,13,SHP124,SHP124,Presión arterial diastólica (mm de Hg) - Promedio,numeric,"",""
+2011,64,RECH11,RECH11.sav,1,HHID,HHID,Case Identification,character,"",""
+2011,64,RECH11,RECH11.sav,2,SLNPM,SLNPM,Linea,numeric,"",""
+2011,64,RECH11,RECH11.sav,3,SHP216,SHP216,Linea en ellistado del hogar,numeric,"",""
+2011,64,RECH11,RECH11.sav,4,SHP218,SHP218,Edad en años,numeric,"",""
+2011,64,RECH11,RECH11.sav,5,SHP220,SHP220,Presión arterial sistólica (mm de Hg),haven_labelled_spss,"",vals:999
+2011,64,RECH11,RECH11.sav,6,SHP220B,SHP220B,Presión arterial sistólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2011,64,RECH11,RECH11.sav,7,SHP221,SHP221,Presión arterial diastólica (mm de Hg),haven_labelled_spss,"",vals:999
+2011,64,RECH11,RECH11.sav,8,SHP221B,SHP221B,Presión arterial diastólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2011,64,RECH11,RECH11.sav,9,SHP221AH,SHP221AH,Hora de la medición,haven_labelled_spss,"",vals:99
+2011,64,RECH11,RECH11.sav,10,SHP221AM,SHP221AM,Minutos de la medición,haven_labelled_spss,"",vals:99
+2011,64,RECH11,RECH11.sav,11,SHP222,SHP222,Resultado de medida,haven_labelled,1=Medida; 2=No presente; 3=Rechazó; 6=Otro,""
+2012,64,RECH11,RECH11.sav,1,HHID,HHID,Identificación del hogar,character,"",""
+2012,64,RECH11,RECH11.sav,2,SLNPM,SLNPM,Número de Linea,numeric,"",""
+2012,64,RECH11,RECH11.sav,3,SHP216,SHP216,Linea en el listado del hogar,numeric,"",""
+2012,64,RECH11,RECH11.sav,4,SHP218,SHP218,Edad en años,numeric,"",""
+2012,64,RECH11,RECH11.sav,5,SHP220,SHP220,Presión arterial sistólica (mm de Hg),haven_labelled_spss,"",vals:999
+2012,64,RECH11,RECH11.sav,6,SHP220B,SHP220B,Presión arterial sistólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2012,64,RECH11,RECH11.sav,7,SHP221,SHP221,Presión arterial diastólica (mm de Hg),haven_labelled_spss,"",vals:999
+2012,64,RECH11,RECH11.sav,8,SHP221B,SHP221B,Presión arterial diastólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2012,64,RECH11,RECH11.sav,9,SHP221AH,SHP221AH,Hora de la medición,haven_labelled_spss,"",vals:99
+2012,64,RECH11,RECH11.sav,10,SHP221AM,SHP221AM,Minutos de la medición,haven_labelled_spss,"",vals:99
+2012,64,RECH11,RECH11.sav,11,SHP222,SHP222,Resultado de medida,haven_labelled,1=Medida; 2=No presente; 3=Rechazó; 6=Otro,""
+2013,64,RECH11,RECH11.SAV,1,HHID,HHID,Case Identification,character,"",""
+2013,64,RECH11,RECH11.SAV,2,SLNPM,SLNPM,Linea,numeric,"",""
+2013,64,RECH11,RECH11.SAV,3,SHP216,SHP216,Linea en ellistado del hogar,numeric,"",""
+2013,64,RECH11,RECH11.SAV,4,SHP218,SHP218,Edad en años,numeric,"",""
+2013,64,RECH11,RECH11.SAV,5,SHP220,SHP220,Presión arterial sistólica (mm de Hg),haven_labelled_spss,"",vals:999
+2013,64,RECH11,RECH11.SAV,6,SHP220B,SHP220B,Presión arterial sistólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2013,64,RECH11,RECH11.SAV,7,SHP221,SHP221,Presión arterial diastólica (mm de Hg),haven_labelled_spss,"",vals:999
+2013,64,RECH11,RECH11.SAV,8,SHP221B,SHP221B,Presión arterial diastólica (mm de Hg) - 2,haven_labelled_spss,"",vals:999
+2013,64,RECH11,RECH11.SAV,9,SHP221AH,SHP221AH,Hora de la medición,haven_labelled_spss,"",vals:99
+2013,64,RECH11,RECH11.SAV,10,SHP221AM,SHP221AM,Minutos de la medición,haven_labelled_spss,"",vals:99
+2013,64,RECH11,RECH11.SAV,11,SHP222,SHP222,Resultado de medida,haven_labelled,1=Medida; 2=No presente; 3=Rechazó; 6=Otro,""

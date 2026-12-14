@@ -1,0 +1,1 @@
+46bf3b0101838c6a80527bcaaf716c72c538efa7d120dc1f9abc3faaa95df7f5  # sha256 del diccionario largo de la fase 0 (33107 filas; columnas year,module,file,variable,label,type,codes,na_spss; ordenado por todas; celdas vacias = ""; fwrite quote=TRUE eol LF). Validado en D-4: celda a celda igual a profiles/dictionary_long.csv del commit e4eac46 (comprobado 2026-12-08, RV-D6).

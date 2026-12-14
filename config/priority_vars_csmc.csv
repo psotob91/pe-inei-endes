@@ -1,0 +1,29 @@
+id,role,protocol_ref,file_canon,name_regex,note
+csmc-y1-tratamiento12m,desenlace-primario,"2.4.1; Anexo 4",CSALUD01,^QS707$,pregunta 707; denominador toda la poblacion de 15+ entrevistada [V: protocolo Anexo 4]
+csmc-y2-phq9-items,desenlace-secundario,"2.4.1; Anexo 4",CSALUD01,^QS700[A-I]$,pregunta 700 (9 items 0-3); corte >=10 o >=15 lo fija el estudio en el nivel B
+csmc-y2-phq9-dificultad,desenlace-secundario,"Anexo 1",CSALUD01,^QS70[1-3]$,701-703 flujo y dificultad
+csmc-y3-sintomas12m,desenlace-secundario,"2.4.1; Anexo 4",CSALUD01,^QS704[A-IT]$|^QS704PRV$|^QS70[56]$,704-706 bateria de 12 meses (brecha descriptiva)
+csmc-y4-lugar-tratamiento,desenlace-secundario,"2.4.1; Anexo 4",CSALUD01,^QS708.*$,708 lugar (multiple); cambia en 2022-2023 y se desagrega desde 2023
+csmc-x1-alcohol-tratamiento,exploratorio,"1.4.3; Anexo 1",CSALUD01,^QS73[01].*$,730-731 tratamiento por alcohol y lugar
+csmc-x2-alcohol-consumo,exploratorio,"1.4.3",CSALUD01,^QS20[6-9]$|^QS210$,consumo de alcohol (definicion de consumo problematico pendiente) [C: inferido de diccionario]
+csmc-x3-violencia,exploratorio,"1.4.3",REC84DV,^D1.*$,"violencia domestica (REC84DV; mujer seleccionada);  modulo 73/1637 descargado 2014-2024 en la fase 1 (F1-1); nombres D1xx presentes en catalog/variables [V: derived]; que preguntas son pareja/otros: pendiente de lineage (sesion C)"
+csmc-nc1-presion,control-negativo,"2.4.1; Anexo 4",CSALUD01,^QS10[0-2]$,presion medida en 12 meses (100); lugar (101); diagnostico de hipertension (102) [V: lineage sesion C]
+csmc-nc2-glucosa,control-negativo,"2.4.1; Anexo 4",CSALUD01,^QS107$,medicion de glucosa en 12 meses (pregunta 107) [V: lineage sesion C]; corregido 2026-11-12 por decision de Percy (antes ^QS10[6-7]$: QS106 es adherencia a medicamentos de la presion)
+csmc-nc3-papanicolaou,control-negativo,"Anexo 4",CSALUD01,^QS411$|^QS412[UC]$,Papanicolaou alguna vez y tiempo desde el ultimo (preguntas 411-412) [V: lineage sesion C]; corregido 2026-11-12 por decision de Percy (antes QS409/QS410: examen fisico de mama); poblacion: mujeres (filtro del cuestionario por edad y sexo)
+csmc-c1-sexo,covariable,"2.4.3",CSALUD01,^QSSEXO$,sexo de la persona seleccionada
+csmc-c2-edad,covariable,"2.4.3",CSALUD01,^QS23$,anos cumplidos
+csmc-c3-educacion,covariable,"2.4.3",CSALUD01,^QS25(N|A|G|AG)$,nivel y ano aprobado
+csmc-c4-seguro,covariable-en-disputa,"2.4.3 frente a D0-1",CSALUD01,^QS26$,protocolo 2.4.3 la lista; D0-1 decia no ajustar por seguro: lo decide el estudio
+csmc-c5-lengua-etnia,covariable,"D0-1",CSALUD01,^QS25AA$|^QS25BB$,lengua materna y autoidentificacion (D0-1; no figura en protocolo 2.4.3)
+csmc-c6-area,covariable,"2.4.3",RECH0,^HV025$,urbano/rural (hogar)
+csmc-c7-departamento,covariable,"2.4.3",RECH0,^HV024$,departamento (= HV023 dominio)
+csmc-c8-riqueza,covariable,"2.4.3",RECH23,^HV27[01]$,indice y quintil de riqueza (por encuesta; no comparable entre anos sin pauta)
+csmc-c9-region-natural,covariable,"D0-1",RECH23,^SHREGION$,region natural
+csmc-c10-altitud,covariable,"D0-1",RECH0,^HV040$,altitud del conglomerado
+csmc-c11-modo-entrevista,covariable,"2.4.3; 2.7.4",CSALUD01,MODO|TELEF|MODAL,modo presencial/telefonico 2020-2021: ninguna variable con ese nombre o etiqueta (consulta al INEI)
+csmc-d1-peso-salud,diseno,"2.2.6; Anexo 6",CSALUD01,^(?i)PESO.*$,peso de la persona de 15+ (nombre cambia por ano)
+csmc-d2-conglomerado,diseno,"2.2.6",CSALUD01,^QHCLUSTER$,conglomerado del cuestionario de salud
+csmc-d3-estrato,diseno,"2.2.6",RECH0,^HV022$,estrato (en CSALUD01 solo algunos anos; se trae de RECH0)
+csmc-d4-llave-hogar,diseno,"Anexo 6",CSALUD01,^HHID$|^QSNUMERO$|^QSRESULT$,llave al hogar y persona seleccionada; resultado de la entrevista
+csmc-g1-ubigeo,geografia,"Anexo 4; Anexo 6",RECH0,^UBIGEO$,columna UBIGEO (desde 2018)
+csmc-g2-ubigeo-piezas,geografia,"Anexo 6",RECH23,^SHPROVIN$|^SHDISTRI$,piezas para reconstruir el distrito (HV024+SHPROVIN+SHDISTRI); 120699 con D0-12

@@ -1,0 +1,47 @@
+# Microdatos y binarios de terceros: nunca en git (plan 0.3 y 2h, hook 3)
+*.dta
+*.sav
+*.por
+*.sas7bdat
+*.xpt
+*.dbf
+*.zip
+*.rar
+*.7z
+*.gz
+*.pdf
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.rds
+*.RData
+*.rdata
+*.feather
+*.sqlite
+*.db
+# La bóveda vive fuera del repo; por si alguien la copia dentro
+pe-inei-vault/
+raw/
+# Configuración local y secretos
+paths.local.yaml
+.env*
+.Renviron
+credentials*
+.claude/settings.local.json
+# R
+.Rhistory
+.Rproj.user/
+renv/library/
+renv/staging/
+# Salidas temporales
+tmp/
+*.log
+.legal_accepted
+
+# Quarto (learn/): salidas generadas
+learn/_site/
+learn/.quarto/
+learn/*_files/
+tmp_eval*
+evals/results/

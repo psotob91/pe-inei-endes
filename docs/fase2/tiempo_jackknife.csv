@@ -1,0 +1,3 @@
+year,indicator,est,se,df,n_missing_b3,stopped_without_exclude,b3_missing,seconds
+2015,"tgf[jk1,pool=single]",2.56230639180219,0.0359255221490349,3168,3,TRUE,exclude,1.2
+2015,mortalidad-infantil[jk1],14.3678620989844,1.36226207830231,3167,3,TRUE,exclude,2.7

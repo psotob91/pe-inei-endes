@@ -1,0 +1,37 @@
+---
+title: "Aprender las funciones de pe-inei-endes"
+---
+
+Proyecto no oficial, sin afiliacion al INEI ni a The DHS Program. Estas paginas se ejecutan sobre **datos
+sinteticos hechos a mano** (los codigos, nombres y llaves son los de la ENDES; los valores estan inventados):
+cualquiera puede reproducirlas sin microdatos.
+
+Cada funcion se construyo en **cinco pasos** (plan 2g del catalogo):
+
+1. **Proposito y firma**: que recibe y que devuelve, en una linea.
+2. **Ejemplos** pequeños, calculables a mano. Luego son las pruebas.
+3. **Pseudocodigo** en español llano, sin sintaxis de ningun lenguaje.
+4. **Codigo paso a paso**, una instruccion por paso del pseudocodigo.
+5. **Empaquetado**: la funcion que agrupa los pasos y la prueba de que da lo mismo que el paso a paso.
+
+Las funciones de lectura, union y diseño no estiman: preparan datos y llaman al paquete `survey`. Los indicadores (abajo) si devuelven la estimacion de su definicion (`indicators/<id>/spec.yaml`, nivel E2), siempre con `survey`.
+
+| Funcion | Para que |
+|---|---|
+| [`endes_read`](read.qmd) | leer un modulo de la boveda local |
+| [`endes_merge`](merge.qmd) | unir dos modulos por sus llaves, comprobando la cardinalidad |
+| [`endes_design`](design.qmd) | declarar el diseño muestral (convencion L1-2) |
+| [`endes_women`](women.qmd) | atajo: mujeres entrevistadas de REC0111 |
+
+
+## Indicadores (E2)
+
+| Indicador | Para que |
+|---|---|
+| [`csmc-tratamiento-depresion-12m`](ind-csmc-depresion-12m.qmd) | tratamiento por depresion en 12 meses |
+| [`csmc-sintomas-depresivos-9items`](ind-csmc-sintomas9.qmd) | puntaje y reglas |
+| [`csmc-brecha-tratamiento`](ind-csmc-brecha.qmd) | brecha entre quienes tuvieron sintomas |
+| [`csmc-tratamiento-alcohol`](ind-csmc-alcohol.qmd) | tratamiento por alcohol en 12 meses |
+| [`csmc-tratamiento-minsa`](ind-csmc-minsa.qmd) | tratamiento en un establecimiento del MINSA |
+| [`tgf`](ind-tgf.qmd) | tasa global de fecundidad |
+| [`mortalidad-infantil`](ind-mortalidad.qmd) | mortalidad neonatal e infantil |

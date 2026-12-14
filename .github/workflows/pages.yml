@@ -1,0 +1,44 @@
+# Sitio Quarto de learn/ en GitHub Pages (PUB-6, Percy, 2026-12-14). Solo corre en el repo publico: en el archivo
+# privado el job se salta. Requiere en Settings > Pages la fuente "GitHub Actions" (lo activa Percy una vez).
+# Renderiza sobre la boveda sintetica del paquete (sin microdatos), igual que el job `sitio` de r-ci.
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    env:
+      _R_CHECK_FORCE_SUGGESTS_: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with: {use-public-rspm: true}
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          working-directory: r
+          extra-packages: any::rmarkdown, any::pkgload, pointblank@0.12.4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render del sitio
+        run: quarto render learn
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: learn/_site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,20 @@
+path,kind,script,inputs,level,description
+catalog/variables/,catalog,scripts/catalog_variables.R,raw:portal,metadatos,diccionario SPSS por año y archivo (etiquetas; códigos; perdidos)
+catalog/availability.csv,catalog,scripts/catalog_availability.R,raw:portal,marginales,n; perdidos; distintos y rango de cada variable por año
+catalog/levels.csv,catalog,scripts/catalog_availability.R,raw:portal,marginales,niveles de variables con <= 30 valores; celdas < 10 ocultas
+catalog/modules.csv,catalog,scripts/catalog_modules.R,raw:portal;catalog/variables/;config/catalog_units.csv,metadatos,archivo-año: unidad; llave; conglomerado; estrato y pesos
+catalog/surveys.yaml,catalog,scripts/catalog_surveys.R,catalog/surveys_facts.yaml;manifests/sources.yaml,metadatos,ficha de cada ronda anual con hechos curados y página
+catalog/lineage.csv,catalog,scripts/catalog_lineage.R,catalog/variables/;manifests/sources.yaml;config/lineage_curated.csv,metadatos,pregunta del cuestionario detrás de cada variable (verified/candidate)
+catalog/qs708_codes.csv,catalog,scripts/catalog_lineage.R,raw:portal;manifests/sources.yaml,metadatos,códigos de 708 y 731 por año
+catalog/concordance.csv,catalog,scripts/catalog_concordance.R,catalog/variables/;manifests/sources.yaml,metadatos,nombres ENDES frente al Recode DHS (Q026)
+catalog/priority_presence_csmc.csv,catalog,scripts/priority_vars_presence.R,catalog/variables/;catalog/availability.csv;config/priority_vars_csmc.csv,metadatos,presencia por año de las variables prioritarias de CSMC
+profiles/dhs_vs_endes_variables.csv,profile,scripts/dhs_vs_endes.R,catalog/variables/;manifests/sources.yaml,metadatos,contraste de nombres DHS-ENDES de la fase 0
+profiles/definition_changes.csv,profile,scripts/definition_changes.R,catalog/variables/,metadatos,cambios de códigos; perdidos y texto entre años (Q009)
+profiles/definition_changes_summary.csv,profile,scripts/definition_changes.R,catalog/variables/,metadatos,resumen familia × año de definition_changes
+profiles/ubigeo_candidates.csv,profile,scripts/ubigeo_recover.R,raw:portal;catalog/variables/,metadatos,columnas geográficas candidatas por año
+profiles/ubigeo_recovery_summary.csv,profile,scripts/ubigeo_recover.R,raw:portal;catalog/variables/,marginales,métricas agregadas de la reconstrucción del UBIGEO 2009-2017
+profiles/ubigeo_validacion_catalogo.csv,profile,scripts/ubigeo_validar_catalogo.R,raw:portal,marginales,existencia del UBIGEO reconstruido en el catálogo de distritos
+profiles/ubigeo_validacion_codigos.csv,profile,scripts/ubigeo_validar_catalogo.R,raw:portal,marginales,códigos no encontrados en el catálogo de distritos
+profiles/ubigeo_codigo99_pruebas.csv,profile,scripts/ubigeo_codigo99_pruebas.R,raw:portal,marginales,pruebas del código de distrito 99 (Q033)
+profiles/ubigeo_codigo99_p5b.csv,profile,scripts/ubigeo_codigo99_p5b.R,raw:portal,marginales,prueba 5b del código 99 (Q033)
+profiles/ubigeo_distrito99_vs_peso.csv,profile,scripts/ubigeo_distrito99_vs_peso.R,raw:portal,marginales,distrito 99 frente al peso (Q033)

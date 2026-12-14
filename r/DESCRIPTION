@@ -1,0 +1,16 @@
+Package: peineiendes
+Title: Funciones de Referencia para Leer y Declarar el Diseño de la ENDES (No Oficial)
+Version: 0.3.0
+Authors@R: person("psotob91", role = c("aut", "cre"), email = "noreply@users.noreply.github.com")
+Description: Prepara datos de la Encuesta Demografica y de Salud Familiar (ENDES) del INEI del Peru
+    y declara su diseno muestral con el paquete 'survey': lee un modulo desde una boveda local, une
+    modulos por sus llaves, aplica la convencion de diseno del catalogo y estima los indicadores
+    prioritarios del catalogo (salud mental y, provisionalmente, fecundidad y mortalidad en la ninez). Proyecto no oficial, sin afiliacion al INEI ni a The DHS Program.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1.0)
+Imports: data.table, haven, survey, tidyselect, utils, zip
+Suggests: knitr, pointblank (== 0.12.4), rmarkdown, srvyr, testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

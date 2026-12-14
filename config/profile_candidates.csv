@@ -1,0 +1,8 @@
+group,name_regex,label_regex,note
+D0-1:diseno-pesos,"^(HV005|HV021|HV022|HV023|V005|V021|V022|V023|PESO|FACTOR|ID1|SHCONGLOMERADO|NCONGLOME|HV001|HV002|HHID|QSNUMERO|QSRESULT)$","factor de ponderaci|peso de la muestra|estrato|conglomerado|PSU|unidad primaria",[P] nombres tipo DHS; la coincidencia real sale del diccionario
+D0-1:depresion-PHQ9,"^(QS7[0-9]{2}[A-Z]?|QSPHQ.*)$","PHQ|deprim|depresi|poco inter|sentirse.*(mal|desanim)",[P] PHQ-9 en CSALUD01
+D0-1:confusores,"^(HV10[4-6]|HV109|HV115|HV024|HV025|HV026|HV040|HV270|HV271|V013|V024|V025|V040|V106|V190|V191|V501|SEXO)$","lengua materna|idioma|estado civil|nivel educativo|altitud|altura|quintil|riqueza|[aá]rea de residencia|regi[oó]n natural|sexo de",[P]
+D0-2b:IRA-EDA,"^(H11[A-Z]?|H12[A-Z]?|H22|H31[A-Z]?|H32[A-Z]?|H33|H34|H35|H36|H37|H38)$","diarrea|tos |respirar|respiratori|fiebre|dificultad para respirar",[P] H31* = síntomas IRA (Q009)
+D0-2b:hemoglobina,"^(HW|HC)(53|56|57)$","hemoglobina|anemia",[P] ajuste por altitud (Q009)
+D0-3:antropometria,"^(HW|HC)(1|2|3|70|71|72|73)$|^HC?7[0-3]$","talla para|peso para|desviaci[oó]n|puntaje z|desnutri|edad en meses|peso del ni|talla del ni",[P] HAZ=talla/edad; WHZ=peso/talla
+Q008:geografia,"^(UBIGEO|CCDD|CCPP|CCDI|DEPARTAMENTO|PROVINCIA|DISTRITO|NOMBREDD|NOMBREPV|NOMBREDI|LAT[A-Z]*|LON[A-Z]*|GPS.*|COORD.*|DOMINIO|SHDOMINIO|SHREGION|SHPROVIN|SHDISTRI|REGION|HV024|V024)$","ubigeo|latitud|longitud|coordenad|departamento|provincia|distrito|dominio",[P] solo presencia y n distinto; nunca se listan códigos

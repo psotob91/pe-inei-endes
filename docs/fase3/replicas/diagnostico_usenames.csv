@@ -1,0 +1,41 @@
+id,indicador,medida,periodo,estadistico,publicado,tolerancia,r_usenames,r_actual,coincide_actual,coincide_usenames
+009,tgf,tgf,2016-2017,est,2.4,0.05,2.38987216144621,2.38987216144621,si,si
+010,tgf,tgf,2017-2018,est,2.2,0.05,2.17205119670042,2.17205119670042,si,si
+011,tgf,tgf,2018-2019,est,2,0.05,1.99357347138459,1.99357347138459,si,si
+030,mortalidad-infantil,neonatal,2011-2012,est,9,0.5,9.37415268756204,9.37415268756204,si,si
+031,mortalidad-infantil,neonatal,2012-2013,est,11,0.5,10.5543201668363,10.5543201668363,si,si
+032,mortalidad-infantil,neonatal,2013-2014,est,10,0.05,10.5008642400634,10.5008642400634,no,no
+033,mortalidad-infantil,neonatal,2014-2015,est,10,0.5,9.89161831112346,10.2471980013373,si,si
+035,mortalidad-infantil,neonatal,2016-2017,est,10,0.5,9.46282063268074,9.46282063268074,no,no
+036,mortalidad-infantil,neonatal,2017-2018,est,10,0.5,10.1128244955393,10.1128244955393,si,si
+038,mortalidad-infantil,neonatal,2019-2020,est,8,0.5,8.36330496211286,8.36330496211286,si,si
+039,mortalidad-infantil,neonatal,2020-2021,est,10,0.5,10.2062797990552,10.2062797990552,si,si
+040,mortalidad-infantil,neonatal,2021-2022,est,11,0.5,10.7400381621506,10.7400381621506,si,si
+041,mortalidad-infantil,neonatal,2022-2023,est,10,0.5,9.84042350626525,9.84042350626525,si,si
+042,mortalidad-infantil,neonatal,2023-2024,est,7,0.5,6.94669834039076,6.94669834039076,si,si
+046,mortalidad-infantil,infantil,2011-2012,est,17,0.5,16.5274367695958,16.5274367695958,si,si
+047,mortalidad-infantil,infantil,2012-2013,est,16,0.5,16.6853051368143,16.6853051368143,no,no
+048,mortalidad-infantil,infantil,2013-2014,est,17,0.5,16.4604839510655,16.4604839510655,no,no
+049,mortalidad-infantil,infantil,2014-2015,est,15,0.5,15.1914891775403,16.4450940359131,no,si
+051,mortalidad-infantil,infantil,2016-2017,est,15,0.5,14.5409088307585,14.5409088307585,si,si
+052,mortalidad-infantil,infantil,2017-2018,est,15,0.5,14.8186157964363,14.8186157964363,si,si
+054,mortalidad-infantil,infantil,2019-2020,est,13,0.5,13.2674483175207,13.2674483175207,si,si
+055,mortalidad-infantil,infantil,2020-2021,est,15,0.5,15.218157377644,15.218157377644,si,si
+056,mortalidad-infantil,infantil,2021-2022,est,17,0.5,16.925954716954,16.925954716954,si,si
+057,mortalidad-infantil,infantil,2022-2023,est,16,0.5,16.0990643996007,16.0990643996007,si,si
+058,mortalidad-infantil,infantil,2023-2024,est,13,0.5,12.8241297164047,12.8241297164047,si,si
+059,mortalidad-infantil,neonatal,2023-2024 (5 años previos),est,7,0.5,6.94669834039076,6.94669834039076,si,si
+060,mortalidad-infantil,neonatal,2023-2024 (5 años previos),se,1.62,5e-04,1.00182400725381,1.00182400725381,no,no
+061,mortalidad-infantil,neonatal,2023-2024 (5 años previos),lcl_2se,4,0.5,4.94305032588313,4.94305032588313,no,no
+062,mortalidad-infantil,neonatal,2023-2024 (5 años previos),ucl_2se,10,0.5,8.95034635489838,8.95034635489838,no,no
+063,mortalidad-infantil,neonatal,2023-2024 (5 años previos),cv,23.14,5e-04,14.4215850201646,14.4215850201646,no,no
+066,mortalidad-infantil,posneonatal,2023-2024 (5 años previos),est,6,0.5,5.87743137601392,5.87743137601392,si,si
+067,mortalidad-infantil,posneonatal,2023-2024 (5 años previos),se,1.62,5e-04,0.930828788614442,0.930828788614442,no,no
+068,mortalidad-infantil,posneonatal,2023-2024 (5 años previos),lcl_2se,3,0.5,4.01577379878504,4.01577379878504,no,no
+069,mortalidad-infantil,posneonatal,2023-2024 (5 años previos),ucl_2se,9,0.5,7.7390889532428,7.7390889532428,no,no
+070,mortalidad-infantil,posneonatal,2023-2024 (5 años previos),cv,27.48,5e-04,15.8373399715597,15.8373399715597,no,no
+073,mortalidad-infantil,infantil,2023-2024 (5 años previos),est,13,0.5,12.8241297164047,12.8241297164047,si,si
+074,mortalidad-infantil,infantil,2023-2024 (5 años previos),se,1.62,5e-04,1.37405170159113,1.37405170159113,no,no
+075,mortalidad-infantil,infantil,2023-2024 (5 años previos),lcl_2se,10,0.5,10.0760263132224,10.0760263132224,si,si
+076,mortalidad-infantil,infantil,2023-2024 (5 años previos),ucl_2se,16,0.5,15.5722331195869,15.5722331195869,si,si
+077,mortalidad-infantil,infantil,2023-2024 (5 años previos),cv,12.56,5e-04,10.7145804976804,10.7145804976804,no,no

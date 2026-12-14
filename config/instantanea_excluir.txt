@@ -1,0 +1,4 @@
+# Rutas que NO entran en la instantánea pública (repo público desde v0.3.0; F3A-13, PUB-1).
+# Una ruta por línea, relativa a la raíz; una carpeta termina en /. Las lee scripts/fase3_instantanea.R.
+# PUB-3 (Percy, 2026-12-14): borradores de cartas al INEI sin enviar; se pueden publicar después de enviadas.
+queries/lotes/envio/

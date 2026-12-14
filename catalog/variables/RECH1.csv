@@ -1,0 +1,659 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2009,64,RECH1,RECH1.SAV,1,HHID,HHID,Identificación del hogar,character,"",""
+2009,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Número de línea del entrevistado(a),numeric,"",""
+2009,64,RECH1,RECH1.SAV,3,HV101,HV101,Relación de Parentesco con jefe del hogar,haven_labelled_spss,1=Jefe; 2=Esposa o esposo; 3=Hijo/hija; 4=Yerno/Nuera; 5=Nieto(a); 6=Padres; 7=Suegros; 8=Hermano(a); 9=Conviviente; 10=Otro pariente; 11=Hijo adoptivo; 12=No pariente; 13=Sobrino(a) de sangre; 14=Sobrino(a) de matrimonio; 15=Trabajador del hogar; 98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,4,HV102,HV102,Residente habitual,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,5,HV103,HV103,Durmió la noche anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,6,HV104,HV104,Sexo del miembro del hogar,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2009,64,RECH1,RECH1.SAV,7,HV105,HV105,Edad del miembro del hogar,haven_labelled_spss,97=97+; 98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,8,HV106,HV106,Mayor nivel de educación alcanzado,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2009,64,RECH1,RECH1.SAV,9,HV107,HV107,Mas alto año de educación alcanzado,haven_labelled_spss,98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,10,HV108,HV108,Educación en años,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,11,HV109,HV109,Logro educacional,haven_labelled_spss,0=Sin nivel; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,12,HV110,HV110,Miembros que estan aún en el colegio,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,13,HV111,HV111,Vive la madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,14,HV112,HV112,Número de línea de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2009,64,RECH1,RECH1.SAV,15,HV113,HV113,Vive el padre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,16,HV114,HV114,Número de línea del padre,haven_labelled_spss,0=Padre no esta en el hogar,vals:99
+2009,64,RECH1,RECH1.SAV,17,HV115,HV115,Estado marital actual,haven_labelled_spss,0=Nunca casado (a); 1=Casado (a); 2=Conviviente; 3=Viudo (a); 4=Divorciado (a); 5=Separado(a),vals:9
+2009,64,RECH1,RECH1.SAV,18,HV116,HV116,"Actualmente, anteriormente, nunca casado (a)",haven_labelled_spss,0=Nunca casado (a); 1=Actualmente casado(a); 2=Anteriormente/alguna vez casado(a),vals:9
+2009,64,RECH1,RECH1.SAV,19,HV117,HV117,Elegibilidad para la entrevista de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2009,64,RECH1,RECH1.SAV,20,HV118,HV118,Elegibilidad para la entrevista de varones,haven_labelled,0=No elegible; 1=Elegible,""
+2009,64,RECH1,RECH1.SAV,21,HV120,HV120,Elegibilidad de niños para modulo Peso,haven_labelled,0=No elegible; 1=Elegible,""
+2009,64,RECH1,RECH1.SAV,22,HV121,HV121,Miembros que asisten a la escuela durante el presente año escolar,haven_labelled_spss,0=No; 1=Asiste actualmente; 2=Asiste algunas veces,vals:9
+2009,64,RECH1,RECH1.SAV,23,HV122,HV122,Nivel de educación al que asiste en el presente año escolar,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2009,64,RECH1,RECH1.SAV,24,HV123,HV123,Grado de educación al que asiste en el presente año escolar,haven_labelled_spss,98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,25,HV124,HV124,Educación en años simples- presente año escolar,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,26,HV125,HV125,Miembros que asistieron durante el año escolar anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,27,HV126,HV126,Nivel de educación durante el año escolar anterior,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2009,64,RECH1,RECH1.SAV,28,HV127,HV127,Grado de educación durante el año escolar anterior,haven_labelled_spss,98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,29,HV128,HV128,Educación en años simples- año escolar anterior,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2009,64,RECH1,RECH1.SAV,30,HV129,HV129,Condición de asistencia escolar,haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitente; 4=Deserción escolar; 5=Dejo el colegio + de 2 años atrás; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,31,HV130,HV130,Miembro ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,32,HV131,HV131,Madre ha estado muy enferma por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,33,HV132,HV132,Padre ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,34,HV133,HV133,Madre - padre muerto o esta muy enfermo por más de 3 meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,35,HV134,HV134,Ambos padres viven,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,36,HV135,HV135,Tiene hermanos(as)menores de 18 años del mismo padre y madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,37,HV136,HV136,Hermanos(as) menores de 18 años que no viven en el hogar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH1,RECH1.SAV,38,HV137,HV137,Miembro tiene una manta,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,39,HV138,HV138,Miembro tiene un par de zapatos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,40,HV139,HV139,Miembro tiene más de 2 mudas de ropa,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH1,RECH1.SAV,41,HV140,HV140,Miembro tiene partida de nacimiento,haven_labelled_spss,0=Ni partida ni registrado; 1=Tiene partida; 2=Registrado; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,1,HHID,HHID,Identificación del hogar,character,"",""
+2010,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Número de línea del entrevistado(a),numeric,"",""
+2010,64,RECH1,RECH1.SAV,3,HV101,HV101,Relación de Parentesco con jefe del hogar,haven_labelled_spss,1=Jefe; 2=Esposa o esposo; 3=Hijo/hija; 4=Yerno/Nuera; 5=Nieto(a); 6=Padres; 7=Suegros; 8=Hermano(a); 9=Conviviente; 10=Otro pariente; 11=Hijo adoptivo; 12=No pariente; 13=Sobrino(a) de sangre; 14=Sobrino(a) de matrimonio; 15=Trabajador del hogar; 98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,4,HV102,HV102,Residente habitual,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,5,HV103,HV103,Durmió la noche anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,6,HV104,HV104,Sexo del miembro del hogar,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2010,64,RECH1,RECH1.SAV,7,HV105,HV105,Edad del miembro del hogar,haven_labelled_spss,97=97+; 98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,8,HV106,HV106,Mayor nivel de educación alcanzado,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2010,64,RECH1,RECH1.SAV,9,HV107,HV107,Mas alto año de educación alcanzado,haven_labelled_spss,98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,10,HV108,HV108,Educación en años,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,11,HV109,HV109,Logro educacional,haven_labelled_spss,0=Sin nivel; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,12,HV110,HV110,Miembros que estan aún en el colegio,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,13,HV111,HV111,Vive la madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,14,HV112,HV112,Número de línea de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2010,64,RECH1,RECH1.SAV,15,HV113,HV113,Vive el padre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,16,HV114,HV114,Número de línea del padre,haven_labelled_spss,0=Padre no esta en el hogar,vals:99
+2010,64,RECH1,RECH1.SAV,17,HV115,HV115,Estado marital actual,haven_labelled_spss,0=Nunca casado (a); 1=Casado (a); 2=Conviviente; 3=Viudo (a); 4=Divorciado (a); 5=Separado(a),vals:9
+2010,64,RECH1,RECH1.SAV,18,HV116,HV116,"Actualmente, anteriormente, nunca casado (a)",haven_labelled_spss,0=Nunca casado (a); 1=Actualmente casado(a); 2=Anteriormente/alguna vez casado(a),vals:9
+2010,64,RECH1,RECH1.SAV,19,HV117,HV117,Elegibilidad para la entrevista de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2010,64,RECH1,RECH1.SAV,20,HV118,HV118,Elegibilidad para la entrevista de varones,haven_labelled,0=No elegible; 1=Elegible,""
+2010,64,RECH1,RECH1.SAV,21,HV120,HV120,Elegibilidad de niños para modulo Peso/Talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2010,64,RECH1,RECH1.SAV,22,HV121,HV121,Miembros que asisten a la escuela durante el presente año escolar,haven_labelled_spss,0=No; 1=Asiste actualmente; 2=Asiste algunas veces,vals:9
+2010,64,RECH1,RECH1.SAV,23,HV122,HV122,Nivel de educación al que asiste en el presente año escolar,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2010,64,RECH1,RECH1.SAV,24,HV123,HV123,Grado de educación al que asiste en el presente año escolar,haven_labelled_spss,98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,25,HV124,HV124,Educación en años simples- presente año escolar,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,26,HV125,HV125,Miembros que asistieron durante el año escolar anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,27,HV126,HV126,Nivel de educación durante el año escolar anterior,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2010,64,RECH1,RECH1.SAV,28,HV127,HV127,Grado de educación durante el año escolar anterior,haven_labelled_spss,98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,29,HV128,HV128,Educación en años simples- año escolar anterior,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2010,64,RECH1,RECH1.SAV,30,HV129,HV129,Condición de asistencia escolar,haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitente; 4=Deserción escolar; 5=Dejo el colegio + de 2 años atrás; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,31,HV130,HV130,Miembro ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,32,HV131,HV131,Madre ha estado muy enferma por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,33,HV132,HV132,Padre ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,34,HV133,HV133,Madre - padre muerto o esta muy enfermo por más de 3 meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,35,HV134,HV134,Ambos padres viven,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,36,HV135,HV135,Tiene hermanos(as)menores de 18 años del mismo padre y madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,37,HV136,HV136,Hermanos(as) menores de 18 años que no viven en el hogar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH1,RECH1.SAV,38,HV137,HV137,Miembro tiene una manta,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,39,HV138,HV138,Miembro tiene un par de zapatos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,40,HV139,HV139,Miembro tiene más de 2 mudas de ropa,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH1,RECH1.SAV,41,HV140,HV140,Miembro tiene partida de nacimiento,haven_labelled_spss,0=Ni partida ni registrado; 1=Tiene partida; 2=Registrado; 8=NS,vals:9
+2011,64,RECH1,RECH1.sav,1,HHID,HHID,Case Identification,character,"",""
+2011,64,RECH1,RECH1.sav,2,HVIDX,HVIDX,Line number,numeric,"",""
+2011,64,RECH1,RECH1.sav,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2011,64,RECH1,RECH1.sav,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2011,64,RECH1,RECH1.sav,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2011,64,RECH1,RECH1.sav,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2011,64,RECH1,RECH1.sav,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2011,64,RECH1,RECH1.sav,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2011,64,RECH1,RECH1.sav,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2011,64,RECH1,RECH1.sav,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2011,64,RECH1,RECH1.sav,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2011,64,RECH1,RECH1.sav,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2011,64,RECH1,RECH1.sav,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2011,64,RECH1,RECH1.sav,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2011,64,RECH1,RECH1.sav,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2011,64,RECH1,RECH1.sav,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2011,64,RECH1,RECH1.sav,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2011,64,RECH1,RECH1.sav,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2011,64,RECH1,RECH1.sav,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2011,64,RECH1,RECH1.sav,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2011,64,RECH1,RECH1.sav,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2011,64,RECH1,RECH1.sav,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2011,64,RECH1,RECH1.sav,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH1,RECH1.sav,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH1,RECH1.sav,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2012,64,RECH1,RECH1.sav,1,HHID,HHID,Identificación del hogar,character,"",""
+2012,64,RECH1,RECH1.sav,2,HVIDX,HVIDX,Número de línea del entrevistado(a),numeric,"",""
+2012,64,RECH1,RECH1.sav,3,HV101,HV101,Relación de Parentesco con jefe del hogar,haven_labelled_spss,1=Jefe; 2=Esposa o esposo; 3=Hijo/hija; 4=Yerno/Nuera; 5=Nieto(a); 6=Padres; 7=Suegros; 8=Hermano(a); 9=Conviviente; 10=Otro pariente; 11=Hijo adoptivo; 12=No pariente; 13=Sobrino(a) de sangre; 14=Sobrino(a) de matrimonio; 15=Trabajador del hogar; 98=NS,vals:99
+2012,64,RECH1,RECH1.sav,4,HV102,HV102,Residente habitual,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,5,HV103,HV103,Durmió la noche anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,6,HV104,HV104,Sexo del miembro del hogar,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2012,64,RECH1,RECH1.sav,7,HV105,HV105,Edad del miembro del hogar,haven_labelled_spss,97=97+; 98=NS,vals:99
+2012,64,RECH1,RECH1.sav,8,HV106,HV106,Mayor nivel de educación alcanzado,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2012,64,RECH1,RECH1.sav,9,HV107,HV107,Mas alto año de educación alcanzado,haven_labelled_spss,98=NS,vals:99
+2012,64,RECH1,RECH1.sav,10,HV108,HV108,Educación en años,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,64,RECH1,RECH1.sav,11,HV109,HV109,Logro educacional,haven_labelled_spss,0=Sin nivel; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,12,HV110,HV110,Miembros que estan aún en el colegio,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,13,HV111,HV111,Vive la madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,14,HV112,HV112,Número de línea de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2012,64,RECH1,RECH1.sav,15,HV113,HV113,Vive el padre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,16,HV114,HV114,Número de línea del padre,haven_labelled_spss,0=Padre no esta en el hogar,vals:99
+2012,64,RECH1,RECH1.sav,17,HV115,HV115,Estado marital actual,haven_labelled_spss,0=Nunca casado (a); 1=Casado (a); 2=Conviviente; 3=Viudo (a); 4=Divorciado (a); 5=Separado(a),vals:9
+2012,64,RECH1,RECH1.sav,18,HV116,HV116,"Actualmente, anteriormente, nunca casado (a)",haven_labelled_spss,0=Nunca casado (a); 1=Actualmente casado(a); 2=Anteriormente/alguna vez casado(a),vals:9
+2012,64,RECH1,RECH1.sav,19,HV117,HV117,Elegibilidad para la entrevista de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2012,64,RECH1,RECH1.sav,20,HV118,HV118,Elegibilidad para la entrevista de varones,haven_labelled,0=No elegible; 1=Elegible,""
+2012,64,RECH1,RECH1.sav,21,HV120,HV120,Elegibilidad de niños para modulo Peso/Talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2012,64,RECH1,RECH1.sav,22,HV121,HV121,Miembros que asisten a la escuela durante el presente año escolar,haven_labelled_spss,0=No; 1=Asiste actualmente; 2=Asiste algunas veces,vals:9
+2012,64,RECH1,RECH1.sav,23,HV122,HV122,Nivel de educación al que asiste en el presente año escolar,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2012,64,RECH1,RECH1.sav,24,HV123,HV123,Grado de educación al que asiste en el presente año escolar,haven_labelled_spss,98=NS,vals:99
+2012,64,RECH1,RECH1.sav,25,HV124,HV124,Educación en años simples- presente año escolar,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,64,RECH1,RECH1.sav,26,HV125,HV125,Miembros que asistieron durante el año escolar anterior,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,27,HV126,HV126,Nivel de educación durante el año escolar anterior,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=NS",vals:9
+2012,64,RECH1,RECH1.sav,28,HV127,HV127,Grado de educación durante el año escolar anterior,haven_labelled_spss,98=NS,vals:99
+2012,64,RECH1,RECH1.sav,29,HV128,HV128,Educación en años simples- año escolar anterior,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,64,RECH1,RECH1.sav,30,HV129,HV129,Condición de asistencia escolar,haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitente; 4=Deserción escolar; 5=Dejo el colegio + de 2 años atrás; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,31,HV130,HV130,Miembro ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,32,HV131,HV131,Madre ha estado muy enferma por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,33,HV132,HV132,Padre ha estado muy enfermo por más de 3 meses el último año,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,34,HV133,HV133,Madre - padre muerto o esta muy enfermo por más de 3 meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,35,HV134,HV134,Ambos padres viven,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,36,HV135,HV135,Tiene hermanos(as)menores de 18 años del mismo padre y madre,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,37,HV136,HV136,Hermanos(as) menores de 18 años que no viven en el hogar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH1,RECH1.sav,38,HV137,HV137,Miembro tiene una manta,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,39,HV138,HV138,Miembro tiene un par de zapatos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,40,HV139,HV139,Miembro tiene más de 2 mudas de ropa,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH1,RECH1.sav,41,HV140,HV140,Miembro tiene partida de nacimiento,haven_labelled_spss,0=Ni partida ni registrado; 1=Tiene partida; 2=Registrado; 8=NS,vals:9
+2013,64,RECH1,RECH1.SAV,1,HHID,HHID,Case Identification,character,"",""
+2013,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Line number,numeric,"",""
+2013,64,RECH1,RECH1.SAV,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2013,64,RECH1,RECH1.SAV,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2013,64,RECH1,RECH1.SAV,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2013,64,RECH1,RECH1.SAV,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2013,64,RECH1,RECH1.SAV,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2013,64,RECH1,RECH1.SAV,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2013,64,RECH1,RECH1.SAV,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2013,64,RECH1,RECH1.SAV,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2013,64,RECH1,RECH1.SAV,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2013,64,RECH1,RECH1.SAV,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2013,64,RECH1,RECH1.SAV,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2013,64,RECH1,RECH1.SAV,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2013,64,RECH1,RECH1.SAV,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2013,64,RECH1,RECH1.SAV,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH1,RECH1.SAV,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2013,64,RECH1,RECH1.SAV,42,QH21A,QH21A,Estudia en una escuela o colegio estatal?,haven_labelled,1=Si; 2=No,""
+2013,64,RECH1,RECH1.SAV,43,QH21B,QH21B,Recibe en escuela desayuno almuerzo Qali Warma?,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,44,QH13A1,QH13A1,Limitacion permanente para moverse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,45,QH13A2,QH13A2,Limitacion permanente para ver,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,46,QH13A3,QH13A3,Limitacion permanente para oir,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,47,QH13A4,QH13A4,Limitacion permanente para hablar,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,48,QH13A5,QH13A5,Limitacion permanente para entender,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,49,QH13A6A,QH13A6A,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,50,QH13A6B,QH13A6B,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,51,QH13A6C,QH13A6C,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2013,64,RECH1,RECH1.SAV,52,QH13A6D,QH13A6D,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,1,HHID,HHID,Case Identification,character,"",""
+2014,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Line number,numeric,"",""
+2014,64,RECH1,RECH1.SAV,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2014,64,RECH1,RECH1.SAV,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2014,64,RECH1,RECH1.SAV,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2014,64,RECH1,RECH1.SAV,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2014,64,RECH1,RECH1.SAV,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2014,64,RECH1,RECH1.SAV,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2014,64,RECH1,RECH1.SAV,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2014,64,RECH1,RECH1.SAV,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2014,64,RECH1,RECH1.SAV,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2014,64,RECH1,RECH1.SAV,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2014,64,RECH1,RECH1.SAV,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2014,64,RECH1,RECH1.SAV,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2014,64,RECH1,RECH1.SAV,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2014,64,RECH1,RECH1.SAV,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,64,RECH1,RECH1.SAV,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2014,64,RECH1,RECH1.SAV,42,QH13A1,QH13A1,Limitacion permanente para moverse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,43,QH13A2,QH13A2,Limitacion permanente para ver,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,44,QH13A3,QH13A3,Limitacion permanente para oir,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,45,QH13A4,QH13A4,Limitacion permanente para hablar,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,46,QH13A5,QH13A5,Limitacion permanente para entender,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,47,QH13A6A,QH13A6A,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,48,QH13A6B,QH13A6B,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,49,QH13A6C,QH13A6C,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2014,64,RECH1,RECH1.SAV,50,QH13A6D,QH13A6D,Otra Limitacion permanente para actividad diarias,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,1,HHID,HHID,Case Identification,character,"",""
+2015,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Line number,numeric,"",""
+2015,64,RECH1,RECH1.SAV,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2015,64,RECH1,RECH1.SAV,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2015,64,RECH1,RECH1.SAV,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2015,64,RECH1,RECH1.SAV,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2015,64,RECH1,RECH1.SAV,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2015,64,RECH1,RECH1.SAV,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2015,64,RECH1,RECH1.SAV,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2015,64,RECH1,RECH1.SAV,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2015,64,RECH1,RECH1.SAV,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2015,64,RECH1,RECH1.SAV,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2015,64,RECH1,RECH1.SAV,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2015,64,RECH1,RECH1.SAV,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2015,64,RECH1,RECH1.SAV,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2015,64,RECH1,RECH1.SAV,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,64,RECH1,RECH1.SAV,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2015,64,RECH1,RECH1.SAV,42,QH13A1,QH13A1,Limitacion permanente para moverse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,43,QH13A2,QH13A2,Limitacion permanente para ver,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,44,QH13A3,QH13A3,Limitacion permanente para oir,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,45,QH13A4,QH13A4,Limitacion permanente para hablar,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,46,QH13A5,QH13A5,Limitacion permanente para entender,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2015,64,RECH1,RECH1.SAV,47,QH13A6,QH13A6,Limitacion permanenete para relacionarse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,1,HHID,HHID,Case Identification,character,"",""
+2016,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Line number,numeric,"",""
+2016,64,RECH1,RECH1.SAV,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2016,64,RECH1,RECH1.SAV,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2016,64,RECH1,RECH1.SAV,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2016,64,RECH1,RECH1.SAV,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2016,64,RECH1,RECH1.SAV,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2016,64,RECH1,RECH1.SAV,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2016,64,RECH1,RECH1.SAV,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2016,64,RECH1,RECH1.SAV,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2016,64,RECH1,RECH1.SAV,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2016,64,RECH1,RECH1.SAV,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2016,64,RECH1,RECH1.SAV,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2016,64,RECH1,RECH1.SAV,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2016,64,RECH1,RECH1.SAV,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2016,64,RECH1,RECH1.SAV,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,64,RECH1,RECH1.SAV,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2016,64,RECH1,RECH1.SAV,42,QH13A1,QH13A1,Limitacion permanente para moverse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,43,QH13A2,QH13A2,Limitacion permanente para ver,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,44,QH13A3,QH13A3,Limitacion permanente para oir,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,45,QH13A4,QH13A4,Limitacion permanente para hablar,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,46,QH13A5,QH13A5,Limitacion permanente para entender,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2016,64,RECH1,RECH1.SAV,47,QH13A6,QH13A6,Limitacion permanenete para relacionarse,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2017,64,RECH1,RECH1.SAV,1,HHID,HHID,Case Identification,character,"",""
+2017,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Line number,numeric,"",""
+2017,64,RECH1,RECH1.SAV,3,HV101,HV101,Relationship to head,haven_labelled_spss,1=Head; 2=Wife or husband; 3=Son/daughter; 4=Son/daughter-in-law; 5=Grandchild; 6=Parent; 7=Parent-in-law; 8=Brother/sister; 9=Co-spouse; 10=Other relative; 11=Adopted/foster child; 12=Not related; 13=Niece/nehew by blood; 14=Niece/nephew by marriage; 15=Maid; 98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,4,HV102,HV102,Usual resident,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,5,HV103,HV103,Slept last night,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,6,HV104,HV104,Sex of household member,haven_labelled_spss,1=Male; 2=Female,vals:9
+2017,64,RECH1,RECH1.SAV,7,HV105,HV105,Age of household members,haven_labelled_spss,97=97+; 98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,8,HV106,HV106,Highest educational level,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2017,64,RECH1,RECH1.SAV,9,HV107,HV107,Highest year of education,haven_labelled_spss,98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,10,HV108,HV108,Education in single years,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,11,HV109,HV109,Educational attainment,haven_labelled_spss,0=No education; 1=Incomplete primary; 2=Complete primary; 3=Incomplete secondary; 4=Complete secondary; 5=Higher; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,12,HV110,HV110,Member still in school,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,13,HV111,HV111,Mother alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,14,HV112,HV112,Mother's line number,haven_labelled_spss,0=Mother not in HH,vals:99
+2017,64,RECH1,RECH1.SAV,15,HV113,HV113,Father alive,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,16,HV114,HV114,Father's line number,haven_labelled_spss,0=Father not in HH,vals:99
+2017,64,RECH1,RECH1.SAV,17,HV115,HV115,Current marital status,haven_labelled_spss,0=Never married; 1=Married; 2=Living together; 3=Widowed; 4=Divorced; 5=Not living together,vals:9
+2017,64,RECH1,RECH1.SAV,18,HV116,HV116,"Currently, formerly, never m.",haven_labelled_spss,0=Never married; 1=Currently married; 2=Formerly/ever marr.,vals:9
+2017,64,RECH1,RECH1.SAV,19,HV117,HV117,Eligibility for female interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2017,64,RECH1,RECH1.SAV,20,HV118,HV118,Eligibility for male interview,haven_labelled,0=Not eligible; 1=Eligible,""
+2017,64,RECH1,RECH1.SAV,21,HV120,HV120,Children eligibility for height/weight and hemoglobin,haven_labelled,0=Not eligible; 1=Eligible,""
+2017,64,RECH1,RECH1.SAV,22,HV121,HV121,Member attended school during current school year,haven_labelled_spss,0=No; 1=Currently attending; 2=Attended at some time,vals:9
+2017,64,RECH1,RECH1.SAV,23,HV122,HV122,Educational level during current school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2017,64,RECH1,RECH1.SAV,24,HV123,HV123,Grade of education during current school year,haven_labelled_spss,98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,25,HV124,HV124,Education in single years - current school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,26,HV125,HV125,Member attended school during previous school year,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,27,HV126,HV126,Educational level during previous school year,haven_labelled_spss,"0=No education, preschool; 1=Primary; 2=Secondary; 3=Higher; 8=DK",vals:9
+2017,64,RECH1,RECH1.SAV,28,HV127,HV127,Grade of education during previous school year,haven_labelled_spss,98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,29,HV128,HV128,Education in single years - previous school year,haven_labelled_spss,97=Inconsistent; 98=DK,vals:99
+2017,64,RECH1,RECH1.SAV,30,HV129,HV129,School attendance status,haven_labelled_spss,0=Never attended; 1=Entered school; 2=Advanced; 3=Repeating; 4=Dropout; 5=Left school 2+ years ago; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,31,HV130,HV130,Member has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,32,HV131,HV131,Mother has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,33,HV132,HV132,Father has been very sick for 3+ months last year,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,34,HV133,HV133,Mother/father dead or been very sick for 3+ months,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,35,HV134,HV134,Both parents alive,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,36,HV135,HV135,Has brothers/sisters under 18 of the same father and mother,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,37,HV136,HV136,Brothers/sisters under 18 that don't live in household,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,64,RECH1,RECH1.SAV,38,HV137,HV137,Member has a blanket,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,39,HV138,HV138,Member has a pair of shoes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,40,HV139,HV139,Member has 2+ sets of clothes,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,41,HV140,HV140,Member has a birth certificate,haven_labelled_spss,0=Neither certificate or registered; 1=Has certificate; 2=Registered; 8=DK,vals:9
+2017,64,RECH1,RECH1.SAV,42,QH13A1,QH13A1,Limitacion permanente para moverse,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2017,64,RECH1,RECH1.SAV,43,QH13A2,QH13A2,Limitacion permanente para ver,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2017,64,RECH1,RECH1.SAV,44,QH13A3,QH13A3,Limitacion permanente para oir,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2017,64,RECH1,RECH1.SAV,45,QH13A4,QH13A4,Limitacion permanente para hablar,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2017,64,RECH1,RECH1.SAV,46,QH13A5,QH13A5,Limitacion permanente para entender,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2017,64,RECH1,RECH1.SAV,47,QH13A6,QH13A6,Limitacion permanenete para relacionarse,haven_labelled_spss,1=Si; 2=No; 8=No sabe,vals:9
+2018,64,RECH1,RECH1.SAV,1,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2018,64,RECH1,RECH1.SAV,2,HVIDX,HVIDX,Numero de orden,numeric,"",""
+2018,64,RECH1,RECH1.SAV,3,HV101,HV101,¿Cuál es la relación de parentesco con el jefe del hogar?,haven_labelled_spss,1=Jefe; 2=Esposa o esposo; 3=Hijo/hija; 4=Yerno/Nuera; 5=Nieto(a); 6=Padres; 7=Suegros; 8=Hermano(a); 9=Conviviente; 10=Otro pariente; 11=Hijo adoptivo; 12=No pariente; 13=Sobrino(a) de sangre; 14=Sobrino(a) de matrimonio; 15=Trabajador del hogar; 98=NS,vals:99
+2018,64,RECH1,RECH1.SAV,4,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,64,RECH1,RECH1.SAV,5,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,64,RECH1,RECH1.SAV,6,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2018,64,RECH1,RECH1.SAV,7,HV105,HV105,Edad,haven_labelled_spss,97=97+; 98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,8,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=No Sabe",vals:9
+2018,64,RECH1,RECH1.SAV,9,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,10,HV108,HV108,Número de años de estudios,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,11,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin nivel; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No Sabe,vals:9
+2018,64,RECH1,RECH1.SAV,12,HV110,HV110,Actualmente ¿asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,64,RECH1,RECH1.SAV,13,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH1,RECH1.SAV,14,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2018,64,RECH1,RECH1.SAV,15,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH1,RECH1.SAV,16,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2018,64,RECH1,RECH1.SAV,17,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Nunca casado (a); 1=Casado (a); 2=Conviviente; 3=Viudo (a); 4=Divorciad (a); 5=Separado(a),vals:9
+2018,64,RECH1,RECH1.SAV,18,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Nunca casado(a); 1=Actualmente casado(a); 2=Anteriormente/alguna vez casado(a),vals:9
+2018,64,RECH1,RECH1.SAV,19,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2018,64,RECH1,RECH1.SAV,20,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2018,64,RECH1,RECH1.SAV,21,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2018,64,RECH1,RECH1.SAV,22,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Asiste actualmente; 2=Asiste algunas veces,vals:9
+2018,64,RECH1,RECH1.SAV,23,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=No Sabe",vals:9
+2018,64,RECH1,RECH1.SAV,24,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,25,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,26,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,64,RECH1,RECH1.SAV,27,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,"0=Sin nivel, inicial; 1=Primaria; 2=Secundaria; 3=Superior; 8=No Sabe",vals:9
+2018,64,RECH1,RECH1.SAV,28,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2018,64,RECH1,RECH1.SAV,29,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2018,64,RECH1,RECH1.SAV,30,HV129,HV129,Condición de asistencia a una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitente; 4=Deserción escolar; 5=Dejo el colegio + de 2 años atrás; 8=No Sabe,vals:9
+2018,64,RECH1,RECH1.SAV,31,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2018,64,RECH1,RECH1.SAV,32,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=Si; 2=No,""
+2018,64,RECH1,RECH1.SAV,33,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2018,64,RECH1,RECH1.SAV,34,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2018,64,RECH1,RECH1.SAV,35,QH21A,QH21A,Estudia en una escuela o colegio estatal?,haven_labelled_spss,1=Si; 2=No,vals:9
+2019,64,RECH1,RECH1.sav,1,ID1,ID1,Año,numeric,"",""
+2019,64,RECH1,RECH1.sav,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2019,64,RECH1,RECH1.sav,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2019,64,RECH1,RECH1.sav,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2019,64,RECH1,RECH1.sav,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2019,64,RECH1,RECH1.sav,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2019,64,RECH1,RECH1.sav,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2019,64,RECH1,RECH1.sav,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2019,64,RECH1,RECH1.sav,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2019,64,RECH1,RECH1.sav,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2019,64,RECH1,RECH1.sav,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2019,64,RECH1,RECH1.sav,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2019,64,RECH1,RECH1.sav,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2019,64,RECH1,RECH1.sav,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2019,64,RECH1,RECH1.sav,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2019,64,RECH1,RECH1.sav,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2019,64,RECH1,RECH1.sav,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2019,64,RECH1,RECH1.sav,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2019,64,RECH1,RECH1.sav,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2019,64,RECH1,RECH1.sav,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2019,64,RECH1,RECH1.sav,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2019,64,RECH1,RECH1.sav,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2019,64,RECH1,RECH1.sav,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2019,64,RECH1,RECH1.sav,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2019,64,RECH1,RECH1.sav,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2019,64,RECH1,RECH1.sav,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2019,64,RECH1,RECH1.sav,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2019,64,RECH1,RECH1.sav,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2019,64,RECH1,RECH1.sav,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2019,64,RECH1,RECH1.sav,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2019,64,RECH1,RECH1.sav,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonar; 5=Izquierda escuela hace 2+ años; 8=No sabe,vals:9
+2019,64,RECH1,RECH1.sav,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=No; 2=Sí,""
+2019,64,RECH1,RECH1.sav,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2019,64,RECH1,RECH1.sav,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=No; 2=Sí,""
+2019,64,RECH1,RECH1.sav,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2019,64,RECH1,RECH1.sav,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2020,1629,RECH1,RECH1.sav,1,ID1,ID1,Año,numeric,"",""
+2020,1629,RECH1,RECH1.sav,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2020,1629,RECH1,RECH1.sav,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2020,1629,RECH1,RECH1.sav,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2020,1629,RECH1,RECH1.sav,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2020,1629,RECH1,RECH1.sav,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2020,1629,RECH1,RECH1.sav,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2020,1629,RECH1,RECH1.sav,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2020,1629,RECH1,RECH1.sav,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2020,1629,RECH1,RECH1.sav,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2020,1629,RECH1,RECH1.sav,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2020,1629,RECH1,RECH1.sav,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2020,1629,RECH1,RECH1.sav,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2020,1629,RECH1,RECH1.sav,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2020,1629,RECH1,RECH1.sav,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2020,1629,RECH1,RECH1.sav,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2020,1629,RECH1,RECH1.sav,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2020,1629,RECH1,RECH1.sav,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2020,1629,RECH1,RECH1.sav,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2020,1629,RECH1,RECH1.sav,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2020,1629,RECH1,RECH1.sav,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2020,1629,RECH1,RECH1.sav,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2020,1629,RECH1,RECH1.sav,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2020,1629,RECH1,RECH1.sav,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2020,1629,RECH1,RECH1.sav,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2020,1629,RECH1,RECH1.sav,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2020,1629,RECH1,RECH1.sav,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2020,1629,RECH1,RECH1.sav,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2020,1629,RECH1,RECH1.sav,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2020,1629,RECH1,RECH1.sav,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2020,1629,RECH1,RECH1.sav,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonar; 5=Izquierda escuela hace 2+ años; 8=No sabe,vals:9
+2020,1629,RECH1,RECH1.sav,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=No; 2=Sí,""
+2020,1629,RECH1,RECH1.sav,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2020,1629,RECH1,RECH1.sav,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=No; 2=Sí,""
+2020,1629,RECH1,RECH1.sav,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2020,1629,RECH1,RECH1.sav,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2021,1629,RECH1,RECH1.SAV,1,ID1,ID1,Año,numeric,"",""
+2021,1629,RECH1,RECH1.SAV,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2021,1629,RECH1,RECH1.SAV,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2021,1629,RECH1,RECH1.SAV,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2021,1629,RECH1,RECH1.SAV,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2021,1629,RECH1,RECH1.SAV,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2021,1629,RECH1,RECH1.SAV,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2021,1629,RECH1,RECH1.SAV,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2021,1629,RECH1,RECH1.SAV,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2021,1629,RECH1,RECH1.SAV,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2021,1629,RECH1,RECH1.SAV,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2021,1629,RECH1,RECH1.SAV,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2021,1629,RECH1,RECH1.SAV,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2021,1629,RECH1,RECH1.SAV,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2021,1629,RECH1,RECH1.SAV,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2021,1629,RECH1,RECH1.SAV,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2021,1629,RECH1,RECH1.SAV,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2021,1629,RECH1,RECH1.SAV,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2021,1629,RECH1,RECH1.SAV,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2021,1629,RECH1,RECH1.SAV,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2021,1629,RECH1,RECH1.SAV,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2021,1629,RECH1,RECH1.SAV,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2021,1629,RECH1,RECH1.SAV,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2021,1629,RECH1,RECH1.SAV,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2021,1629,RECH1,RECH1.SAV,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2021,1629,RECH1,RECH1.SAV,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonar; 5=Izquierda escuela hace 2+ años; 8=No sabe,vals:9
+2021,1629,RECH1,RECH1.SAV,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=No; 2=Sí,""
+2021,1629,RECH1,RECH1.SAV,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2021,1629,RECH1,RECH1.SAV,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=No; 2=Sí,""
+2021,1629,RECH1,RECH1.SAV,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2021,1629,RECH1,RECH1.SAV,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2022,1629,RECH1,RECH1.sav,1,ID1,ID1,Año,numeric,"",""
+2022,1629,RECH1,RECH1.sav,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2022,1629,RECH1,RECH1.sav,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2022,1629,RECH1,RECH1.sav,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2022,1629,RECH1,RECH1.sav,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2022,1629,RECH1,RECH1.sav,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2022,1629,RECH1,RECH1.sav,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2022,1629,RECH1,RECH1.sav,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2022,1629,RECH1,RECH1.sav,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2022,1629,RECH1,RECH1.sav,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2022,1629,RECH1,RECH1.sav,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2022,1629,RECH1,RECH1.sav,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2022,1629,RECH1,RECH1.sav,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2022,1629,RECH1,RECH1.sav,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2022,1629,RECH1,RECH1.sav,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2022,1629,RECH1,RECH1.sav,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2022,1629,RECH1,RECH1.sav,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2022,1629,RECH1,RECH1.sav,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2022,1629,RECH1,RECH1.sav,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2022,1629,RECH1,RECH1.sav,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2022,1629,RECH1,RECH1.sav,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2022,1629,RECH1,RECH1.sav,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2022,1629,RECH1,RECH1.sav,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2022,1629,RECH1,RECH1.sav,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2022,1629,RECH1,RECH1.sav,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2022,1629,RECH1,RECH1.sav,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2022,1629,RECH1,RECH1.sav,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2022,1629,RECH1,RECH1.sav,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2022,1629,RECH1,RECH1.sav,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2022,1629,RECH1,RECH1.sav,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2022,1629,RECH1,RECH1.sav,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonar; 5=Izquierda escuela hace 2+ años; 8=No sabe,vals:9
+2022,1629,RECH1,RECH1.sav,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=No; 2=Sí,""
+2022,1629,RECH1,RECH1.sav,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2022,1629,RECH1,RECH1.sav,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=No; 2=Sí,""
+2022,1629,RECH1,RECH1.sav,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2022,1629,RECH1,RECH1.sav,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2023,1629,RECH1,RECH1_2023.sav,1,ID1,ID1,Año,numeric,"",""
+2023,1629,RECH1,RECH1_2023.sav,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2023,1629,RECH1,RECH1_2023.sav,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2023,1629,RECH1,RECH1_2023.sav,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2023,1629,RECH1,RECH1_2023.sav,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2023,1629,RECH1,RECH1_2023.sav,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2023,1629,RECH1,RECH1_2023.sav,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2023,1629,RECH1,RECH1_2023.sav,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2023,1629,RECH1,RECH1_2023.sav,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2023,1629,RECH1,RECH1_2023.sav,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2023,1629,RECH1,RECH1_2023.sav,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2023,1629,RECH1,RECH1_2023.sav,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2023,1629,RECH1,RECH1_2023.sav,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2023,1629,RECH1,RECH1_2023.sav,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2023,1629,RECH1,RECH1_2023.sav,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2023,1629,RECH1,RECH1_2023.sav,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2023,1629,RECH1,RECH1_2023.sav,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2023,1629,RECH1,RECH1_2023.sav,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,0=Inicial/Pre-escolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2023,1629,RECH1,RECH1_2023.sav,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,0=Inicial/Pre-escolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2023,1629,RECH1,RECH1_2023.sav,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2023,1629,RECH1,RECH1_2023.sav,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonó; 5=Dejo el colegio hace más de 2 años; 8=No sabe,vals:9
+2023,1629,RECH1,RECH1_2023.sav,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=Si; 2=No,""
+2023,1629,RECH1,RECH1_2023.sav,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2023,1629,RECH1,RECH1_2023.sav,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=Si; 2=No,""
+2023,1629,RECH1,RECH1_2023.sav,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2023,1629,RECH1,RECH1_2023.sav,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""
+2024,1629,RECH1,RECH1_2024.sav,1,ID1,ID1,Año,numeric,"",""
+2024,1629,RECH1,RECH1_2024.sav,2,HHID,HHID,Identificación Cuestionario del Hogar,character,"",""
+2024,1629,RECH1,RECH1_2024.sav,3,HVIDX,HVIDX,Número de orden,numeric,"",""
+2024,1629,RECH1,RECH1_2024.sav,4,HV101,HV101,Relación de parentesco con el jefe del hogar,haven_labelled_spss,1=Jefe del Hogar; 2=Esposa o esposo; 3=Hijo/Hija; 4=Yerno/Nuera; 5=Nieto; 6=Padre; 7=Suegro; 8=Hermano/Hermana; 10=Otro pariente; 11=Hijo adoptado; 12=Sin parentesco; 15=Empleada doméstica,vals:99
+2024,1629,RECH1,RECH1_2024.sav,5,HV102,HV102,¿Vive habitualmente aquí?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2024,1629,RECH1,RECH1_2024.sav,6,HV103,HV103,¿Durmió aquí anoche?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2024,1629,RECH1,RECH1_2024.sav,7,HV104,HV104,Sexo,haven_labelled_spss,1=Hombre; 2=Mujer,vals:9
+2024,1629,RECH1,RECH1_2024.sav,8,HV105,HV105,Edad,haven_labelled_spss,97=Mayores de 96; 98=No sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,9,HV106,HV106,¿Cuál fue el nivel de estudios más alto que aprobó?,haven_labelled_spss,"0=Sin educación, preescolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe",vals:9
+2024,1629,RECH1,RECH1_2024.sav,10,HV107,HV107,¿Cuál fue el año o grado más alto que aprobó?,haven_labelled_spss,98=No sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,11,HV108,HV108,Número de años de estudio,haven_labelled_spss,98=No sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,12,HV109,HV109,Nivel educativo alcanzado,haven_labelled_spss,0=Sin educación; 1=Primaria incompleta; 2=Primaria completa; 3=Secundaria incompleta; 4=Secundaria completa; 5=Superior; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,13,HV110,HV110,Actualmente ¿Asiste a una escuela o colegio (un instituto superior o universidad)?,haven_labelled_spss,0=No; 1=Sí,vals:9
+2024,1629,RECH1,RECH1_2024.sav,14,HV111,HV111,¿Está viva la madre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,15,HV112,HV112,Número de orden de la madre,haven_labelled_spss,0=Madre no en HH,vals:99
+2024,1629,RECH1,RECH1_2024.sav,16,HV113,HV113,¿Está vivo el padre natural?,haven_labelled_spss,0=No; 1=Sí; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,17,HV114,HV114,Número de orden del padre,haven_labelled_spss,0=Padre no en HH,vals:99
+2024,1629,RECH1,RECH1_2024.sav,18,HV115,HV115,¿Cúal es su estado civil o conyugal?,haven_labelled_spss,0=Soltero(a); 1=Casado(a); 2=Conviviente; 3=Viudo(a); 4=Divorciado(a); 5=Separado(a),vals:9
+2024,1629,RECH1,RECH1_2024.sav,19,HV116,HV116,"Acutalmente, anteriormente o nunca unida",haven_labelled_spss,0=Soltero(a); 1=Actualmente casado(a) o conviviendo; 2=Anteriormente/alguna vez casado(a) o conviviendo,vals:9
+2024,1629,RECH1,RECH1_2024.sav,20,HV117,HV117,Elegibilidad para entrevista individual de mujeres,haven_labelled,0=No elegible; 1=Elegible,""
+2024,1629,RECH1,RECH1_2024.sav,21,HV118,HV118,Elegibilidad para entrevista de hombres,haven_labelled,0=No elegible; 1=Elegible,""
+2024,1629,RECH1,RECH1_2024.sav,22,HV120,HV120,Menores de 5 años para medición de peso/talla y hemoglobina,haven_labelled,0=No elegible; 1=Elegible,""
+2024,1629,RECH1,RECH1_2024.sav,23,HV121,HV121,¿Asistió a una escuela o colegio? en algún momento durante el año actual,haven_labelled_spss,0=No; 1=Actualmente asistiendo,vals:9
+2024,1629,RECH1,RECH1_2024.sav,24,HV122,HV122,¿A qué nivel asiste o se matriculó?,haven_labelled_spss,0=Inicial/Pre-escolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,25,HV123,HV123,Año o grado que asiste o se matriculó,haven_labelled_spss,98=No Sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,26,HV124,HV124,Número de años de estudio al que asiste o se matriculó durante el año actual,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,27,HV125,HV125,El año pasado ¿estuvo o matriculado en una escuela o colegio (un instituto superior o universidad),haven_labelled_spss,0=No; 1=Sí,vals:9
+2024,1629,RECH1,RECH1_2024.sav,28,HV126,HV126,¿A que nivel asistió o se matriculó el año pasado?,haven_labelled_spss,0=Inicial/Pre-escolar; 1=Primario; 2=Secundario; 3=Superior; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,29,HV127,HV127,Año o grado que asistió o se matriculó,haven_labelled_spss,98=NS,vals:99
+2024,1629,RECH1,RECH1_2024.sav,30,HV128,HV128,Número de años de estudio al que asiste o se matriculó el año pasado,haven_labelled_spss,97=Inconsistente; 98=No Sabe,vals:99
+2024,1629,RECH1,RECH1_2024.sav,31,HV129,HV129,"Condición de asistencia a una escuela, colegio, instituto superior o universidad",haven_labelled_spss,0=Nunca asistió; 1=Ingresado a la escuela; 2=Avanzado; 3=Repitiendo; 4=Abandonó; 5=Dejo el colegio hace más de 2 años; 8=No sabe,vals:9
+2024,1629,RECH1,RECH1_2024.sav,32,QH21A,QH21A,¿Estudia en una escuela o colegio estatal?,haven_labelled,1=Si; 2=No,""
+2024,1629,RECH1,RECH1_2024.sav,33,QH25A,QH25A,¿Cuál es su nacionalidad?,character,"",""
+2024,1629,RECH1,RECH1_2024.sav,34,QH25B,QH25B,Vive permanentemente en el Perú,haven_labelled,1=Si; 2=No,""
+2024,1629,RECH1,RECH1_2024.sav,35,QH25CM,QH25CM,Desde qué mes vive en el Perú,numeric,"",""
+2024,1629,RECH1,RECH1_2024.sav,36,QH25CA,QH25CA,Desde qué año vive en el Perú,numeric,"",""

@@ -1,0 +1,739 @@
+year,module,file,variable,label,type,n_value_labels,role,nomenclature
+2009,66,REC0111,AWFACTR,Factor todas las mujeres  - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2009,66,REC0111,V001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2009,66,REC0111,V021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2009,66,REC0111,V022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2009,66,REC0111,V023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2009,66,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2009,66,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2009,66,REC0111,V026,Lugar de residencia de facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2009,66,REC0111,V040,Altitud en metros del conglomerado,numeric,0,altitud del conglomerado,variable DHS estándar
+2009,66,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2009,66,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2009,66,REC0111,V139,Región de residencia de jure,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2009,70,REC42,V456,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2009,74,REC44,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2009,66,REC91,S724A,Distrito donde vivió antes de mudarse aquí,haven_labelled_spss,1,"residencia anterior (migración), no residencia actual",sección propia del país (DHS RECH3 / REC91)
+2009,66,REC91,S724B,Provincia donde vivió antes de mudarse aquí,haven_labelled_spss,0,"residencia anterior (migración), no residencia actual",sección propia del país (DHS RECH3 / REC91)
+2009,66,REC91,S724C,Departamento donde vivió antes de mudarse aquí,haven_labelled_spss,25,"residencia anterior (migración), no residencia actual",sección propia del país (DHS RECH3 / REC91)
+2009,66,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2009,66,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2009,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2009,64,RECH0,HV001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2009,64,RECH0,HV021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2009,64,RECH0,HV022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2009,64,RECH0,HV023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2009,64,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2009,64,RECH0,HV025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2009,64,RECH0,HV026,Lugares de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2009,64,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2009,65,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2009,65,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2009,65,RECH23,SHREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2009,74,RECH5,HA56,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2009,74,RECH6,HC56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2010,66,REC0111,AWFACTR,Factor todas las mujeres  - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2010,66,REC0111,V001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2010,66,REC0111,V021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2010,66,REC0111,V022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2010,66,REC0111,V023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2010,66,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2010,66,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2010,66,REC0111,V026,Lugar de residencia de facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2010,66,REC0111,V040,Altitud en metros del conglomerado,numeric,0,altitud del conglomerado,variable DHS estándar
+2010,66,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2010,66,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2010,66,REC0111,V139,Región de residencia de jure,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2010,70,REC42,V456,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2010,74,REC44,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2010,66,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2010,66,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2010,66,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2010,64,RECH0,HV001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2010,64,RECH0,HV021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2010,64,RECH0,HV022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2010,64,RECH0,HV023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2010,64,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2010,64,RECH0,HV025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2010,64,RECH0,HV026,Lugares de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2010,64,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2010,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2010,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2010,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2010,65,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2010,65,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2010,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2010,74,RECH5,HA56,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2010,74,RECH6,HC56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2011,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2011,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2011,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2011,66,REC0111,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2011,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2011,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2011,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2011,66,REC0111,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2011,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2011,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2011,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2011,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2011,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2011,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2011,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2011,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2011,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2011,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2011,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2011,64,RECH0,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2011,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2011,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2011,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2011,64,RECH0,HV026,Place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2011,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2011,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2011,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2011,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2011,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2011,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2011,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2011,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2011,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2012,66,REC0111,AWFACTR,Factor todas las mujeres  - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2012,66,REC0111,V001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2012,66,REC0111,V021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2012,66,REC0111,V022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2012,66,REC0111,V023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2012,66,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2012,66,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2012,66,REC0111,V026,Lugar de residencia de facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2012,66,REC0111,V040,Altitud en metros del conglomerado,numeric,0,altitud del conglomerado,variable DHS estándar
+2012,66,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2012,66,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2012,66,REC0111,V139,Región de residencia de jure,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2012,70,REC42,V456,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2012,74,REC44,HW56,Nivel de Hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2012,66,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2012,66,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2012,66,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2012,64,RECH0,HV001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2012,64,RECH0,HV021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2012,64,RECH0,HV022,Número de estrato de la muestra,numeric,0,estrato,variable DHS estándar
+2012,64,RECH0,HV023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2012,64,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2012,64,RECH0,HV025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2012,64,RECH0,HV026,Lugares de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2012,64,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2012,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2012,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2012,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2012,65,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2012,65,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2012,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2012,74,RECH5,HA56,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2012,74,RECH6,HC56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2013,67,RE223132,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2013,67,RE223132,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,67,RE223132,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,67,RE223132,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2013,67,RE223132,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2013,67,RE223132,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2013,67,RE223132,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2013,67,RE223132,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2013,67,RE223132,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2013,67,RE223132,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2013,67,RE223132,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2013,67,RE223132,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2013,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2013,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,66,REC0111,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2013,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2013,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2013,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2013,66,REC0111,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2013,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2013,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2013,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2013,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2013,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2013,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2013,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2013,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2013,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2013,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2013,64,RECH0,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2013,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2013,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2013,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2013,64,RECH0,HV026,Place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2013,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2013,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2013,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2013,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2013,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2013,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2013,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2013,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2013,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2014,414,CSALUD01,HV001,Cluster,numeric,0,conglomerado (UPM),variable DHS estándar
+2014,414,CSALUD01,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2014,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2014,414,CSALUD08,HV001,"",numeric,0,conglomerado (UPM),variable DHS estándar
+2014,414,CSALUD08,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2014,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2014,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2014,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2014,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2014,66,REC0111,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2014,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2014,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2014,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2014,66,REC0111,V026,De facto place of residence,haven_labelled,4,tamaño o tipo de lugar,variable DHS estándar
+2014,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2014,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2014,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2014,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2014,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2014,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2014,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2014,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2014,66,REC91,sregion,Region natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2014,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2014,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2014,64,RECH0,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2014,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2014,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2014,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2014,64,RECH0,HV026,Place of residence,haven_labelled,4,tamaño o tipo de lugar,variable DHS estándar
+2014,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2014,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2014,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2014,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2014,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2014,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2014,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2014,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2014,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2015,414,CSALUD01,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,414,CSALUD01,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2015,414,CSALUD01,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2015,414,CSALUD01,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2015,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2015,414,CSALUD01,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),variable INEI fuera del estándar DHS
+2015,414,CSALUD08,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,414,CSALUD08,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2015,414,CSALUD08,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2015,414,CSALUD08,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2015,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2015,414,CSALUD08,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),variable INEI fuera del estándar DHS
+2015,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2015,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,66,REC0111,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2015,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2015,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2015,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2015,66,REC0111,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2015,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2015,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2015,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2015,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2015,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2015,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2015,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2015,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2015,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2015,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2015,64,RECH0,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2015,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2015,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2015,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2015,64,RECH0,HV026,Place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2015,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2015,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2015,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2015,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2015,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2015,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2015,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2015,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2015,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2016,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2016,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2016,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2016,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2016,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2016,66,REC0111,V022,Estrato,haven_labelled,3,estrato,variable DHS estándar
+2016,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2016,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2016,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2016,66,REC0111,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2016,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2016,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2016,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2016,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2016,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2016,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2016,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2016,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2016,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2016,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2016,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2016,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2016,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2016,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2016,64,RECH0,HV026,Place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2016,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2016,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2016,64,RECH0,codccpp,Codigo de centro poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2016,64,RECH0,hv022,Estrato,haven_labelled,3,estrato,variable DHS estándar
+2016,64,RECH0,latitudy,Latitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2016,64,RECH0,longitudx,Longitud centro poblado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2016,64,RECH0,nomccpp,Nombre de centro poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2016,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2016,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2016,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2016,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2016,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2017,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2017,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2017,66,REC0111,AWFACTR,All woman factor - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2017,66,REC0111,V001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2017,66,REC0111,V021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2017,66,REC0111,V022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2017,66,REC0111,V023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2017,66,REC0111,V024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2017,66,REC0111,V025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2017,66,REC0111,V026,De facto place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2017,66,REC0111,V040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2017,66,REC0111,V101,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2017,66,REC0111,V102,Type of place of residence,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2017,66,REC0111,V139,De jure region of residence,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2017,70,REC42,V456,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2017,74,REC44,HW56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2017,66,REC91,SDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2017,66,REC91,SPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2017,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2017,64,RECH0,HV001,Cluster number,numeric,0,conglomerado (UPM),variable DHS estándar
+2017,64,RECH0,HV021,Primary sampling unit,numeric,0,conglomerado (UPM),variable DHS estándar
+2017,64,RECH0,HV022,Sample stratum number,numeric,0,estrato,variable DHS estándar
+2017,64,RECH0,HV023,Sample domain,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2017,64,RECH0,HV024,Region,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2017,64,RECH0,HV025,Type of place of residence,haven_labelled,2,área urbana/rural,variable DHS estándar
+2017,64,RECH0,HV026,Place of residence,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2017,64,RECH0,HV040,Cluster altitude in meters,numeric,0,altitud del conglomerado,variable DHS estándar
+2017,64,RECH0,codccpp,Codigo de centro poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2017,64,RECH0,lat_ccpp,Latitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2017,64,RECH0,long_ccpp,Longitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2017,64,RECH0,nomccpp,Nombre de centro poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2017,65,RECH23,SHDISTRI,District,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2017,65,RECH23,SHPROVIN,Province,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2017,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2017,74,RECH5,HA56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2017,74,RECH6,HC56,Hemoglobin level adjusted by altitude (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2018,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2018,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2018,66,REC0111,AWFACTR,Factor todas las mujeres  - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2018,66,REC0111,V001,Número de conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2018,66,REC0111,V021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2018,66,REC0111,V022,Estrato,numeric,0,estrato,variable DHS estándar
+2018,66,REC0111,V023,Dominio de la muestra,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2018,66,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2018,66,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2018,66,REC0111,V026,Lugar de residencia de facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2018,66,REC0111,V040,Altitud en metros del conglomerado,numeric,0,altitud del conglomerado,variable DHS estándar
+2018,66,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2018,66,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2018,66,REC0111,V139,Región de residencia de jure,haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2018,66,REC0111,nconglome,Número de Conglomerado (proveniente del marco),numeric,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2018,66,REC0111,ubigeo,Código de Ubicación Geográfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2018,70,REC42,V456,Nivel de hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2018,74,REC44,HW56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2018,66,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2018,66,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2018,66,REC91,SREGION,Región natural,haven_labelled,5,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2018,64,RECH0,CODCCPP,Codigo centro pobaldo,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2018,64,RECH0,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2018,64,RECH0,HV021,Unidad primaria de muestreo,numeric,0,conglomerado (UPM),variable DHS estándar
+2018,64,RECH0,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2018,64,RECH0,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2018,64,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2018,64,RECH0,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2018,64,RECH0,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2018,64,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2018,64,RECH0,NOMCCPP,Nombre de centro poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2018,64,RECH0,latitudy,Latitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2018,64,RECH0,longitudx,Longitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2018,64,RECH0,nconglome,Número de Conglomerado (proveniente del marco),numeric,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2018,64,RECH0,ubigeo,ubigeo,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2018,65,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2018,65,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2018,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2018,74,RECH5,HA56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2018,74,RECH6,HC56,Nivel de Hemoglobina ajustado por altitud (g-dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2019,414,CSALUD01,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,414,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2019,414,CSALUD08,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,414,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2019,70,DIT,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,67,RE223132,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,66,REC0111,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2019,66,REC0111,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,66,REC0111,NCONGLOME,Número de Conglomerado (proveniente del marco),numeric,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2019,66,REC0111,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2019,66,REC0111,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2019,66,REC0111,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2019,66,REC0111,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2019,66,REC0111,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2019,66,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2019,66,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2019,66,REC0111,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2019,66,REC0111,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2019,66,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2019,66,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2019,66,REC0111,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2019,67,REC21,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,69,REC41,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,70,REC42,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,70,REC42,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2019,70,REC43,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,74,REC44,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2019,74,REC44,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,66,REC91,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2019,66,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2019,66,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2019,66,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2019,69,REC94,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,70,REC95,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,64,RECH0,CODCCPP,Codigo de Centro Poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2019,64,RECH0,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2019,64,RECH0,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2019,64,RECH0,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2019,64,RECH0,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2019,64,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2019,64,RECH0,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2019,64,RECH0,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2019,64,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2019,64,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,64,RECH0,NCONGLOME,Número de Conglomerado (proveniente del marco),numeric,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2019,64,RECH0,NOMCCPP,Nombre del Centro Poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2019,64,RECH0,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2019,64,RECH0,latitudy,Latitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2019,64,RECH0,longitudx,Longitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2019,64,RECH1,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,65,RECH23,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2019,65,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2019,65,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2019,65,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2019,64,RECH4,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,74,RECH5,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2019,74,RECH5,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,74,RECH6,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2019,74,RECH6,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2019,64,RECHM,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1640,CSALUD01,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1640,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2020,1640,CSALUD08,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1640,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2020,1634,DIT,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1632,RE223132,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1631,REC0111,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2020,1631,REC0111,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1631,REC0111,NCONGLOME,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2020,1631,REC0111,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2020,1631,REC0111,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2020,1631,REC0111,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2020,1631,REC0111,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2020,1631,REC0111,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2020,1631,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2020,1631,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2020,1631,REC0111,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2020,1631,REC0111,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2020,1631,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2020,1631,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2020,1631,REC0111,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2020,1632,REC21,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1633,REC41,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1634,REC42,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1634,REC42,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2020,1634,REC43,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1638,REC44,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2020,1638,REC44,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1631,REC91,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2020,1631,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2020,1631,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2020,1631,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2020,1633,REC94,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1634,REC95,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1629,RECH0,CODCCPP,Codigo de Centro Poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2020,1629,RECH0,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2020,1629,RECH0,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2020,1629,RECH0,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2020,1629,RECH0,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2020,1629,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2020,1629,RECH0,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2020,1629,RECH0,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2020,1629,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2020,1629,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1629,RECH0,NCONGLOME,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2020,1629,RECH0,NOMCCPP,Nombre del Centro Poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2020,1629,RECH0,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2020,1629,RECH0,latitudy,Latitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2020,1629,RECH0,longitudx,Longitud,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2020,1629,RECH1,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1630,RECH23,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2020,1630,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2020,1630,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2020,1630,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2020,1629,RECH4,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1638,RECH5,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2020,1638,RECH5,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1638,RECH6,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2020,1638,RECH6,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2020,1629,RECHM,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1640,CSALUD01,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1640,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2021,1640,CSALUD08,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1640,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2021,1634,DIT,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1632,RE223132,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1631,REC0111,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2021,1631,REC0111,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1631,REC0111,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2021,1631,REC0111,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2021,1631,REC0111,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2021,1631,REC0111,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2021,1631,REC0111,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2021,1631,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2021,1631,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2021,1631,REC0111,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2021,1631,REC0111,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2021,1631,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2021,1631,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2021,1631,REC0111,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2021,1632,REC21,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1633,REC41,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1634,REC42,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1634,REC42,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2021,1634,REC43,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1638,REC44,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2021,1638,REC44,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1631,REC91,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2021,1631,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2021,1631,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2021,1631,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2021,1633,REC94,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1634,REC95,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1629,RECH0,CODCCPP,Codigo de Centro Poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2021,1629,RECH0,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2021,1629,RECH0,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2021,1629,RECH0,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2021,1629,RECH0,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2021,1629,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2021,1629,RECH0,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2021,1629,RECH0,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2021,1629,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2021,1629,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1629,RECH0,NCONGLOME,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2021,1629,RECH0,NOMCCPP,Nombre del Centro Poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2021,1629,RECH0,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2021,1629,RECH0,latitudy,Latitud del conglomerado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2021,1629,RECH0,longitudx,Longitud del conglomerado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2021,1629,RECH1,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1630,RECH23,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2021,1630,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2021,1630,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2021,1630,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2021,1629,RECH4,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1638,RECH5,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2021,1638,RECH5,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1638,RECH6,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2021,1638,RECH6,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2021,1629,RECHM,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1640,CSALUD01,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1640,CSALUD01,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2022,1640,CSALUD08,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1640,CSALUD08,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2022,1634,DIT,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1632,RE223132,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1631,REC0111,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2022,1631,REC0111,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1631,REC0111,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2022,1631,REC0111,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2022,1631,REC0111,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2022,1631,REC0111,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2022,1631,REC0111,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2022,1631,REC0111,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2022,1631,REC0111,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2022,1631,REC0111,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2022,1631,REC0111,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2022,1631,REC0111,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2022,1631,REC0111,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2022,1631,REC0111,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2022,1632,REC21,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1633,REC41,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1634,REC42,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1634,REC42,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2022,1634,REC43,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1638,REC44,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2022,1638,REC44,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1631,REC91,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2022,1631,REC91,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2022,1631,REC91,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2022,1631,REC91,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2022,1633,REC94,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1634,REC95,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1629,RECH0,CODCCPP,"",character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2022,1629,RECH0,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2022,1629,RECH0,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2022,1629,RECH0,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2022,1629,RECH0,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2022,1629,RECH0,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2022,1629,RECH0,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2022,1629,RECH0,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2022,1629,RECH0,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2022,1629,RECH0,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1629,RECH0,LATITUDY,Latitud del conglomerado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2022,1629,RECH0,LONGITUDX,Longitud del conglomerado,numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2022,1629,RECH0,NCONGLOME,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2022,1629,RECH0,NOMCCPP,"",character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2022,1629,RECH0,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2022,1629,RECH1,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1630,RECH23,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2022,1630,RECH23,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2022,1630,RECH23,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2022,1630,RECH23,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2022,1629,RECH4,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1638,RECH5,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2022,1638,RECH5,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1638,RECH6,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2022,1638,RECH6,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2022,1629,RECHM,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1640,CSALUD01_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1640,CSALUD01_2023,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2023,1640,CSALUD01_2023,QS708_A,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),haven_labelled,2,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1640,CSALUD01_2023,QS731_A,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),haven_labelled,2,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1640,CSALUD08_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1640,CSALUD08_2023,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2023,1634,DIT_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1632,RE223132_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1631,REC0111_2023,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1631,REC0111_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1631,REC0111_2023,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2023,1631,REC0111_2023,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2023,1631,REC0111_2023,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2023,1631,REC0111_2023,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2023,1631,REC0111_2023,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2023,1631,REC0111_2023,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2023,1631,REC0111_2023,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2023,1631,REC0111_2023,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2023,1631,REC0111_2023,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2023,1631,REC0111_2023,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2023,1631,REC0111_2023,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2023,1631,REC0111_2023,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2023,1632,REC21_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1633,REC41_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1634,REC42_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1634,REC42_2023,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2023,1634,REC43_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1638,REC44_2023,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1638,REC44_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1631,REC91_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2023,1631,REC91_2023,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2023,1631,REC91_2023,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2023,1631,REC91_2023,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2023,1633,REC94_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1634,REC95_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,CODCCPP,Codigo de Centro Poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2023,1629,RECH0_2023,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2023,1629,RECH0_2023,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2023,1629,RECH0_2023,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2023,1629,RECH0_2023,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2023,1629,RECH0_2023,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2023,1629,RECH0_2023,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2023,1629,RECH0_2023,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2023,1629,RECH0_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,LATITUDY,"",numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,LONGITUDX,"",numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,NCONGLOME,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,NOMCCPP,Nombre del Centro Poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2023,1629,RECH0_2023,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2023,1629,RECH1_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1630,RECH23_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2023,1630,RECH23_2023,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2023,1630,RECH23_2023,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2023,1630,RECH23_2023,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2023,1629,RECH4_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1638,RECH5_2023,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1638,RECH5_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1638,RECH6_2023,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal),haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2023,1638,RECH6_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2023,1629,RECHM_2023,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1640,CSALUD01_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1640,CSALUD01_2024,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2024,1640,CSALUD01_2024,QS708_A,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),haven_labelled,2,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1640,CSALUD01_2024,QS731_A,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),haven_labelled,2,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1640,CSALUD08_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1640,CSALUD08_2024,QHCLUSTER,Conglomerado,numeric,0,conglomerado (UPM),variable INEI fuera del estándar DHS
+2024,1634,DIT_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1632,RE223132_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1631,REC0111_2024,AWFACTR,Factor todas las mujeres - regional,numeric,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1631,REC0111_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1631,REC0111_2024,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2024,1631,REC0111_2024,V001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2024,1631,REC0111_2024,V021,Unidad de muestreo primario - conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2024,1631,REC0111_2024,V022,Estratos,numeric,0,estrato,variable DHS estándar
+2024,1631,REC0111_2024,V023,Dominio de ejemplo - Departamento,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2024,1631,REC0111_2024,V024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2024,1631,REC0111_2024,V025,Tipo de lugar de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2024,1631,REC0111_2024,V026,El lugar de residencia en el que se entrevistó - De Facto,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2024,1631,REC0111_2024,V040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2024,1631,REC0111_2024,V101,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2024,1631,REC0111_2024,V102,Tipo de lugar de residencia,haven_labelled,2,tamaño o tipo de lugar,variable DHS estándar
+2024,1631,REC0111_2024,V139,"Región, residencia habitual De-jure",haven_labelled_spss,27,departamento de residencia de jure,variable DHS estándar
+2024,1632,REC21_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1633,REC41_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1634,REC42_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1634,REC42_2024,V456,Nivel de hemoglobina ajustado por altitud (g/dl - 1 decimal) RM 363-2022-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2024,1634,REC42_2024,V456A,Nivel de hemoglobina ajustado por altitud NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable DHS estándar
+2024,1634,REC43_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1638,REC44_2024,HW56,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal RM 363-2022-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,REC44_2024,HW56A,Nivel de hemoglobina ajustada por altitud en  g/dl - 1 decimal NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,REC44_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1631,REC91_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2024,1631,REC91_2024,SDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2024,1631,REC91_2024,SPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2024,1631,REC91_2024,SREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2024,1633,REC94_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1634,REC95_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,CODCCPP,Codigo de Centro Poblado,character,0,código de centro poblado (relativo al distrito),variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,HV001,Conglomerado,numeric,0,conglomerado (UPM),variable DHS estándar
+2024,1629,RECH0_2024,HV021,Unidad de muestreo primario (conglomerado),numeric,0,conglomerado (UPM),variable DHS estándar
+2024,1629,RECH0_2024,HV022,Estrato,numeric,0,estrato,variable DHS estándar
+2024,1629,RECH0_2024,HV023,Dominio,haven_labelled,25,dominio de la muestra (= departamento 1-25),variable DHS estándar
+2024,1629,RECH0_2024,HV024,Región,haven_labelled,25,departamento (código INEI 1-25; DHS: region),variable DHS estándar
+2024,1629,RECH0_2024,HV025,Área de residencia,haven_labelled,2,área urbana/rural,variable DHS estándar
+2024,1629,RECH0_2024,HV026,Lugar de residencia,haven_labelled_spss,4,tamaño o tipo de lugar,variable DHS estándar
+2024,1629,RECH0_2024,HV040,Altitud del conglomerado en metros,numeric,0,altitud del conglomerado,variable DHS estándar
+2024,1629,RECH0_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,LATITUDY,"",numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,LONGITUDX,"",numeric,0,coordenada (no se publica),variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,NCONGLOME1,Número de Conglomerado (proveniente del marco),character,0,conglomerado del marco,variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,NOMCCPP,Nombre del Centro Poblado,character,0,nombre de centro poblado,variable INEI fuera del estándar DHS
+2024,1629,RECH0_2024,UBIGEO,Código de Ubicación Gegráfica,character,0,ubigeo de distrito (6 caracteres),variable INEI fuera del estándar DHS
+2024,1629,RECH1_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1630,RECH23_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),sección propia del país (DHS RECH3 / REC91)
+2024,1630,RECH23_2024,SHDISTRI,Distrito,numeric,0,"distrito, relativo a la provincia",sección propia del país (DHS RECH3 / REC91)
+2024,1630,RECH23_2024,SHPROVIN,Provincia,numeric,0,"provincia, relativa al departamento",sección propia del país (DHS RECH3 / REC91)
+2024,1630,RECH23_2024,SHREGION,Región natural,haven_labelled,4,región natural (Lima Met./resto costa/sierra/selva),sección propia del país (DHS RECH3 / REC91)
+2024,1629,RECH4_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1638,RECH5_2024,HA56,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal) RM 363-2022-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,RECH5_2024,HA56A,Nivel de hemoglobina ajustado por la altitud (g/dl - 1 decimal) NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,RECH5_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1638,RECH6_2024,HC56,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal) RM 363-2022-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,RECH6_2024,HC56A,Nivel de hemoglobina ajustado por altitud (g/dl-1 decimal) NUEVA DIRECTRIZ OMS 2024/RM 251-2024-MINSA,haven_labelled_spss,0,no geográfico (coincidencia de etiqueta),variable INEI fuera del estándar DHS
+2024,1638,RECH6_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS
+2024,1629,RECHM_2024,ID1,Año,numeric,0,año de la encuesta (no geográfico),variable INEI fuera del estándar DHS

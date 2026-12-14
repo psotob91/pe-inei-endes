@@ -1,0 +1,208 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2012,67,RE212232,RE212232.sav,1,CASEID,CASEID,Identificación de la mujer,character,"",""
+2012,67,RE212232,RE212232.sav,2,V201,V201,Total de niños que alguna vez nacieron,numeric,"",""
+2012,67,RE212232,RE212232.sav,3,V202,V202,Hijos en casa,numeric,"",""
+2012,67,RE212232,RE212232.sav,4,V203,V203,Hijas en casa,numeric,"",""
+2012,67,RE212232,RE212232.sav,5,V204,V204,Hijos en algún lugar,numeric,"",""
+2012,67,RE212232,RE212232.sav,6,V205,V205,Hijas en algún lugar,numeric,"",""
+2012,67,RE212232,RE212232.sav,7,V206,V206,Hijos que han muerto,numeric,"",""
+2012,67,RE212232,RE212232.sav,8,V207,V207,Hijas que han muerto,numeric,"",""
+2012,67,RE212232,RE212232.sav,9,V208,V208,Nacimientos en los últimos cinco años,numeric,"",""
+2012,67,RE212232,RE212232.sav,10,V209,V209,Nacimientos del año pasado,numeric,"",""
+2012,67,RE212232,RE212232.sav,11,V210,V210,Nacimientos en mes de la entrevista,numeric,"",""
+2012,67,RE212232,RE212232.sav,12,V211,V211,Fecha de primer nacimiento (CMC),numeric,"",""
+2012,67,RE212232,RE212232.sav,13,V212,V212,Edad de entrevistada en el 1er nacimiento,numeric,"",""
+2012,67,RE212232,RE212232.sav,14,V213,V213,Actualmente embarazada,haven_labelled,"0=No, insegura; 1=Sí",""
+2012,67,RE212232,RE212232.sav,15,V214,V214,Duración de embarazo actual,numeric,"",""
+2012,67,RE212232,RE212232.sav,16,V215,V215,Tiempo desde el último periodo menstrual,haven_labelled_spss,994=En menopausia; 995=Antes del último parto; 996=Nunca menstruó; 997=Inconsistente; 998=No sabe,vals:999
+2012,67,RE212232,RE212232.sav,17,V216,V216,Menstruó en las últimas seis semanas,haven_labelled,0=No; 1=Sí,""
+2012,67,RE212232,RE212232.sav,18,V217,V217,Conocimiento de ciclo ovulatorio,haven_labelled_spss,1=Durante su periodo; 2=Después de su periodo; 3=En medio del ciclo; 4=Antes del periodo; 5=En cualquier momento; 6=Otro; 8=No sabe,vals:9
+2012,67,RE212232,RE212232.sav,19,V218,V218,Número de niños con vida,numeric,"",""
+2012,67,RE212232,RE212232.sav,20,V219,V219,Niños con vida + actualmente embarazada,numeric,"",""
+2012,67,RE212232,RE212232.sav,21,V220,V220,Niños con vida + actualmente embarazada más de 6,haven_labelled,6=6+,""
+2012,67,RE212232,RE212232.sav,22,V221,V221,Matrimonio al primer parto,haven_labelled,996=Intervalo Negativo,""
+2012,67,RE212232,RE212232.sav,23,V222,V222,Entrevista de último nacimiento,numeric,"",""
+2012,67,RE212232,RE212232.sav,24,V223,V223,Integridad de información actualmente embarazada,haven_labelled,7=Mes - fecha exacta; 8=Ninguno - fecha colocada,""
+2012,67,RE212232,RE212232.sav,25,V224,V224,Entradas en la historia de nacimiento,numeric,"",""
+2012,67,RE212232,RE212232.sav,26,V225,V225,Actual embarazo deseado,haven_labelled_spss,1=En este momento; 2=Después; 3=De ningún modo,vals:9
+2012,67,RE212232,RE212232.sav,27,V226,V226,Tiempo desde último periodo (comp),haven_labelled_spss,994=En menopausia; 995=Antes del último parto; 996=Nunca menstruó; 997=Inconsistente; 998=No sabe,vals:999
+2012,67,RE212232,RE212232.sav,28,V227,V227,Marca para último periodo,haven_labelled,"0=No marca; 1=N > int desde nac; 2=N + amen > intervalo; 3=N, pero per no ret; 4=95, pero no nacimiento; 5=95, pero per regresada; 6=96, pero per regresada; 7=N, último per en Emba; 8=96, tuvo niños; 9=N, per antes ult nac",""
+2012,67,RE212232,RE212232.sav,29,V228,V228,Tuvo alguna vez un embarazo terminado,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,30,V229,V229,Mes en que terminó el embarazo,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,67,RE212232,RE212232.sav,31,V230,V230,Año en que terminó el embarazo,haven_labelled_spss,9997=Inconsistente; 9998=NS,vals:9999
+2012,67,RE212232,RE212232.sav,32,V231,V231,CMC en que terminó el embarazo,haven_labelled_spss,9997=Inconsistente; 9998=NS,vals:9999
+2012,67,RE212232,RE212232.sav,33,V232,V232,Integridad de información de último término,haven_labelled,1=Mes y año; 2=De calendario; 5=Año; 7=Mes; 8=Ninguno,""
+2012,67,RE212232,RE212232.sav,34,V233,V233,Meses cuando el embarazo terminó,haven_labelled_spss,97=Inconsistente; 98=NS,vals:99
+2012,67,RE212232,RE212232.sav,35,V234,V234,Otros de tales embarazos,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,36,V235,V235,Índice del último niño antes de cal,haven_labelled,0=No niño anterior,""
+2012,67,RE212232,RE212232.sav,37,V237,V237,Nacimientos entre el último y la entrevista,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,38,V238,V238,Nacimientos en los últimos 3 años,numeric,"",""
+2012,67,RE212232,RE212232.sav,39,V239,V239,Interrupciones del embarazo antes que inicie calendario,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,40,V240,V240,Mes de la última interrupción antes del calendario,haven_labelled_spss,97=Inconsistente; 98=No sabe,vals:99
+2012,67,RE212232,RE212232.sav,41,V241,V241,Año de la última interrupción antes de calendario,haven_labelled_spss,9997=Inconsistente; 9998=No sabe,vals:9999
+2012,67,RE212232,RE212232.sav,42,V242,V242,CMC de la Interrupción antes de calendario,haven_labelled_spss,9997=Inconsistente; 9998=No sabe,vals:9999
+2012,67,RE212232,RE212232.sav,43,V243,V243,Integridad de la última fecha de interrupción antes de calendario,haven_labelled,1=Mes y año; 2=De calendario; 5=Año; 7=Mes; 8=Ninguno,""
+2012,67,RE212232,RE212232.sav,44,V301,V301,Conocimiento de algún método,haven_labelled,0=No conoce método; 1=Solo conoce folklórico; 2=Solo conoce método tradicional; 3=Conoce método moderno,""
+2012,67,RE212232,RE212232.sav,45,V302,V302,Alguna vez usó algún método,haven_labelled,0=Nunca usó; 1=Usó solo folklórico; 2=Usó solo método tradicional; 3=Usó método moderno,""
+2012,67,RE212232,RE212232.sav,46,V304A_01,V304A_01,Pildora,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,47,V304_01,V304_01,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,48,V305_01,V305_01,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,49,V307_01,V307_01,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,50,V304A_02,V304A_02,DIU,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,51,V304_02,V304_02,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,52,V305_02,V305_02,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,53,V307_02,V307_02,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,54,V304A_03,V304A_03,Inyeccion,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,55,V304_03,V304_03,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,56,V305_03,V305_03,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,57,V307_03,V307_03,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,58,V304A_04,V304A_04,Diafragma,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,59,V304_04,V304_04,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,60,V305_04,V305_04,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,61,V307_04,V307_04,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,62,V304A_05,V304A_05,Condon,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,63,V304_05,V304_05,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,64,V305_05,V305_05,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,65,V307_05,V307_05,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,66,V304A_06,V304A_06,Esterilizacion femenina,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,67,V304_06,V304_06,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,68,V305_06,V305_06,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,69,V307_06,V307_06,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,70,V304A_07,V304A_07,Esterilizacion masculina,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,71,V304_07,V304_07,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,72,V305_07,V305_07,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,73,V307_07,V307_07,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,74,V304A_08,V304A_08,Abstinencia,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,75,V304_08,V304_08,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,76,V305_08,V305_08,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,77,V307_08,V307_08,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,78,V304A_09,V304A_09,Retiro,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,79,V304_09,V304_09,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,80,V305_09,V305_09,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,81,V307_09,V307_09,Metodo usado actualmente,haven_labelled,0=No; 1=Yes,""
+2012,67,RE212232,RE212232.sav,82,V304A_10,V304A_10,Otros,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,83,V304_10,V304_10,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,84,V305_10,V305_10,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,85,V307_10,V307_10,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,86,V304A_11,V304A_11,Norplant,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,87,V304_11,V304_11,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,88,V305_11,V305_11,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,89,V307_11,V307_11,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,90,V304A_12,V304A_12,Metodo YYYY,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,91,V304_12,V304_12,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,92,V305_12,V305_12,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,93,V307_12,V307_12,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,94,V304A_13,V304A_13,Lactancia exclusiva,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,95,V304_13,V304_13,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,96,V305_13,V305_13,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,97,V307_13,V307_13,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,98,V304A_14,V304A_14,Condon femenino,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,99,V304_14,V304_14,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,100,V305_14,V305_14,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,101,V307_14,V307_14,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,102,V304A_15,V304A_15,Jaleas/espumas,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,103,V304_15,V304_15,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,104,V305_15,V305_15,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,105,V307_15,V307_15,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,106,V304A_16,V304A_16,Tipo de método:pildora del dia siguiente,haven_labelled,1=metodo,""
+2012,67,RE212232,RE212232.sav,107,V304_16,V304_16,Conoce,haven_labelled,0=No; 1=Si; 8=No se preguntó,""
+2012,67,RE212232,RE212232.sav,108,V305_16,V305_16,Alguna vez ha usado,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,109,V307_16,V307_16,Metodo usado actualmente,haven_labelled,0=No; 1=Si,""
+2012,67,RE212232,RE212232.sav,110,V310,V310,Niños nacidos vivos al primer uso,haven_labelled_spss,"",vals:99
+2012,67,RE212232,RE212232.sav,111,V311,V311,Niños al primer uso (grpd),haven_labelled_spss,4=4+; 5=Nunca usó,vals:9
+2012,67,RE212232,RE212232.sav,112,V312,V312,Método anticonceptivo actual,haven_labelled_spss,0=No usa; 1=Píldora; 2=DIU; 3=Inyección; 4=Diafragma; 5=Condón; 6=Esterilización femenina; 7=Esterilización masculina; 8=Abstinencia periódica; 9=Retiro; 10=Otro; 11=Norplant; 12=Abstinencia; 13=Lactancia exclusiva -MELA; 14=Condón femenino; 15=Espumas o jaleas; 16=Anticoncepción de emergencia; 17=Collar del ciclo; 18=Método específico 2; 19=Método específico 3; 20=Método específico 4,vals:99
+2012,67,RE212232,RE212232.sav,113,V313,V313,Uso actual por tipo de método,haven_labelled_spss,0=No método; 1=Método Folclórico; 2=Método tradicional; 3=Método moderno,vals:9
+2012,67,RE212232,RE212232.sav,114,V315,V315,Mes que comenzó el uso del método,numeric,"",""
+2012,67,RE212232,RE212232.sav,115,V316,V316,Año que comenzó el uso del método,numeric,"",""
+2012,67,RE212232,RE212232.sav,116,V317,V317,Fecha que comenzó el uso del método (CMC),numeric,"",""
+2012,67,RE212232,RE212232.sav,117,V318,V318,Integridad de la información,haven_labelled,"1=Mes y año; 5=Año - m imp, e calc; 7=Mes - fecha colocada; 8=Ninguno - fecha colocada; 9=De calendario",""
+2012,67,RE212232,RE212232.sav,118,V319,V319,Años desde la esterilización,haven_labelled,1=<2; 2=2-3; 3=4-5; 4=6-7; 5=8-9; 6=10+,""
+2012,67,RE212232,RE212232.sav,119,V320,V320,Edad al momento de la esterilización,haven_labelled,1=<25; 2=25-29; 3=30-34; 4=35-39; 5=40-44; 6=45-49,""
+2012,67,RE212232,RE212232.sav,120,V321,V321,Duración del matrimonio al momento de la esterilización,haven_labelled,"0=Soltera, antes casada; 1=0-4; 2=5-9; 3=10-14; 4=15-19; 5=20-24; 6=25+",""
+2012,67,RE212232,RE212232.sav,121,V322,V322,Número de hijos al momento de la esterilización,haven_labelled,5=5+,""
+2012,67,RE212232,RE212232.sav,122,V323,V323,Marca de píldora usada,haven_labelled_spss,"1=Microginon; 2=Nordet; 3=Lofemenal; 4=Gynera; 5=Ciclomex; 6=Triciclomex; 7=Femiane; 8=Mercilon; 9=Marvelon; 10=Lindiol-e; 11=Dione 35; 12=Cilest; 13=Triquilar; 14=Trinordiol; 15=Minigynon; 16=Exluton; 17=Ovrette; 18=Ovral; 19=Mirelle; 20=Yasmin Drospyperona; 21=Peldura; 22=Anuletyc; 23=Rigevidon; 24=Oral Con-F; 25=Canesa; 26=Belara; 27=Tri_Regol; 93=No marca -H FFAA, FFPP; 94=No marca- ESSALUD; 95=No marca- MINSA; 96=Otro; 98=No sabe",vals:99
+2012,67,RE212232,RE212232.sav,123,V323A,V323A,Marca de condón usado,haven_labelled_spss,"1=OK; 2=Piel; 3=Royal; 4=Jontex; 5=Contempo; 6=Gens; 7=LifeStyle; 8=Sultan; 9=Durex; 10=Preventor; 11=Hanson plans; 12=Sensitive; 13=Play boy; 14=Lubritec; 15=Pantera; 16=Tex; 17=Seohung; 18=Aladan corporation; 19=Vladi; 20=Stalion; 21=Latex; 22=Pussy Cat; 23=Sensación; 24=Karex; 25=Do it Loverly; 26=Nonoxinol-9; 27=Famila 28; 93=No marca -H FFAA, FFPP; 94=No marca- ESSALUD; 95=No marca- MINSA; 96=Otro; 98=No sabe",vals:99
+2012,67,RE212232,RE212232.sav,124,V325A,V325A,Costo del método actual,haven_labelled_spss,9999995=Gratis; 9999998=No sabe,vals:9999999
+2012,67,RE212232,RE212232.sav,125,V326,V326,Última fuente para usuarios actuales,haven_labelled_spss,11=Hospital MINSA; 12=Centro de salud MINSA; 13=Puesto de salud MINSA; 14=Promotor de salud MINSA; 15=Hospital ESSALUD; 16=Centro/Posta ESSALUD; 17=Hospital/otro FFAA y PNP; 18=Hospital/otro de gobierno local; 19=Otro gobierno; 21=Clínica privada; 22=Farmacia; 23=Médico privado; 24=Clínica/posta PF ONG; 25=Promotor de salud ONG; 31=Tienda/supermercado; 32=Iglesia; 33=Amigos/parientes; 95=Automedicación; 96=OTRO; 98=NS,vals:99
+2012,67,RE212232,RE212232.sav,126,V327,V327,Última fuente para usuarios por tipo,haven_labelled_spss,"1=Clínica/Farmacia Gob.; 2=Hogar/Com part Gob.; 3=ONG; 4=Clínica privada/part; 5=Farmacia privada; 6=Tienda, iglesia, amigo; 7=Otro; 8=No sabe",vals:9
+2012,67,RE212232,RE212232.sav,127,V337,V337,Meses de uso del método actual,haven_labelled_spss,95=Todo el cal {A core}; 96=96+ {B core}; 997=Inconsistente; 998=No sabe,vals:999
+2012,67,RE212232,RE212232.sav,128,V359,V359,Último método suspendido en los últimos 5 años,haven_labelled_spss,1=Píldora; 2=DIU; 3=Inyección; 4=Diafragma; 5=Condón; 6=Esterilización femenina; 7=Esterilización masculina; 8=Abstinencia periódica; 9=Retiro; 10=Otro; 11=Norplant; 12=Abstinencia; 13=Lactancia exclusiva -MELA; 14=Condón femenino; 15=Espumas o jaleas; 16=Anticoncepción de emergencia; 17=Collar del ciclo; 18=Método específico 2; 19=Método específico 3; 20=Método específico 4,vals:99
+2012,67,RE212232,RE212232.sav,129,V360,V360,Motivo de la última discontinuidad,haven_labelled_spss,"1=Quedó embarazada; 2=Quería quedar embarazada; 3=Desaprobación del esposo; 4=Efectos secundarios; 5=Preocupación de salud; 6=Acceso, disponibilidad; 7=Quería mét más Efec; 8=Inconveniente para usar; 9=Rel sexuales no frecuentes, esposo se fue; 10=Costo; 11=Fatalista; 12=Difícil quedar embarazada, menopausia; 13=Disolución de matrimonio; 14=Otro; 98=No sabe",vals:99
+2012,67,RE212232,RE212232.sav,130,V361,V361,Patrón de uso,haven_labelled,1=Usando actualmente; 2=Usó desde último nacimiento; 3=Usó antes de último nacimiento; 4=Nunca usó,""
+2012,67,RE212232,RE212232.sav,131,V362,V362,Intención de uso,haven_labelled_spss,1=En los próximos 12 meses; 2=Uso posterior; 3=Dudas sobre el periodo; 4=Inseguro sobre el uso; 5=No intentará; 6=Nunca tuvo relaciones sexuales,vals:9
+2012,67,RE212232,RE212232.sav,132,V363,V363,Método preferido para el futuro,haven_labelled_spss,1=Píldora; 2=DIU; 3=Inyección; 4=Diafragma; 5=Condón; 6=Esterilización femenina; 7=Esterilización masculina; 8=Abstinencia periódica; 9=Retiro; 10=Otro; 11=Norplant; 12=Abstinencia; 13=Lactancia exclusiva-MELA; 14=Condón femenino; 15=Espumas o jaleas; 16=Anticoncepción de emergencia; 17=Collar del ciclo; 98=No sabe,vals:99
+2012,67,RE212232,RE212232.sav,133,V364,V364,Uso e intención de anticoncepción,haven_labelled,1=Usando método moderno; 2=Usando método tradicional; 3=No usa intenta hacerlo; 4=No intenta hacerlo; 5=Nunca tuvo relaciones sexuales,""
+2012,67,RE212232,RE212232.sav,134,V367,V367,Quería último hijo,haven_labelled_spss,1=Lo quería; 2=Lo quiso luego; 3=Nunca lo quiso,vals:9
+2012,67,RE212232,RE212232.sav,135,V372,V372,Empaque de píldora visto,haven_labelled_spss,0=Empaque no visto; 1=Empaque visto,vals:9
+2012,67,RE212232,RE212232.sav,136,V372A,V372A,Empaque de condón visto,haven_labelled_spss,0=Empaque no visto; 1=Empaque visto,vals:9
+2012,67,RE212232,RE212232.sav,137,V375A,V375A,Razón principal por la que no usa método,haven_labelled_spss,"11=No en unión; 20=RELACIONADO CON FECUNDIDAD; 21=No tiene relaciones sexuales; 22=Sexo poco frecuente; 23=Menopausia; 24=Subfecundidad, infertilidad; 25=Posparto, lactancia; 26=Quiere más hijos; 27=Embarazada; 28=Histerectomía; 30=OPOSICIÓN A USAR; 31=Entrevistada se opone; 32=Marido se opone; 33=Otros se oponen; 34=Prohibición religiosa; 40=FALTA DE CONOCIMIENTO; 41=No conoce método; 42=No conoce fuente; 50=RELACIONADO CON EL MÉTODO; 51=Problemas de salud; 52=Miedo a efectos secundarios; 53=Falta de acceso; 54=Muy costoso; 55=Uso inconveniente; 56=Interfiere con cuerpo; 96=Otro; 98=NS",vals:99
+2012,67,RE212232,RE212232.sav,138,V376,V376,Razón principal por la que no usaría método,haven_labelled_spss,"11=No en unión; 20=RELACIONADO CON FECUNDIDAD; 22=Sexo poco frecuente; 23=Menopausia, Histerectomía; 24=Subfecundidad, infertilidad; 25=Infertilidad del hombre; 26=Quiere más hijos; 30=OPOSICIÓN A USAR; 31=Entrevistada se opone; 32=Marido se opone; 33=Otros se oponen; 34=Prohibición religiosa; 40=FALTA DE CONOCIMIENTO; 41=No conoce método; 42=No conoce fuente; 50=RELACIONADO CON EL MÉTODO; 51=Problemas de salud; 52=Miedo a efectos secundarios; 53=Falta de acceso; 54=Muy costoso; 55=Uso inconveniente; 56=Interfiere con el cuerpo; 96=Otro; 98=NS",vals:99
+2012,67,RE212232,RE212232.sav,139,V376A,V376A,Usaría método si se casa,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,67,RE212232,RE212232.sav,140,V379,V379,Fuente conocida para cualquier método,haven_labelled_spss,11=Hospital MINSA; 12=Centro de salud MINSA; 13=Puesto de salud MINSA; 14=Promotor de salud MINSA; 15=Hospital ESSALUD; 16=Centro/Posta ESSALUD; 17=Hospital/otro FFAA y PNP; 18=Hospital/otro de gobierno local; 19=Otro gobierno; 21=Clínica privada; 22=Farmacia; 23=Médico privado; 24=Clínica/posta PF ONG; 25=Promotor de salud ONG; 31=Tienda/supermercado; 32=Iglesia; 33=Amigos/parientes; 95=Automedicación; 96=OTRO; 98=NS,vals:99
+2012,67,RE212232,RE212232.sav,141,V380,V380,Fuente conocida para cualquier método,haven_labelled_spss,"1=Clínica/Farmacia Gob.; 2=Hogar/Com part Gob.; 3=ONG; 4=Clínica/part privada; 5=Farmacia privada; 6=Tienda, iglesia, amigo; 7=Otro; 8=No sabe",vals:9
+2012,67,RE212232,RE212232.sav,142,V384A,V384A,Escuchó de PF en radio en últimos meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,143,V384B,V384B,Escuchó de PF en TV en últimos meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,144,V384C,V384C,Escuchó de PF en periódicos en últimos meses,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,145,V393,V393,Fue visitado por un trabajador de PF en los últimos 12m,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,146,V394,V394,Visitó instalaciones de salud en los últimos 12m,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,147,V395,V395,"En las instalaciones de salud, le dijeron son la PF",haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,148,V3A00A,V3A00A,Fuente de PF para no usuarios:  hospital MINSA,haven_labelled_spss,0=No; 1=Hospital MINSA,vals:9
+2012,67,RE212232,RE212232.sav,149,V3A00B,V3A00B,Fuente de PF para no usuarios: centro de salud MINSA,haven_labelled_spss,0=No; 1=Centro de salud MINSA,vals:9
+2012,67,RE212232,RE212232.sav,150,V3A00C,V3A00C,Fuente de PF para no usuarios:  clínica PF,haven_labelled_spss,0=No; 1=Clínica PF,vals:9
+2012,67,RE212232,RE212232.sav,151,V3A00D,V3A00D,Fuente de PF para no usuarios: clínica móvil pública,haven_labelled_spss,0=No; 1=Clínica móvil pública,vals:9
+2012,67,RE212232,RE212232.sav,152,V3A00E,V3A00E,Fuente de PF para no usuarios: trabajador de campo MINSA,haven_labelled_spss,0=No; 1=Trabajador de campo MINSA,vals:9
+2012,67,RE212232,RE212232.sav,153,V3A00F,V3A00F,Fuente de PF para no usuarios: posta médica MINSA,haven_labelled_spss,0=No; 1=Posta médica MINSA,vals:9
+2012,67,RE212232,RE212232.sav,154,V3A00G,V3A00G,Fuente de PF para no usuarios:  hospital ESSALUD,haven_labelled_spss,0=No; 1=Hospital ESSALUD,vals:9
+2012,67,RE212232,RE212232.sav,155,V3A00H,V3A00H,"Fuente de PF para no usuarios: centro, posta ESSALUD",haven_labelled_spss,"0=No; 1=Centro, posta ESSALUD",vals:9
+2012,67,RE212232,RE212232.sav,156,V3A00I,V3A00I,Fuente de PF para no usuarios: otro sector público,haven_labelled_spss,0=No; 1=Otro sector público,vals:9
+2012,67,RE212232,RE212232.sav,157,V3A00J,V3A00J,"Fuente de PF para no usuarios: hospital, clínica privada",haven_labelled_spss,"0=No; 1=Hospital, clínica privada",vals:9
+2012,67,RE212232,RE212232.sav,158,V3A00K,V3A00K,Fuente de PF para no usuarios:  farmacia privada,haven_labelled_spss,0=No; 1=Farmacia privada,vals:9
+2012,67,RE212232,RE212232.sav,159,V3A00L,V3A00L,Fuente de PF para no usuarios: médico privado,haven_labelled_spss,0=No; 1=Médico privado,vals:9
+2012,67,RE212232,RE212232.sav,160,V3A00M,V3A00M,Fuente de PF para no usuarios:  clínica móvil privada,haven_labelled_spss,0=No; 1=Clínica móvil privada,vals:9
+2012,67,RE212232,RE212232.sav,161,V3A00N,V3A00N,Fuente de PF para no usuarios: trabajador de campo,haven_labelled_spss,0=No; 1=Trabajador de campo,vals:9
+2012,67,RE212232,RE212232.sav,162,V3A00O,V3A00O,"Fuente de PF para no usuarios: clínica, posta PF ONG",haven_labelled_spss,"0=No; 1=Clínica, posta PF ONG",vals:9
+2012,67,RE212232,RE212232.sav,163,V3A00P,V3A00P,Fuente de PF para no usuarios: trabajador de salud ONG,haven_labelled_spss,0=No; 1=Trabajador de salud ONG,vals:9
+2012,67,RE212232,RE212232.sav,164,V3A00Q,V3A00Q,Fuente de PF para no usuarios: CS med sect priv,haven_labelled_spss,0=No; 1=CS med sect priv,vals:9
+2012,67,RE212232,RE212232.sav,165,V3A00R,V3A00R,Fuente de PF para no usuarios: otro med sect priv,haven_labelled_spss,0=No; 1=Otr med sect priv,vals:9
+2012,67,RE212232,RE212232.sav,166,V3A00S,V3A00S,Fuente de PF para no usuarios: tienda,haven_labelled_spss,0=No; 1=Tienda,vals:9
+2012,67,RE212232,RE212232.sav,167,V3A00T,V3A00T,Fuente de PF para no usuarios: iglesia,haven_labelled_spss,0=No; 1=Iglesia,vals:9
+2012,67,RE212232,RE212232.sav,168,V3A00U,V3A00U,"Fuente de PF para no usuarios: amigo, pariente",haven_labelled_spss,"0=No; 1=Amigo, pariente",vals:9
+2012,67,RE212232,RE212232.sav,169,V3A00V,V3A00V,Fuente de PF para no usuarios:  CS otr sect priv,haven_labelled_spss,0=No; 1=CS otr sect priv,vals:9
+2012,67,RE212232,RE212232.sav,170,V3A00W,V3A00W,Fuente de PF para no usuarios: CS otr sect priv,haven_labelled_spss,0=No; 1=CS otr sect priv,vals:9
+2012,67,RE212232,RE212232.sav,171,V3A00X,V3A00X,Fuente de PF para no usuarios: Otro,haven_labelled_spss,0=No; 1=Otro,vals:9
+2012,67,RE212232,RE212232.sav,172,V3A00Y,V3A00Y,Fuente de PF para no usuarios:  no fuente,haven_labelled_spss,0=No: conoce una fuente; 1=Sí: no conoce fuente,vals:9
+2012,67,RE212232,RE212232.sav,173,V3A00Z,V3A00Z,Fuente de PF para no usuarios: cualquier fuente,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,174,V3A01,V3A01,Dijo que esterilización significaría no tener más hijos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,67,RE212232,RE212232.sav,175,V3A02,V3A02,Dijo sobre efectos secundarios,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,176,V3A03,V3A03,Dijo sobre efectos secundarios por trabajador de salud o PF,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,177,V3A04,V3A04,Dijo como lidiar con efectos secundarios,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,178,V3A05,V3A05,Dijo de otros métodos de PF,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,179,V3A06,V3A06,Dijo de otros métodos de PF por trabajador de salud o de PF,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,67,RE212232,RE212232.sav,180,V3A07,V3A07,Primera fuente para método actual,haven_labelled_spss,11=Hospital MINSA; 12=Centro de salud MINSA; 13=Puesto de salud MINSA; 14=Promotor de salud MINSA; 15=Hospital ESSALUD; 16=Centro/Posta ESSALUD; 17=Hospital/otro FFAA y PNP; 18=Hospital/otro de gobierno local; 19=Otro de gobierno; 21=Clínica privada; 22=Farmacia; 23=Médico privado; 24=Clínica/posta PF ONG; 25=Promotor de salud ONG; 31=Tienda/supermercado; 32=Iglesia; 33=Amigos/parientes; 95=Automedicación; 96=OTRO; 97=Fuente no preguntada; 98=NS,vals:99
+2012,67,RE212232,RE212232.sav,181,V3A08A,V3A08A,Razón para no usar: No casado,haven_labelled_spss,0=No; 1=No casado,vals:9
+2012,67,RE212232,RE212232.sav,182,V3A08B,V3A08B,Razón para no usar: No tiene relaciones sexuales,haven_labelled_spss,0=No; 1=No tiene relaciones sexuales,vals:9
+2012,67,RE212232,RE212232.sav,183,V3A08C,V3A08C,Razón para no usar: Sexo poco frecuente,haven_labelled_spss,0=No; 1=Sexo poco frecuente,vals:9
+2012,67,RE212232,RE212232.sav,184,V3A08D,V3A08D,"Razón para no usar: Menopausia, histerectomía",haven_labelled_spss,"0=No; 1=Menopausia, histerectomía",vals:9
+2012,67,RE212232,RE212232.sav,185,V3A08E,V3A08E,"Razón para no usar: Infertilidad, subfecundidad",haven_labelled_spss,0=No; 1=Subfecunda/infecunda,vals:9
+2012,67,RE212232,RE212232.sav,186,V3A08F,V3A08F,Razón para no usar: Amenorrea postparto,haven_labelled_spss,0=No; 1=Amenorrea Posparto,vals:9
+2012,67,RE212232,RE212232.sav,187,V3A08G,V3A08G,Razón para no usar: Lactancia,haven_labelled_spss,0=No; 1=Lactancia,vals:9
+2012,67,RE212232,RE212232.sav,188,V3A08H,V3A08H,Razón para no usar: Fatalista,haven_labelled_spss,0=No; 1=Fatalista,vals:9
+2012,67,RE212232,RE212232.sav,189,V3A08I,V3A08I,Razón para no usar: Entrevistada se opone,haven_labelled_spss,0=No; 1=Entrevistada se opone,vals:9
+2012,67,RE212232,RE212232.sav,190,V3A08J,V3A08J,Razón para no usar: Marido/compañero se opone,haven_labelled_spss,0=No; 1=Esposo/compañero se opuso,vals:9
+2012,67,RE212232,RE212232.sav,191,V3A08K,V3A08K,Razón para no usar: Otros se oponen,haven_labelled_spss,0=No; 1=Otros se oponen,vals:9
+2012,67,RE212232,RE212232.sav,192,V3A08L,V3A08L,Razón para no usar: Prohibición religiosa,haven_labelled_spss,0=No; 1=Prohibición religiosa,vals:9
+2012,67,RE212232,RE212232.sav,193,V3A08M,V3A08M,Razón para no usar: No conoce métodos,haven_labelled_spss,0=No; 1=No conoce métodos,vals:9
+2012,67,RE212232,RE212232.sav,194,V3A08N,V3A08N,Razón para no usar: No conoce fuente,haven_labelled_spss,0=No; 1=No conoce fuente,vals:9
+2012,67,RE212232,RE212232.sav,195,V3A08O,V3A08O,Razón para no usar: Problemas de salud,haven_labelled_spss,0=No; 1=Problemas de salud,vals:9
+2012,67,RE212232,RE212232.sav,196,V3A08P,V3A08P,Razón para no usar: Miedo a efectos secundarios,haven_labelled_spss,0=No; 1=Miedo a efectos secundarios,vals:9
+2012,67,RE212232,RE212232.sav,197,V3A08Q,V3A08Q,Razón para no usar: Falta de acceso/demasiado lejos,haven_labelled_spss,0=No; 1=Falta de acceso/demasiado lejos,vals:9
+2012,67,RE212232,RE212232.sav,198,V3A08R,V3A08R,Razón para no usar: Muy costoso,haven_labelled_spss,0=No; 1=Muy costoso,vals:9
+2012,67,RE212232,RE212232.sav,199,V3A08S,V3A08S,Razón para no usar: Inconveniente para usar,haven_labelled_spss,0=No; 1=Inconveniente para usar,vals:9
+2012,67,RE212232,RE212232.sav,200,V3A08T,V3A08T,Razón para no usar: Interfiere con procesos normales del cuerpo,haven_labelled_spss,0=No; 1=Interfiere con procesos normales del cuerpo,vals:9
+2012,67,RE212232,RE212232.sav,201,V3A08U,V3A08U,Razón para no usar: Infertilidad del hombre,haven_labelled_spss,0=No; 1=Infertilidad del hombre,vals:9
+2012,67,RE212232,RE212232.sav,202,V3A08V,V3A08V,Razón para no usar: Especifica del país,haven_labelled_spss,0=No; 1=CS,vals:9
+2012,67,RE212232,RE212232.sav,203,V3A08W,V3A08W,Razón para no usar: Especifica del país,haven_labelled_spss,0=No; 1=CS,vals:9
+2012,67,RE212232,RE212232.sav,204,V3A08X,V3A08X,Razón para no usar: Otro,haven_labelled_spss,0=No; 1=Otro,vals:9
+2012,67,RE212232,RE212232.sav,205,V3A08Z,V3A08Z,Razón para no usar: No sabe,haven_labelled_spss,0=No; 1=No sabe,vals:9
+2012,67,RE212232,RE212232.sav,206,V3A09A,V3A09A,Cuántas píldoras obtuvo la última vez,haven_labelled_spss,998=No sabe,vals:999
+2012,67,RE212232,RE212232.sav,207,V3A09B,V3A09B,Cuántos condones obtuvo la última vez,haven_labelled_spss,998=No sabe,vals:999

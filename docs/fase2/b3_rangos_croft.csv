@@ -1,0 +1,5 @@
+year,kind,n_hijos,ancho_min_meses,ancho_max_meses
+2015,sin año,3,1,83
+2020,solo año,2,12,12
+2024,mes y año (recalculo),1,1,1
+2024,solo mes,2,100,210

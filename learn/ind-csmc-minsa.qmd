@@ -1,0 +1,40 @@
+---
+title: "csmc-tratamiento-minsa: tratamiento en un establecimiento del MINSA"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+Indicador `csmc-tratamiento-minsa` (`indicators/csmc-tratamiento-minsa/spec.yaml`, nivel E2). Los valores de esta pagina salen de los datos sinteticos.
+
+## 1. Proposito y firma
+
+`endes_ind_csmc_tratamiento_minsa(year, vault, rule, denominator, code8)`: tratamiento por depresion (`QS707 == 1`) **y** lugar en el MINSA (pregunta 708). La regla de armonizacion, el denominador y `code8` los fija el estudio. 2014-2021: `QS708` es texto de letras; 2023-2024: una variable 0/1 por lugar; **2022 se detiene** (Q036). El paso a paso usa `minsa-amplio`.
+
+## 2. Ejemplos (calculables a mano)
+
+2019 (`QS708` = "A", "", "E"): `minsa-amplio` = 2,4 / 6,0 = **0,4**; `minsa-primer-nivel` = 0,2167. 2023 (cuatro personas de peso 1; E, EA y AA en los tres tratados): amplio = 0,75, primer nivel = 0,5, `csmc-solo` = 0,25.
+
+## 3. Pseudocodigo
+
+1. Leer `QS707` y el lugar. 2. Lugar en el MINSA segun la regla. 3. Numerador tratado y en el MINSA. 4. Estimar.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2019; code8 <- "no"
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/ind_csmc_minsa.R
+```
+
+## 5. Empaquetado
+
+```{r}
+suppressWarnings(suppressMessages(endes_ind_csmc_tratamiento_minsa(2019, vault, "minsa-amplio", "all-15plus", "no")))[, 1:min(8, ncol(suppressWarnings(suppressMessages(endes_ind_csmc_tratamiento_minsa(2019, vault, "minsa-amplio", "all-15plus", "no")))))]
+```
+
+La prueba `r/tests/testthat/test-ind-*.R` comprueba que la funcion y el paso a paso dan la misma estimacion y el mismo error estandar.

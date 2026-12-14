@@ -1,0 +1,890 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2009,69,REC94,REC94.SAV,1,CASEID,CASEID,Identificación del Caso,character,"",""
+2009,69,REC94,REC94.SAV,2,IDX94,IDX94,Índice de historia de nacimiento,numeric,"",""
+2009,69,REC94,REC94.SAV,3,S411,S411,Meses en último chequeo prenatal,haven_labelled_spss,98=NS,vals:99
+2009,69,REC94,REC94.SAV,4,S412B,S412B,Midieron barriga,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,5,S412F,S412F,Escucharon latidos del corazón,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,6,S412G,S412G,Le hicieron prueba de VIH,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,7,S412BA,S412BA,Control de la primera vez que se llevó a cabo el análisis de orina,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2009,69,REC94,REC94.SAV,8,S412CA,S412CA,Control de la primera vez que se llevó a cabo el análisis de sangre,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2009,69,REC94,REC94.SAV,9,S412DA,S412DA,Control de la primera vez que se llevó a cabo el análisis de VIH-SIDA,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2009,69,REC94,REC94.SAV,10,S416AI,S416AI,Número de inyecciones de hierro,haven_labelled_spss,98=No sabe,vals:99
+2009,69,REC94,REC94.SAV,11,S421A,S421A,Razón por la cual no fue al hospital,haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliado a otro servicio de salud; 15=Personal daba malos tratos; 16=Falta de privacidad; 17=Compañero/familia se opuso; 18=Por tradición; 19=No era higiénico; 20=Desconfía; 21=Personal descuidado; 22=Lleno/congestionado; 23=No tenía dinero; 24=No le quisieron atender; 96=Otro; 98=No sabe,vals:99
+2009,69,REC94,REC94.SAV,12,S421B,S421B,Cuánto tiempo después de estar ahí dio a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=NS,vals:999
+2009,69,REC94,REC94.SAV,13,S423AA,S423AA,Complicaciones en el parto: trabajo de parto prolongado,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,14,S423AB,S423AB,Complicaciones en el parto: sangrado excesivo,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,15,S423AC,S423AC,Complicaciones en el parto: fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,16,S423AD,S423AD,Complicaciones en el parto: convulsiones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,17,S423AE,S423AE,Complicaciones en el parto: Otro,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,18,S424D,S424D,Fue inscrito en municipalidad o RENIEC,haven_labelled_spss,1=Sí y muestra partida de nacimiento; 2=Sí y no muestra partida de nacimiento; 3=No; 8=No sabe,vals:9
+2009,69,REC94,REC94.SAV,19,S424F,S424F,Partida tiene Código Único de Identidad,haven_labelled_spss,1=Sí; 2=No,vals:9
+2009,69,REC94,REC94.SAV,20,S424FN,S424FN,Codigo Unico de Identidad,numeric,"",""
+2009,69,REC94,REC94.SAV,21,S425,S425,Le dieron algo en biberón al niño(a),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,69,REC94,REC94.SAV,22,S425A,S425A,Entrevistada estaba afiliada al seguro materno-infantil,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,23,S425B,S425B,Estaba afiliada a Seguro Integral de Salud,haven_labelled_spss,"0=No; 1=Sí  (<2008), sí y mostró tarjeta (2008); 2=Sí, no mostró tarjeta; 8=No sabe",vals:9
+2009,69,REC94,REC94.SAV,24,S425C1,S425C1,Código de afiliación -1 SIS,character,"",""
+2009,69,REC94,REC94.SAV,25,S425C2,S425C2,Código de afiliación -2 SIS,character,"",""
+2009,69,REC94,REC94.SAV,26,S425C3,S425C3,Código de afiliación -3 SIS,character,"",""
+2009,69,REC94,REC94.SAV,27,S425CD,S425CD,Día afiliación seguro integral,haven_labelled,98=Otras respuestas,""
+2009,69,REC94,REC94.SAV,28,S425CM,S425CM,Mes afiliación seguro integral,haven_labelled,98=Otras respuestas,""
+2009,69,REC94,REC94.SAV,29,S425CY,S425CY,Año afiliación seguro integral,haven_labelled,9998=Otras respuestas,""
+2009,69,REC94,REC94.SAV,30,S426A,S426A,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,31,S426B,S426B,Complicaciones después del parto: pérdida de conocimiento,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,32,S426C,S426C,"Complicaciones después del parto: fiebre, escalofríos",haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,33,S426D,S426D,Complicaciones después del parto: infección en los senos,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,34,S426E,S426E,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,35,S426F,S426F,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,36,S426G,S426G,Complicaciones después del parto: pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,37,S426B1,S426B1,Recibió atención médica en las complicaciones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,38,S435,S435,Razón por la cual no amamantó,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 96=No sabe,vals:99
+2009,69,REC94,REC94.SAV,39,S436C,S436C,Contacto piel a piel con ud inmediatamente después que nació,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,40,S440,S440,Razón por la cual dejó de darle pecho,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Empezó a usar anticonceptivos; 96=No sabe,vals:99
+2009,69,REC94,REC94.SAV,41,S441,S441,Recibió capacitación sobre lactancia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,69,REC94,REC94.SAV,42,S442,S442,Dónde la capacitaron sobre lactancia,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Centro de salud MINSA; 25=Posta médica MINSA; 26=Centro/Posta ESSALUD; 31=Clínica privada; 32=Médico privado; 33=Casa de partera; 96=Otro,vals:99
+2009,69,REC94,REC94.SAV,43,S446AA,S446AA,Con cuánto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2009,69,REC94,REC94.SAV,44,S446AB,S446AB,Dónde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2009,69,REC94,REC94.SAV,45,S446A,S446A,Agregó azúcar a algún alimento del bebé,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,69,REC94,REC94.SAV,46,S447,S447,Se agregó azúcar algun alimento líquido ayer,haven_labelled,0=No; 1=Sí; 8=No sabe,""
+2009,69,REC94,REC94.SAV,47,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2009,69,REC94,REC94.SAV,48,S448B,S448B,Donde guardó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2010,69,REC94,REC94.SAV,1,CASEID,CASEID,Identificación del Caso,character,"",""
+2010,69,REC94,REC94.SAV,2,IDX94,IDX94,Índice de historia de nacimiento,numeric,"",""
+2010,69,REC94,REC94.SAV,3,S410B,S410B,Meses en último chequeo prenatal,haven_labelled_spss,98=NS,vals:99
+2010,69,REC94,REC94.SAV,4,S411B,S411B,Midieron barriga,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,5,S411F,S411F,Escucharon latidos del corazón,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,6,S411G,S411G,Le hicieron prueba de sífilis,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,7,S411H,S411H,Le hicieron prueba de VIH,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,8,S411BA,S411BA,Control de la primera vez que se llevó a cabo el análisis de orina,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2010,69,REC94,REC94.SAV,9,S411CA,S411CA,Control de la primera vez que se llevó a cabo el análisis de sangre,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2010,69,REC94,REC94.SAV,10,S411DA,S411DA,Control de la primera vez que se llevó a cabo el análisis de sífilis,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2010,69,REC94,REC94.SAV,11,S411EA,S411EA,Control de la primera vez que se llevó a cabo el análisis de VIH-SIDA,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2010,69,REC94,REC94.SAV,12,S413,S413,Durante  el embarazo Ud. estaba afiliadada al Seguro Integral de Salud o Materno-Infantil,haven_labelled_spss,0=No; 1=Si,vals:9
+2010,69,REC94,REC94.SAV,13,S422I,S422I,Número de inyecciones de hierro,haven_labelled_spss,98=No sabe,vals:99
+2010,69,REC94,REC94.SAV,14,S426B,S426B,Razón por la cual no fue al hospital,haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliado a otro servicio de salud; 15=Personal daba malos tratos; 16=Falta de privacidad; 17=Compañero/familia se opuso; 18=Por tradición; 19=No era higiénico; 20=Desconfía; 21=Personal descuidado; 22=Lleno/congestionado; 23=No tenía dinero; 24=No le quisieron atender; 25=Parto se adelanto cuando hiba camino a establecimiento de salud; 96=Otro; 98=No sabe,vals:99
+2010,69,REC94,REC94.SAV,15,S426D,S426D,Cuánto tiempo después de estar ahí dio a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=NS,vals:999
+2010,69,REC94,REC94.SAV,16,S426E,S426E,Cuánto tiempo después de estar en el establecimiento de salud fue examinada,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=NS,vals:999
+2010,69,REC94,REC94.SAV,17,S426GA,S426GA,Complicaciones en el parto: trabajo de parto prolongado,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,18,S426GB,S426GB,Complicaciones en el parto: sangrado excesivo,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,19,S426GC,S426GC,Complicaciones en el parto: fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,20,S426GD,S426GD,Complicaciones en el parto: convulsiones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,21,S426GE,S426GE,Complicaciones en el parto: Otro,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,22,S430C,S430C,Registró a su hijo en la municipalidad o RENIEC,haven_labelled_spss,"0=No; 1=Sí  (<2008), o sí y mostró partida de nacimiento (2008)/DNI; 2=Sí, no mostró partida de nacimiento/DNI; 8=NS",vals:9
+2010,69,REC94,REC94.SAV,23,S430D,S430D,Verificación si partida de nacimiento tiene un número (CUI),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,69,REC94,REC94.SAV,24,S430DN,S430DN,Código Unico de Identidad,numeric,"",""
+2010,69,REC94,REC94.SAV,25,S431A,S431A,Le dieron algo en biberón al niño(a),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,69,REC94,REC94.SAV,26,S425A,S425A,Entrevistada estaba afiliada al seguro materno-infantil,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,27,S432,S432,Estaba afiliada a Seguro Integral de Salud,haven_labelled_spss,"0=No; 1=Sí  (<2008), sí y mostró tarjeta (2008); 2=Sí, no mostró tarjeta; 8=No sabe",vals:9
+2010,69,REC94,REC94.SAV,28,S432A1,S432A1,Código de afiliación -1 SIS,character,"",""
+2010,69,REC94,REC94.SAV,29,S432A2,S432A2,Código de afiliación -2 SIS,character,"",""
+2010,69,REC94,REC94.SAV,30,S432A3,S432A3,Código de afiliación -3 SIS,character,"",""
+2010,69,REC94,REC94.SAV,31,S432AD,S432AD,Día de afiliación a seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2010,69,REC94,REC94.SAV,32,S432AM,S432AM,Mes de afiliación a seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2010,69,REC94,REC94.SAV,33,S432AY,S432AY,Año de afiliación a seguro integral de salud,haven_labelled,9998=Otras respuestas,""
+2010,69,REC94,REC94.SAV,34,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,35,S427DB,S427DB,Complicaciones después del parto: pérdida de conocimiento,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,36,S427DC,S427DC,"Complicaciones después del parto: fiebre, escalofríos",haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,37,S427DD,S427DD,Complicaciones después del parto: infección en los senos,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,38,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,39,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,40,S427DG,S427DG,Complicaciones después del parto: pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,41,S427F,S427F,Recibió atención médica en las complicaciones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,42,S435,S435,Razón por la cual no amamantó,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 96=No sabe,vals:99
+2010,69,REC94,REC94.SAV,43,S436C,S436C,Contacto piel a piel con ud inmediatamente después que nació,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,44,S440,S440,Razón por la cual dejó de darle pecho,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Empezó a usar anticonceptivos; 12=Niño quería sólo pecho; 96=No sabe,vals:99
+2010,69,REC94,REC94.SAV,45,S441,S441,Recibió capacitación sobre lactancia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,69,REC94,REC94.SAV,46,S442,S442,Dónde la capacitaron sobre lactancia,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Centro de salud MINSA; 25=Posta médica MINSA; 26=Centro/Posta ESSALUD; 27=Hospital/otro de la municipalidad; 31=Clínica privada; 32=Médico privado; 33=Casa de partera; 41=Clínica/posta de ONG; 42=Hospital/otro de la iglesia; 96=Otro,vals:99
+2010,69,REC94,REC94.SAV,47,S446AA,S446AA,Con cuánto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2010,69,REC94,REC94.SAV,48,S446AB,S446AB,Dónde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2010,69,REC94,REC94.SAV,49,S446A,S446A,Agregó azúcar a algún alimento del bebé,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,69,REC94,REC94.SAV,50,S447,S447,Agregó azúcar a algún alimento del bebé el día de ayer,haven_labelled,0=No; 1=Sí; 8=NS,""
+2010,69,REC94,REC94.SAV,51,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2010,69,REC94,REC94.SAV,52,S448B,S448B,Donde guardó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2011,69,REC94,REC94.sav,1,CASEID,CASEID,Case Identification,character,"",""
+2011,69,REC94,REC94.sav,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2011,69,REC94,REC94.sav,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2011,69,REC94,REC94.sav,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,8,S411BA,S411BA,Control when first urine test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2011,69,REC94,REC94.sav,9,S411CA,S411CA,Control when first blood test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2011,69,REC94,REC94.sav,10,S411DA,S411DA,Control when first Sifilis test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2011,69,REC94,REC94.sav,11,S411EA,S411EA,Control when first HIV/AIDS test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2011,69,REC94,REC94.sav,12,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,13,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2011,69,REC94,REC94.sav,14,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2011,69,REC94,REC94.sav,15,S426D,S426D,How long after being at health facility delivery took place,haven_labelled_spss,100=Zero hours; 101=One hour; 200=Zero days; 201=One day; 300=Zero weeks; 301=One week; 998=DK,vals:999
+2011,69,REC94,REC94.sav,16,S426E,S426E,How long after being at health facillity,haven_labelled_spss,100=Zero hours; 101=One hour; 200=Zero days; 201=One day; 300=Zero weeks; 301=One week; 998=DK,vals:999
+2011,69,REC94,REC94.sav,17,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,18,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,19,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,20,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,21,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,22,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2011,69,REC94,REC94.sav,23,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,69,REC94,REC94.sav,24,S430DN,S430DN,Codigo Unico de Identidad,numeric,"",""
+2011,69,REC94,REC94.sav,25,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,69,REC94,REC94.sav,26,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,27,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2011,69,REC94,REC94.sav,28,S432A1,S432A1,Code afiliation -1 SIS,character,"",""
+2011,69,REC94,REC94.sav,29,S432A2,S432A2,Code afiliation -2 SIS,character,"",""
+2011,69,REC94,REC94.sav,30,S432A3,S432A3,Code afiliation -3 SIS,character,"",""
+2011,69,REC94,REC94.sav,31,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2011,69,REC94,REC94.sav,32,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2011,69,REC94,REC94.sav,33,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2011,69,REC94,REC94.sav,34,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,35,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,36,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,37,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,38,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,39,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,40,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,41,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,42,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2011,69,REC94,REC94.sav,43,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,44,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2011,69,REC94,REC94.sav,45,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,69,REC94,REC94.sav,46,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2011,69,REC94,REC94.sav,47,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2011,69,REC94,REC94.sav,48,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2011,69,REC94,REC94.sav,49,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,69,REC94,REC94.sav,50,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2011,69,REC94,REC94.sav,51,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2011,69,REC94,REC94.sav,52,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2012,69,REC94,REC94.sav,1,CASEID,CASEID,Identificación de la mujer,character,"",""
+2012,69,REC94,REC94.sav,2,IDX94,IDX94,Índice de historia de nacimiento,numeric,"",""
+2012,69,REC94,REC94.sav,3,S410B,S410B,Meses en último chequeo prenatal,haven_labelled_spss,98=NS,vals:99
+2012,69,REC94,REC94.sav,4,S411B,S411B,Le midieron barriga,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,5,S411F,S411F,Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,6,S411G,S411G,Le hicieron prueba de sífilis,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,7,S411H,S411H,Le hicieron prueba de VIH,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,8,S411BA,S411BA,Control de la primera vez que se llevó a cabo el análisis de orina,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2012,69,REC94,REC94.sav,9,S411CA,S411CA,Control de la primera vez que se llevó a cabo el análisis de sangre,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2012,69,REC94,REC94.sav,10,S411DA,S411DA,Control de la primera vez que se llevó a cabo el análisis de sífilis,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2012,69,REC94,REC94.sav,11,S411EA,S411EA,Control de la primera vez que se llevó a cabo el análisis de VIH-SIDA,haven_labelled,"1=Primera; 2=Segunda; 3=Tercera o después; 8=NS, No recuerda",""
+2012,69,REC94,REC94.sav,12,S413,S413,Durante  el embarazo Ud. estaba afiliadada al Seguro Integral de Salud o Materno-Infantil,haven_labelled_spss,0=No; 1=Si,vals:9
+2012,69,REC94,REC94.sav,13,S422I,S422I,Número de inyecciones de hierro,haven_labelled_spss,98=No sabe,vals:99
+2012,69,REC94,REC94.sav,14,S426B,S426B,Razón por la cual no fue al hospital,haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliado a otro servicio de salud; 15=Personal daba malos tratos; 16=Falta de privacidad; 17=Compañero/familia se opuso; 18=Por tradición; 19=No era higiénico; 20=Desconfía; 21=Personal descuidado; 22=Lleno/congestionado; 23=No tenía dinero; 24=No le quisieron atender; 25=Parto se adelanto cuando hiba camino a establecimiento de salud; 96=Otro; 98=No sabe,vals:99
+2012,69,REC94,REC94.sav,15,S426D,S426D,Cuánto tiempo después de estar ahí dio a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=NS,vals:999
+2012,69,REC94,REC94.sav,16,S426E,S426E,Cuánto tiempo después de estar en el establecimiento de salud fue examinada,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=NS,vals:999
+2012,69,REC94,REC94.sav,17,S426GA,S426GA,Complicaciones en el parto: trabajo de parto prolongado,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,18,S426GB,S426GB,Complicaciones en el parto: sangrado excesivo despues del parto,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,19,S426GC,S426GC,Complicaciones en el parto: fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,20,S426GD,S426GD,Complicaciones en el parto: convulsiones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,21,S426GE,S426GE,Complicaciones en el parto: Otro,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,22,S430C,S430C,Registró a su hijo en la municipalidad o RENIEC,haven_labelled_spss,"0=No; 1=Sí  (<2008), o sí y mostró partida de nacimiento (2008)/DNI; 2=Sí, no mostró partida de nacimiento/DNI; 8=NS",vals:9
+2012,69,REC94,REC94.sav,23,S430D,S430D,Verificación si partida de nacimiento tiene un número (CUI),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,69,REC94,REC94.sav,24,S430DN,S430DN,Código Unico de Identidad,numeric,"",""
+2012,69,REC94,REC94.sav,25,S431A,S431A,Le dieron algo en biberón al niño(a),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,69,REC94,REC94.sav,26,S425A,S425A,Entrevistada estaba afiliada al seguro materno-infantil,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,27,S432,S432,Estaba afiliada a Seguro Integral de Salud,haven_labelled_spss,"0=No; 1=Sí  (<2008), sí y mostró tarjeta (2008); 2=Sí, no mostró tarjeta; 8=No sabe",vals:9
+2012,69,REC94,REC94.sav,28,S432A1,S432A1,Código de afiliación -1 SIS,character,"",""
+2012,69,REC94,REC94.sav,29,S432A2,S432A2,Código de afiliación -2 SIS,character,"",""
+2012,69,REC94,REC94.sav,30,S432A3,S432A3,Código de afiliación -3 SIS,character,"",""
+2012,69,REC94,REC94.sav,31,S432AD,S432AD,Día de afiliación a seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2012,69,REC94,REC94.sav,32,S432AM,S432AM,Mes de afiliación a seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2012,69,REC94,REC94.sav,33,S432AY,S432AY,Año de afiliación a seguro integral de salud,haven_labelled,9998=Otras respuestas,""
+2012,69,REC94,REC94.sav,34,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,35,S427DB,S427DB,Complicaciones después del parto: pérdida de conocimiento,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,36,S427DC,S427DC,"Complicaciones después del parto: fiebre, escalofríos",haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,37,S427DD,S427DD,Complicaciones después del parto: infección en los senos,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,38,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,39,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,40,S427DG,S427DG,Complicaciones después del parto: pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,41,S427F,S427F,Recibió atención médica en las complicaciones,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,42,S435,S435,Razón por la cual no amamantó,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 96=No sabe,vals:99
+2012,69,REC94,REC94.sav,43,S436C,S436C,Contacto piel a piel con ud inmediatamente después que nació,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,44,S440,S440,Razón por la cual dejó de darle pecho,haven_labelled_spss,1=Madre enferma; 2=Niño enfermo/débil; 3=Niño murió; 4=Problema de succión en el niño; 5=Problema de succión de pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Empezó a usar anticonceptivos; 12=Niño quería sólo pecho; 96=No sabe,vals:99
+2012,69,REC94,REC94.sav,45,S441,S441,Recibió capacitación sobre lactancia,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,69,REC94,REC94.sav,46,S442,S442,Dónde la capacitaron sobre lactancia,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Centro de salud MINSA; 25=Posta médica MINSA; 26=Centro/Posta ESSALUD; 27=Hospital/otro de la municipalidad; 31=Clínica privada; 32=Médico privado; 33=Casa de partera; 41=Clínica/posta de ONG; 42=Hospital/otro de la iglesia; 96=Otro,vals:99
+2012,69,REC94,REC94.sav,47,S446AA,S446AA,Con cuánto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2012,69,REC94,REC94.sav,48,S446AB,S446AB,Dónde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2012,69,REC94,REC94.sav,49,S446A,S446A,Agregó azúcar a algún alimento del bebé,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,69,REC94,REC94.sav,50,S447,S447,Agregó azúcar a algún alimento del bebé el día de ayer,haven_labelled,0=No; 1=Sí; 8=NS,""
+2012,69,REC94,REC94.sav,51,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=NS,vals:999
+2012,69,REC94,REC94.sav,52,S448B,S448B,Donde guardó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=NS,vals:9
+2013,69,REC94,REC94.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2013,69,REC94,REC94.SAV,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2013,69,REC94,REC94.SAV,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2013,69,REC94,REC94.SAV,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,8,S411BA,S411BA,Control when first urine test took place,numeric,"",""
+2013,69,REC94,REC94.SAV,9,S411CA,S411CA,Control when first blood test took place,numeric,"",""
+2013,69,REC94,REC94.SAV,10,S411DA,S411DA,Control when first Sifilis test took place,numeric,"",""
+2013,69,REC94,REC94.SAV,11,S411EA,S411EA,Control when first HIV/AIDS test took place,numeric,"",""
+2013,69,REC94,REC94.SAV,12,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,13,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2013,69,REC94,REC94.SAV,14,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2013,69,REC94,REC94.SAV,15,S426D,S426D,How long after being at health facility delivery took place,haven_labelled_spss,100=Zero hours; 101=One hour; 200=Zero days; 201=One day; 300=Zero weeks; 301=One week; 998=DK,vals:999
+2013,69,REC94,REC94.SAV,16,S426E,S426E,How long after being at health facillity,haven_labelled_spss,100=Zero hours; 101=One hour; 200=Zero days; 201=One day; 300=Zero weeks; 301=One week; 998=DK,vals:999
+2013,69,REC94,REC94.SAV,17,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,18,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,19,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,20,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,21,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,22,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2013,69,REC94,REC94.SAV,23,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,24,S430DN,S430DN,Codigo Unico de Identidad,numeric,"",""
+2013,69,REC94,REC94.SAV,25,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,26,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,27,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2013,69,REC94,REC94.SAV,28,S432A1,S432A1,Code afiliation -1 SIS,character,"",""
+2013,69,REC94,REC94.SAV,29,S432A2,S432A2,Code afiliation -2 SIS,character,"",""
+2013,69,REC94,REC94.SAV,30,S432A3,S432A3,Code afiliation -3 SIS,character,"",""
+2013,69,REC94,REC94.SAV,31,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2013,69,REC94,REC94.SAV,32,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2013,69,REC94,REC94.SAV,33,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2013,69,REC94,REC94.SAV,34,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,35,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,36,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,37,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,38,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,39,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,40,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,41,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,42,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2013,69,REC94,REC94.SAV,43,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,44,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2013,69,REC94,REC94.SAV,45,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,69,REC94,REC94.SAV,46,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2013,69,REC94,REC94.SAV,47,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2013,69,REC94,REC94.SAV,48,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,49,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,69,REC94,REC94.SAV,50,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2013,69,REC94,REC94.SAV,51,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2013,69,REC94,REC94.SAV,52,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2014,69,REC94,REC94.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2014,69,REC94,REC94.SAV,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2014,69,REC94,REC94.SAV,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2014,69,REC94,REC94.SAV,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,8,S411BA,S411BA,Control when first urine test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2014,69,REC94,REC94.SAV,9,S411CA,S411CA,Control when first blood test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2014,69,REC94,REC94.SAV,10,S411DA,S411DA,Control when first Sifilis test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2014,69,REC94,REC94.SAV,11,S411EA,S411EA,Control when first HIV/AIDS test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2014,69,REC94,REC94.SAV,12,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,13,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2014,69,REC94,REC94.SAV,14,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2014,69,REC94,REC94.SAV,15,S426E,S426E,Nacio por operacion cesarea,haven_labelled_spss,1=Si; 2=No,vals:9
+2014,69,REC94,REC94.SAV,16,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,17,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,18,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,19,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,20,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,21,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2014,69,REC94,REC94.SAV,22,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,69,REC94,REC94.SAV,23,S430DN,S430DN,Codigo Unico de Identidad,numeric,"",""
+2014,69,REC94,REC94.SAV,24,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,69,REC94,REC94.SAV,25,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,26,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2014,69,REC94,REC94.SAV,27,S432A1,S432A1,Code afiliation -1 SIS,character,"",""
+2014,69,REC94,REC94.SAV,28,S432A2,S432A2,Code afiliation -2 SIS,character,"",""
+2014,69,REC94,REC94.SAV,29,S432A3,S432A3,Code afiliation -3 SIS,character,"",""
+2014,69,REC94,REC94.SAV,30,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2014,69,REC94,REC94.SAV,31,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2014,69,REC94,REC94.SAV,32,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2014,69,REC94,REC94.SAV,33,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,34,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,35,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,36,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,37,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,38,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,39,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,40,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,41,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2014,69,REC94,REC94.SAV,42,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,43,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2014,69,REC94,REC94.SAV,44,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2014,69,REC94,REC94.SAV,45,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2014,69,REC94,REC94.SAV,46,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2014,69,REC94,REC94.SAV,47,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2014,69,REC94,REC94.SAV,48,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,69,REC94,REC94.SAV,49,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2014,69,REC94,REC94.SAV,50,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2014,69,REC94,REC94.SAV,51,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2015,69,REC94,REC94.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2015,69,REC94,REC94.SAV,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2015,69,REC94,REC94.SAV,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2015,69,REC94,REC94.SAV,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,8,S411BA,S411BA,Control when first urine test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2015,69,REC94,REC94.SAV,9,S411CA,S411CA,Control when first blood test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2015,69,REC94,REC94.SAV,10,S411DA,S411DA,Control when first Sifilis test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2015,69,REC94,REC94.SAV,11,S411EA,S411EA,Control when first HIV/AIDS test took place,haven_labelled,1=First; 2=Second; 3=Third or later; 8=DK/Don't remember,""
+2015,69,REC94,REC94.SAV,12,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,13,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2015,69,REC94,REC94.SAV,14,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2015,69,REC94,REC94.SAV,15,S426E,S426E,La cesarea fue programada,haven_labelled_spss,1=Si; 2=No,vals:9
+2015,69,REC94,REC94.SAV,16,S426FA,S426FA,Cuanto tiempo transcurrió desde que decidió ir hasta que llegó al establecimiento para dara a luz,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2015,69,REC94,REC94.SAV,17,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establ. hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2015,69,REC94,REC94.SAV,18,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,19,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,20,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,21,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,22,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,23,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2015,69,REC94,REC94.SAV,24,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,69,REC94,REC94.SAV,25,S430DN,S430DN,Codigo Unico de Identidad,numeric,"",""
+2015,69,REC94,REC94.SAV,26,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,69,REC94,REC94.SAV,27,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,28,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2015,69,REC94,REC94.SAV,29,S432A1,S432A1,Code afiliation -1 SIS,character,"",""
+2015,69,REC94,REC94.SAV,30,S432A2,S432A2,Code afiliation -2 SIS,character,"",""
+2015,69,REC94,REC94.SAV,31,S432A3,S432A3,Code afiliation -3 SIS,character,"",""
+2015,69,REC94,REC94.SAV,32,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2015,69,REC94,REC94.SAV,33,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2015,69,REC94,REC94.SAV,34,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2015,69,REC94,REC94.SAV,35,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,36,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,37,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,38,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,39,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,40,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,41,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,42,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,43,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2015,69,REC94,REC94.SAV,44,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,45,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2015,69,REC94,REC94.SAV,46,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2015,69,REC94,REC94.SAV,47,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2015,69,REC94,REC94.SAV,48,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2015,69,REC94,REC94.SAV,49,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2015,69,REC94,REC94.SAV,50,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,69,REC94,REC94.SAV,51,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2015,69,REC94,REC94.SAV,52,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2015,69,REC94,REC94.SAV,53,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2016,69,REC94,REC94.SAV,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2016,69,REC94,REC94.SAV,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2016,69,REC94,REC94.SAV,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,8,S411BA,S411BA,Control when first urine test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2016,69,REC94,REC94.SAV,9,S411CA,S411CA,Control when first blood test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2016,69,REC94,REC94.SAV,10,S411DA,S411DA,Control when first Sifilis test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2016,69,REC94,REC94.SAV,11,S411EA,S411EA,Control when first HIV/AIDS test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2016,69,REC94,REC94.SAV,12,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,13,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2016,69,REC94,REC94.SAV,14,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2016,69,REC94,REC94.SAV,15,S426E,S426E,La cesarea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2016,69,REC94,REC94.SAV,16,S426FA,S426FA,Cuanto tiempo transcurrió desde que decidió ir hasta que llegó al establecimiento para dara a luz,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2016,69,REC94,REC94.SAV,17,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establ. hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2016,69,REC94,REC94.SAV,18,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,19,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,20,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,21,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,22,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,23,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2016,69,REC94,REC94.SAV,24,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,25,S430DN,S430DN,Codigo Unico de Identidad,numeric,"",""
+2016,69,REC94,REC94.SAV,26,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,27,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,28,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2016,69,REC94,REC94.SAV,29,S432A1,S432A1,Code afiliation -1 SIS,character,"",""
+2016,69,REC94,REC94.SAV,30,S432A2,S432A2,Code afiliation -2 SIS,character,"",""
+2016,69,REC94,REC94.SAV,31,S432A3,S432A3,Code afiliation -3 SIS,character,"",""
+2016,69,REC94,REC94.SAV,32,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2016,69,REC94,REC94.SAV,33,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2016,69,REC94,REC94.SAV,34,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2016,69,REC94,REC94.SAV,35,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,36,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,37,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,38,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,39,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,40,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,41,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,42,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,43,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2016,69,REC94,REC94.SAV,44,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,45,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2016,69,REC94,REC94.SAV,46,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2016,69,REC94,REC94.SAV,47,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2016,69,REC94,REC94.SAV,48,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2016,69,REC94,REC94.SAV,49,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,50,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,69,REC94,REC94.SAV,51,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2016,69,REC94,REC94.SAV,52,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2016,69,REC94,REC94.SAV,53,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,1,CASEID,CASEID,Case Identification,character,"",""
+2017,69,REC94,REC94.SAV,2,IDX94,IDX94,Index to birth history,numeric,"",""
+2017,69,REC94,REC94.SAV,3,S410B,S410B,Months last prenatal check-up,haven_labelled_spss,98=DK,vals:99
+2017,69,REC94,REC94.SAV,4,S411B,S411B,Measure stomach,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,5,S411F,S411F,Check baby's heart beats,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,6,S411G,S411G,Took Sifilis test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,7,S411H,S411H,Took VIH test,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,8,S411I,S411I,Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,9,S411J,S411J,Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,10,S411K,S411K,Le enseñaron como preprarar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,11,S411L,S411L,Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,12,S411BA,S411BA,Control when first urine test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2017,69,REC94,REC94.SAV,13,S411CA,S411CA,Control when first blood test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2017,69,REC94,REC94.SAV,14,S411DA,S411DA,Control when first Sifilis test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2017,69,REC94,REC94.SAV,15,S411EA,S411EA,Control when first HIV/AIDS test took place,haven_labelled_spss,98=DK/Don't remember,vals:99
+2017,69,REC94,REC94.SAV,16,S413,S413,During pregnancy say in: SIS or Maternal Health Insurence,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,17,S422I,S422I,Number of iron injections,haven_labelled_spss,98=No sabe,vals:99
+2017,69,REC94,REC94.SAV,18,S426B,S426B,Reason didn't go to hospital,haven_labelled_spss,11=No health facility in locality; 12=Too far away; 13=There were no health personnel; 14=Was member of other health plan; 15=Personnel didn't treat patients well; 16=Lack of privacy; 17=Partner/family opposed; 18=It is customary; 19=Place was not clean; 20=Mistrust; 21=Personnel is not professional; 22=Crowded/congested; 23=Din't have money; 24=Was not accepted at facility; 25=Advance bitrh when go to health facility; 96=Other; 98=Don't know,vals:99
+2017,69,REC94,REC94.SAV,19,S426E,S426E,La cesarea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2017,69,REC94,REC94.SAV,20,S426FA,S426FA,Cuanto tiempo transcurrió desde que decidió ir hasta que llegó al establecimiento para dara a luz,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2017,69,REC94,REC94.SAV,21,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establ. hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=una hora; 200=cero dias; 201=un dia; 300=cero semanas; 301=una semana; 998=No sabe,vals:999
+2017,69,REC94,REC94.SAV,22,S426GA,S426GA,Delivery complications: prolonged labor,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,23,S426GB,S426GB,Delivery complications: excesive bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,24,S426GC,S426GC,Delivery complications: fever with vaginal bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,25,S426GD,S426GD,Delivery complications: convulsions,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,26,S426GE,S426GE,Delivery complications: other,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,27,S430C,S430C,Was child registered at municipality,haven_labelled_spss,"0=No; 1=Yes (<2008), or yes and shows birth certificate (2008); 2=Yes, doesn't show birth certificate; 8=DK",vals:9
+2017,69,REC94,REC94.SAV,28,S430D,S430D,Verification if birth certificate has a number (CUI),haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,29,S431A,S431A,Was given with a nipple after birth,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,30,S425A,S425A,Respondent was member of the maternal health insurance,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,31,S432,S432,Respondent was member of regular health insurance,haven_labelled_spss,"0=No; 1=Yes (<2008), Yes and shows card (2008); 2=Yes, doesn't show card; 8=Don't know",vals:9
+2017,69,REC94,REC94.SAV,32,S432AD,S432AD,Day afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2017,69,REC94,REC94.SAV,33,S432AM,S432AM,Month afiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2017,69,REC94,REC94.SAV,34,S432AY,S432AY,Year afiliation integral health insurance,haven_labelled,9998=Otras respuestas,""
+2017,69,REC94,REC94.SAV,35,S427DA,S427DA,Complications after delivery: intense bleeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,36,S427DB,S427DB,Complications after delivery: loss of concience,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,37,S427DC,S427DC,"Complications after delivery: fever, chills",haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,38,S427DD,S427DD,Complications after delivery: breast infection,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,39,S427DE,S427DE,Complications after delivery: pain when urinating,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,40,S427DF,S427DF,Complications after delivery: vaginal discharge,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,41,S427DG,S427DG,Complications after delivery: involuntary loss of urine,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,42,S427F,S427F,Received medical attention for complications,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,43,S435,S435,Reason did not breastfed,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 96=Don't know,vals:99
+2017,69,REC94,REC94.SAV,44,S436C,S436C,Contact child skin with mother's after birth,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,45,S440,S440,Reason stopped breastfeeding,haven_labelled_spss,1=Mother sick; 2=Child sick/weak; 3=Child died; 4=Child has problem sucking; 5=Nipple/breast problem; 6=Not enough milk; 7=Mother working; 8=Child refused; 9=Weaning age; 10=Became pregnant; 11=Started using contraception; 12=Child only want chest; 96=Don't know,vals:99
+2017,69,REC94,REC94.SAV,46,S441,S441,Received training on breastfeeding,haven_labelled_spss,0=No; 1=Yes,vals:9
+2017,69,REC94,REC94.SAV,47,S442,S442,Where breastfeeding training took place,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Health center MINSA; 25=Health post MINSA; 26=Center/post ESSALUD; 27=Hospital/Other Local Government; 31=Private clinic; 32=Private doctor; 33=Traditional birth attendant home; 41=NGO Clinic/post; 42=Church Hospital/Other; 96=Other,vals:99
+2017,69,REC94,REC94.SAV,48,S446AA,S446AA,Time in advance bottle food for baby was prepared,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2017,69,REC94,REC94.SAV,49,S446AB,S446AB,Where was bottle food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,50,S446A,S446A,Added suggar to any of the baby's food,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,69,REC94,REC94.SAV,51,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2017,69,REC94,REC94.SAV,52,S448A,S448A,Time between baby food prepared and served,haven_labelled_spss,0=Inmediately; 100=Zero minutes; 101=One minute; 200=Zero hours; 201=One hour; 998=DK,vals:999
+2017,69,REC94,REC94.SAV,53,S448B,S448B,Where was food stored,haven_labelled_spss,1=Refrigerator; 2=Frezeer; 6=Other; 8=DK,vals:9
+2018,69,REC94,REC94.SAV,1,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2018,69,REC94,REC94.SAV,2,IDX94,IDX94,Índice de historia de nacimiento,numeric,"",""
+2018,69,REC94,REC94.SAV,3,S410B,S410B,Meses en último chequeo prenatal,haven_labelled_spss,98=No sabe,vals:99
+2018,69,REC94,REC94.SAV,4,S411B,S411B,Control prenatal: Midieron barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,5,S411F,S411F,Control prenatal: Escucharon latidos del corazón,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,6,S411G,S411G,Control prenatal: Le realizaron la prueba de Sifilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,7,S411H,S411H,Control prenatal: Le realizaron la prueba de VIH,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,8,S411I,S411I,Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,9,S411J,S411J,Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,10,S411K,S411K,Le enseñaron como preprarar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,11,S411L,S411L,Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,12,S411BA,S411BA,Control cuando le realizaron la primera prueba de orina,haven_labelled_spss,98=No Sabe/No recuerda,vals:99
+2018,69,REC94,REC94.SAV,13,S411CA,S411CA,Control cuando le realizaron la primera prueba de sangre,haven_labelled_spss,98=No Sabe/No recuerda,vals:99
+2018,69,REC94,REC94.SAV,14,S411DA,S411DA,Control cuando le realizaron la primera prueba de Sifilis,haven_labelled_spss,98=No Sabe/No recuerda,vals:99
+2018,69,REC94,REC94.SAV,15,S411EA,S411EA,Control cuando le realizaron la primera prueba de VIH-SIDA,haven_labelled_spss,98=No Sabe/No recuerda,vals:99
+2018,69,REC94,REC94.SAV,16,S413,S413,Durante el embarazo ud estaba afiliado al Seguro Integral de Salud?,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,17,S422I,S422I,Número de inyecciones de hierro,haven_labelled_spss,98=No sabe,vals:99
+2018,69,REC94,REC94.SAV,18,S426B,S426B,Razón no fue al hospital,haven_labelled_spss,"11=No hay centros de salud en la localidad; 12=Quedaba muy lejos; 13=No había personal de salud; 14=Estaba afiliado a otro servicio de salud; 15=Personal daba malos tratos; 16=Falta de privacidad; 17=Compañero, familia se opuso; 18=Por tradición; 19=No era higiénico; 20=Desconfía; 21=Personal no es profesional; 22=Lleno, congestionado; 23=No tenia dinero; 24=No le quisieron atender; 25=Parto se adelantó; 96=Otro; 98=No sabe",vals:99
+2018,69,REC94,REC94.SAV,19,S426E,S426E,La cesarea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,20,S426FA,S426FA,Cuanto tiempo transcurrió desde que decidió ir hasta que llegó al establecimiento para dara a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero dias; 201=Un dia; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2018,69,REC94,REC94.SAV,21,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establ. hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero dias; 201=Un dia; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2018,69,REC94,REC94.SAV,22,S426GA,S426GA,Complicaciones en el parto: trabajo de parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,23,S426GB,S426GB,Complicaciones en el parto: sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,24,S426GC,S426GC,Complicaciones en el parto: fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,25,S426GD,S426GD,Complicaciones en el parto: convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,26,S426GE,S426GE,Complicaciones en el parto: Otro,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,27,S430C,S430C,Registró a su hijo en la municipalidad,haven_labelled_spss,"0=No; 1=Si, muestra partida de nacimiento; 2=Si, no muestra partida de nacimiento; 8=No sabe",vals:9
+2018,69,REC94,REC94.SAV,28,S430D,S430D,Verificación si la partida de nacimiento tiene el número CUI,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,29,S431A,S431A,Le dieron algo en biberón al niño(a),haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,30,S425A,S425A,Entrevistada estaba afiliada al seguro materno-infantil,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,31,S432,S432,Entrevistada estaba afiliada a Seguro Integral de Salud,haven_labelled_spss,"0=No está afiliado(a); 1=Si está afiliado(a); 2=Yes, doesn't show card; 8=No sabe",vals:9
+2018,69,REC94,REC94.SAV,32,S432AD,S432AD,Día de afiliacion al seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2018,69,REC94,REC94.SAV,33,S432AM,S432AM,Mes de afiliacion al seguro integral de salud,haven_labelled,98=Otras respuestas,""
+2018,69,REC94,REC94.SAV,34,S432AY,S432AY,Año de afiliacion al seguro integral de salud,haven_labelled,9998=Otras respuestas,""
+2018,69,REC94,REC94.SAV,35,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,36,S427DB,S427DB,Complicaciones después del parto: perdida de conocimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,37,S427DC,S427DC,"Complicaciones después del parto: fiebre, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,38,S427DD,S427DD,Complicaciones después del parto: infección en los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,39,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,40,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,41,S427DG,S427DG,Complicaciones después del parto: pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,42,S427F,S427F,Recibió atención médica en las complicaciones,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,43,S435,S435,Razón no amamantó,haven_labelled_spss,"1=Madre enferma; 2=Niño enfermo,débil; 3=Niño murió; 4=Problema de succión niño; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niño rehusó; 96=No sabe",vals:99
+2018,69,REC94,REC94.SAV,44,S436C,S436C,Contacto piel a piel con ud inmediatamente después que nació,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,45,S440,S440,Razón dejo de darle pecho,haven_labelled_spss,"1=Madre enferma; 2=Niño enfermo, débil; 3=Niño murió; 4=Problema de succión niño; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando/estudiando; 8=Niño rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Empezó a usar anticonceptivos; 12=Niño solo queria pecho; 96=No sabe",vals:99
+2018,69,REC94,REC94.SAV,46,S441,S441,Recibió capacitación sobre lactancia,haven_labelled_spss,0=No; 1=Si,vals:9
+2018,69,REC94,REC94.SAV,47,S442,S442,Donde la capacitaron sobre lactancia,haven_labelled_spss,"21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA & PNP; 24=Centro de salud MINSA; 25=Posta médica MINSA; 26=Centro, Posta ESSALUD; 27=Hospital/Otro local de la municipalidad; 31=Clínica privada; 32=Médico privado; 33=Casa de partera; 41=Clínica/Posta ONG; 42=Hospital/Otro de la iglesia; 96=Otro",vals:99
+2018,69,REC94,REC94.SAV,48,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2018,69,REC94,REC94.SAV,49,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,50,S446A,S446A,Agregó azúcar a algún alimento del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,51,S447,S447,Se agrego azucar algun alimento liquido ayer,haven_labelled,0=No; 1=Si; 8=No Sabe,""
+2018,69,REC94,REC94.SAV,52,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2018,69,REC94,REC94.SAV,53,S448B,S448B,Donde guardó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2018,69,REC94,REC94.SAV,54,QI411_M,QI411_M,Le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2018,69,REC94,REC94.SAV,55,QI411F,QI411F,Cuántos meses de embarazo tenía en 1era prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2018,69,REC94,REC94.SAV,56,QI422A,QI422A,Durante el embarazo le han diagnosticado Anemia y recibió tratamiento,haven_labelled,1=Si le han diagnosticado y recibió tratamiento; 2=Si le han diagnosticado y no recibió tratamiento; 3=No le han diagnosticado; 8=No sabe,""
+2018,69,REC94,REC94.SAV,57,QI440B,QI440B,"Durante 1eros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2019,69,REC94,REC94.SAV,1,ID1,ID1,Año,numeric,"",""
+2019,69,REC94,REC94.SAV,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2019,69,REC94,REC94.SAV,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2019,69,REC94,REC94.SAV,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2019,69,REC94,REC94.SAV,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2019,69,REC94,REC94.SAV,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2019,69,REC94,REC94.SAV,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2019,69,REC94,REC94.SAV,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2019,69,REC94,REC94.SAV,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2019,69,REC94,REC94.SAV,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2019,69,REC94,REC94.SAV,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2019,69,REC94,REC94.SAV,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2019,69,REC94,REC94.SAV,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2019,69,REC94,REC94.SAV,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,""
+2019,69,REC94,REC94.SAV,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2019,69,REC94,REC94.SAV,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2019,69,REC94,REC94.SAV,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2019,69,REC94,REC94.SAV,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2019,69,REC94,REC94.SAV,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2019,69,REC94,REC94.SAV,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,69,REC94,REC94.SAV,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2019,69,REC94,REC94.SAV,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2019,69,REC94,REC94.SAV,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2019,69,REC94,REC94.SAV,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2019,69,REC94,REC94.SAV,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2019,69,REC94,REC94.SAV,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2019,69,REC94,REC94.SAV,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2019,69,REC94,REC94.SAV,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2019,69,REC94,REC94.SAV,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2019,69,REC94,REC94.SAV,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2019,69,REC94,REC94.SAV,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2019,69,REC94,REC94.SAV,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2020,1633,REC94,REC94.sav,1,ID1,ID1,Año,numeric,"",""
+2020,1633,REC94,REC94.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2020,1633,REC94,REC94.sav,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2020,1633,REC94,REC94.sav,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2020,1633,REC94,REC94.sav,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2020,1633,REC94,REC94.sav,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2020,1633,REC94,REC94.sav,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2020,1633,REC94,REC94.sav,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2020,1633,REC94,REC94.sav,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2020,1633,REC94,REC94.sav,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2020,1633,REC94,REC94.sav,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2020,1633,REC94,REC94.sav,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2020,1633,REC94,REC94.sav,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2020,1633,REC94,REC94.sav,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled_spss,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,vals:9
+2020,1633,REC94,REC94.sav,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2020,1633,REC94,REC94.sav,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2020,1633,REC94,REC94.sav,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2020,1633,REC94,REC94.sav,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2020,1633,REC94,REC94.sav,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2020,1633,REC94,REC94.sav,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1633,REC94,REC94.sav,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2020,1633,REC94,REC94.sav,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2020,1633,REC94,REC94.sav,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2020,1633,REC94,REC94.sav,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2020,1633,REC94,REC94.sav,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2020,1633,REC94,REC94.sav,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2020,1633,REC94,REC94.sav,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2020,1633,REC94,REC94.sav,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2020,1633,REC94,REC94.sav,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2020,1633,REC94,REC94.sav,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2020,1633,REC94,REC94.sav,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2020,1633,REC94,REC94.sav,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2021,1633,REC94,REC94.SAV,1,ID1,ID1,Año,numeric,"",""
+2021,1633,REC94,REC94.SAV,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2021,1633,REC94,REC94.SAV,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2021,1633,REC94,REC94.SAV,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2021,1633,REC94,REC94.SAV,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2021,1633,REC94,REC94.SAV,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2021,1633,REC94,REC94.SAV,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2021,1633,REC94,REC94.SAV,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2021,1633,REC94,REC94.SAV,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2021,1633,REC94,REC94.SAV,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2021,1633,REC94,REC94.SAV,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2021,1633,REC94,REC94.SAV,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2021,1633,REC94,REC94.SAV,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2021,1633,REC94,REC94.SAV,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled_spss,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,vals:9
+2021,1633,REC94,REC94.SAV,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2021,1633,REC94,REC94.SAV,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2021,1633,REC94,REC94.SAV,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2021,1633,REC94,REC94.SAV,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2021,1633,REC94,REC94.SAV,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2021,1633,REC94,REC94.SAV,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1633,REC94,REC94.SAV,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2021,1633,REC94,REC94.SAV,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2021,1633,REC94,REC94.SAV,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2021,1633,REC94,REC94.SAV,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2021,1633,REC94,REC94.SAV,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2021,1633,REC94,REC94.SAV,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2021,1633,REC94,REC94.SAV,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2021,1633,REC94,REC94.SAV,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2021,1633,REC94,REC94.SAV,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2021,1633,REC94,REC94.SAV,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2021,1633,REC94,REC94.SAV,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2021,1633,REC94,REC94.SAV,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2022,1633,REC94,REC94.sav,1,ID1,ID1,Año,numeric,"",""
+2022,1633,REC94,REC94.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2022,1633,REC94,REC94.sav,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2022,1633,REC94,REC94.sav,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2022,1633,REC94,REC94.sav,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2022,1633,REC94,REC94.sav,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2022,1633,REC94,REC94.sav,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2022,1633,REC94,REC94.sav,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2022,1633,REC94,REC94.sav,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2022,1633,REC94,REC94.sav,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2022,1633,REC94,REC94.sav,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2022,1633,REC94,REC94.sav,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2022,1633,REC94,REC94.sav,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2022,1633,REC94,REC94.sav,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled_spss,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,vals:9
+2022,1633,REC94,REC94.sav,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2022,1633,REC94,REC94.sav,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2022,1633,REC94,REC94.sav,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2022,1633,REC94,REC94.sav,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2022,1633,REC94,REC94.sav,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2022,1633,REC94,REC94.sav,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1633,REC94,REC94.sav,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2022,1633,REC94,REC94.sav,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2022,1633,REC94,REC94.sav,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2022,1633,REC94,REC94.sav,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2022,1633,REC94,REC94.sav,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2022,1633,REC94,REC94.sav,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2022,1633,REC94,REC94.sav,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2022,1633,REC94,REC94.sav,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2022,1633,REC94,REC94.sav,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2022,1633,REC94,REC94.sav,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2022,1633,REC94,REC94.sav,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2022,1633,REC94,REC94.sav,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2023,1633,REC94,REC94_2023.sav,1,ID1,ID1,Año,numeric,"",""
+2023,1633,REC94,REC94_2023.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2023,1633,REC94,REC94_2023.sav,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2023,1633,REC94,REC94_2023.sav,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2023,1633,REC94,REC94_2023.sav,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2023,1633,REC94,REC94_2023.sav,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2023,1633,REC94,REC94_2023.sav,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2023,1633,REC94,REC94_2023.sav,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2023,1633,REC94,REC94_2023.sav,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2023,1633,REC94,REC94_2023.sav,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2023,1633,REC94,REC94_2023.sav,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2023,1633,REC94,REC94_2023.sav,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2023,1633,REC94,REC94_2023.sav,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2023,1633,REC94,REC94_2023.sav,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled_spss,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,vals:9
+2023,1633,REC94,REC94_2023.sav,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2023,1633,REC94,REC94_2023.sav,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2023,1633,REC94,REC94_2023.sav,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2023,1633,REC94,REC94_2023.sav,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2023,1633,REC94,REC94_2023.sav,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2023,1633,REC94,REC94_2023.sav,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1633,REC94,REC94_2023.sav,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2023,1633,REC94,REC94_2023.sav,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2023,1633,REC94,REC94_2023.sav,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2023,1633,REC94,REC94_2023.sav,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2023,1633,REC94,REC94_2023.sav,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2023,1633,REC94,REC94_2023.sav,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2023,1633,REC94,REC94_2023.sav,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2023,1633,REC94,REC94_2023.sav,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2023,1633,REC94,REC94_2023.sav,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2023,1633,REC94,REC94_2023.sav,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2023,1633,REC94,REC94_2023.sav,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2023,1633,REC94,REC94_2023.sav,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""
+2024,1633,REC94,REC94_2024.sav,1,ID1,ID1,Año,numeric,"",""
+2024,1633,REC94,REC94_2024.sav,2,CASEID,CASEID,Identificación Cuestionario Individual,character,"",""
+2024,1633,REC94,REC94_2024.sav,3,IDX94,IDX94,Orden de historia de nacimiento,numeric,"",""
+2024,1633,REC94,REC94_2024.sav,4,S410B,S410B,Cuantos meses de embarazo tenía en la última revisión prenatal,haven_labelled_spss,98=No sabe,vals:99
+2024,1633,REC94,REC94_2024.sav,5,S411B,S411B,En alguno de sus controles: Le midieron la barriga,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,6,S411F,S411F,En alguno de sus controles: Escucharon los latidos del corazón del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,7,S411G,S411G,En alguno de sus controles: Le hicieron la prueba para descartar Sífilis,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,8,S411H,S411H,En alguno de sus controles: Le hicieron la prueba para descartar de VIH/SIDA,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,9,S411I,S411I,En alguno de sus controles: Le informaron como alimentarse,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,10,S411J,S411J,En alguno de sus controles: Le informaron sobre sus derechos,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,11,S411K,S411K,En alguno de sus controles: Le enseñaron como preparar pezones para lactancia materna,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,12,S411L,S411L,En alguno de sus controles: Le enseñaron como darle el pecho a su bebe,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,13,S411BA,S411BA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de orina,haven_labelled_spss,98=No sabe el mes,vals:99
+2024,1633,REC94,REC94_2024.sav,14,S411CA,S411CA,Cuantos meses de embarazo tenía cuando se realizó el primer análisis de sangre,haven_labelled_spss,98=No sabe el mes,vals:99
+2024,1633,REC94,REC94_2024.sav,15,S411DA,S411DA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de Sífilis,haven_labelled_spss,98=No sabe el mes,vals:99
+2024,1633,REC94,REC94_2024.sav,16,S411EA,S411EA,Cuantos meses de embarazo tenía cuando se realizó la primera prueba de VIH/SIDA,haven_labelled_spss,98=No sabe el mes,vals:99
+2024,1633,REC94,REC94_2024.sav,17,S413,S413,Durante el embarazo estaba afiliada al SIS,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,18,S422I,S422I,Cantidad de inyecciones de hierro recibidas durante el embarazo,haven_labelled_spss,98=No sabe,vals:99
+2024,1633,REC94,REC94_2024.sav,19,S426B,S426B,"Razón por qué no acudió a un hospital, centro o puesto de salud del MINSA para dar a luz",haven_labelled_spss,11=No existe en la localidad; 12=Quedaba muy lejos; 13=No había personal; 14=Estaba afiliada a otro servicio de salud; 15=Personal daba malos tratos; 16=No había privacidad en atención; 17=Esposo/Familiar se opuso; 18=Por tradición; 19=No era higiénico; 20=No confia en la atención; 21=Personal es descuidado; 22=Congestión del servicio; 23=No tenía dinero; 24=No la quisieron atender; 25=Iba camino a establecimiento/Parto se adelantó; 96=Otro,vals:99
+2024,1633,REC94,REC94_2024.sav,20,S426E,S426E,La cesárea fue programada,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,21,S426FA,S426FA,Cuánto tiempo transcurrió hasta llegar al establecimiento para dar a luz,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2024,1633,REC94,REC94_2024.sav,22,S426FB,S426FB,Cuanto tiempo transcurrió desde que llegó al establecimeinto hasta que fué examinada por personal de salud.,haven_labelled_spss,100=Cero horas; 101=Una hora; 200=Cero días; 201=Un día; 300=Cero semanas; 301=Una semana; 998=No sabe,vals:999
+2024,1633,REC94,REC94_2024.sav,23,S426GA,S426GA,Complicaciones de parto: Parto prolongado,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,24,S426GB,S426GB,Complicaciones de parto: Sangrado excesivo,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,25,S426GC,S426GC,Complicaciones de parto: Fiebre con sangrado vaginal,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,26,S426GD,S426GD,Complicaciones de parto: Convulsiones,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,27,S426GE,S426GE,Complicaciones de parto: Otras,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,28,S430C,S430C,El niño fue inscrito en la municipalidad/Oficina Registral de la RENIEC,haven_labelled_spss,"0=No; 1=Sí, muestra partida de nacimiento/DNI; 2=Sí, no muestra partida de nacimiento/DNI; 8=No sabe",vals:9
+2024,1633,REC94,REC94_2024.sav,29,S430D,S430D,La partida/acta tiene Código Único de Identidad (CUI),haven_labelled_spss,0=No tiene; 1=Si tiene Nro. CIU: DNI; 2=Si tiene Nro. CIU: Partida/Acta de nacimiento,vals:9
+2024,1633,REC94,REC94_2024.sav,30,S431A,S431A,En el establecimiento de salud le dieron algo en biberón al bebe después del nacimiento,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,31,S425A,S425A,Entrevistada era miembro del seguro de salud materna,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,32,S432,S432,El niño está afiliado al Seguro Integral de Salud,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,33,S432AD,S432AD,Day affiliation integral health insurance,haven_labelled,98=Otras respuestas,""
+2024,1633,REC94,REC94_2024.sav,34,S432AM,S432AM,Mes afiliación seguro de salud integral,haven_labelled,98=Otras respuestas,""
+2024,1633,REC94,REC94_2024.sav,35,S432AY,S432AY,Año de afiliación seguro de salud integral,haven_labelled,9998=Otras respuestas,""
+2024,1633,REC94,REC94_2024.sav,36,S427DA,S427DA,Complicaciones después del parto: sangrado intenso,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,37,S427DB,S427DB,Complicaciones después del parto: pérdida de conciencia,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,38,S427DC,S427DC,"Complicaciones después del parto: fiebre alta, escalofríos",haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,39,S427DD,S427DD,Complicaciones después del parto: infección de los senos,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,40,S427DE,S427DE,Complicaciones después del parto: dolor al orinar,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,41,S427DF,S427DF,Complicaciones después del parto: flujos vaginales,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,42,S427DG,S427DG,Complicaciones después del parto: Pérdida involuntaria de orina,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,43,S427F,S427F,Cuando tuvo esas complicaciones recibió atención médica,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,44,S435,S435,Por qué no le dio pecho al bebé,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajando; 8=Niña(o) rehusó; 96=No sabe,vals:99
+2024,1633,REC94,REC94_2024.sav,45,S436C,S436C,Pusieron al niño en contacto piel a piel con Ud. inmediatamente después del  nacimiento,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,46,S440,S440,Por qué dejo de darle pecho,haven_labelled_spss,1=Madre enferma/débil; 2=Niña(o) enfermo/débil; 3=Niña(o) murió; 4=Niña(o) tiene problemas succión; 5=Problema de succión pezón; 6=No tenía leche; 7=Madre trabajaba/estudiaba; 8=Niña(o) rehusó; 9=Edad de destete; 10=Quedó embarazada; 11=Comenzó a usar anticonceptivos; 12=Niña(o) solo quería pecho; 96=No sabe,vals:99
+2024,1633,REC94,REC94_2024.sav,47,S441,S441,Recibió alguna capacitación sobre lactancia materna durante el embarazo,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1633,REC94,REC94_2024.sav,48,S442,S442,En qué lugar recibió capacitación sobre lactancia materna,haven_labelled_spss,21=Hospital MINSA; 22=Hospital ESSALUD; 23=Hospital FFAA y PNP; 24=Centro de salud MINSA; 25=Puesto de salud MINSA; 26=policlínico/Centro/Posta ESSALUD; 27=Hospital/Otro de la Municipalidad; 31=Clínica particular; 32=Consultorio médico particular; 33=Casa de partera; 41=Clinica/Posta ONG; 42=Hospital/Otro de la Iglesia; 96=Otro,vals:99
+2024,1633,REC94,REC94_2024.sav,49,S446AA,S446AA,Con cuanto tiempo de anticipación preparó el biberón,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2024,1633,REC94,REC94_2024.sav,50,S446AB,S446AB,Donde guardó el biberón,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,51,S446A,S446A,Se agregó azúcar a cualquiera de los alimentos del bebé,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,52,S447,S447,Se agrego azúcar a algun alimento o liquido que comiò o tomò el dìa de ayer,haven_labelled,0=No; 1=Si; 8=No sabe,""
+2024,1633,REC94,REC94_2024.sav,53,S448A,S448A,Tiempo entre que terminó de preparar los alimentos del bebé y los sirvió,haven_labelled_spss,0=Inmediatamente; 100=Cero minutos; 101=Un minuto; 200=Cero horas; 201=Una hora; 998=No sabe,vals:999
+2024,1633,REC94,REC94_2024.sav,54,S448B,S448B,Dónde se almacenó la comida,haven_labelled_spss,1=Refrigerador; 2=Congelador; 6=Otro; 8=No sabe,vals:9
+2024,1633,REC94,REC94_2024.sav,55,QI411_M,QI411_M,En alguno de sus controles: le hicieron la prueba para descartar Hepatitis B,haven_labelled,1=Si; 2=No; 8=No sabe,""
+2024,1633,REC94,REC94_2024.sav,56,QI411F,QI411F,Cuántos meses de embarazo tenía en primera prueba para descartar Hepatitis B,haven_labelled,98=No sabe,""
+2024,1633,REC94,REC94_2024.sav,57,QI422A_A,QI422A_A,Durante el embarazo algún personal de salud le realizó una prueba o análisis para descartar anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2024,1633,REC94,REC94_2024.sav,58,QI422A_B,QI422A_B,Durante el embarazo le diagnosticaron o le dijeron que tenía anemia,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2024,1633,REC94,REC94_2024.sav,59,QI422A_C,QI422A_C,Durante el embarazo le indicaron tratamiento con hierro,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2024,1633,REC94,REC94_2024.sav,60,QI422A_D,QI422A_D,Durante el embarazo consumió hierro tal como le indicó el personal de salud,haven_labelled,1=SI; 2=No; 8=No sabe/No responde,""
+2024,1633,REC94,REC94_2024.sav,61,QI440B,QI440B,"Durante primeros 6 meses, solo recibió leche materna",haven_labelled,1=Si; 2=No; 8=No sabe; 96=Otro,""

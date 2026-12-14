@@ -1,0 +1,98 @@
+# surveys_facts.yaml — hechos CURADOS por año de ENDES, copiados de knowledge/facts/diseno-y-pesos.md (status: reviewed).
+# Regla del diseño (F1-2): un hecho sin fuente y página no entra. Cada hecho trae: field, value (paráfrasis del
+# enunciado de la ficha, no cita en bloque; ver LEGAL.md), mark ([V] leído en la fuente), source (id de
+# manifests/sources.yaml) y page (página del PDF). Esta tabla NO la genera un script: es la parte `fact` del par
+# surveys_facts.yaml (curado) + surveys.yaml (métricas por script; scripts/catalog_surveys.R).
+# Años sin ficha técnica en manifests/sources.yaml (2009-2011 y 2013): sin hechos curados [C: sin ficha en la bóveda].
+# 2014 (RV-11, 2026-12-08): su ficha viene en el zip de violencia (id endes-2014-violencia-Ficha_Tecnica, registrada en la
+# sesión C) y se curó desde ella; es la ficha del ENDES 2014 completo, no solo del módulo de violencia.
+copied_from: knowledge/facts/diseno-y-pesos.md
+copied_on: 2026-11-12
+common:
+  - {field: trabajo_de_campo, value: "hasta 2017 de marzo a diciembre; 2018 de febrero a diciembre; desde 2019 de enero a diciembre", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "3"}
+  - {field: unidad_primaria_de_muestreo, value: "conglomerado (urbano) o Área de Empadronamiento Rural (rural); unidad secundaria = vivienda particular", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "3"}
+surveys:
+  "2012":
+    facts:
+      - {field: diseno, value: "submuestra de una Muestra Maestra 2012-2014; probabilística, de áreas, estratificada, bietápica e independiente por departamento", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "2"}
+      - {field: marco, value: "1.ª etapa: Censos 2007; 2.ª etapa: actualización cartográfica y registro de viviendas previo a la entrevista", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "2"}
+      - {field: poblacion_objetivo, value: "hogares y miembros (incluye visitas que pernoctaron), mujeres 15-49, menores de 5 y personas de 40+", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "1"}
+      - {field: dominios, value: "semestral: nacional, urbano/rural, Costa/Sierra/Selva; anual: además Lima Metropolitana y los 24 departamentos", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "5"}
+      - {field: muestra_viviendas_programadas, value: 27889, mark: "[V]", source: endes-2012-Ficha_tecnica, page: "2-3"}
+      - {field: muestra_conglomerados, value: "1426 (incluye 713 de panel); muestra maestra 2012-2014: 2852", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "2-3"}
+      - {field: panel, value: "cuatro submuestras semestrales, una de ellas panel del año siguiente; 713 conglomerados de panel; la ficha no dice que HV001 se conserve", mark: "[V]", source: endes-2012-Ficha_tecnica, page: "1, 2, 4"}
+  "2014":
+    facts:
+      - {field: marco, value: "Censos 2007 (XI de Población y VI de Vivienda) y cartografía actualizada para la ENDES", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "1"}
+      - {field: poblacion_objetivo, value: "hogares particulares y sus miembros; mujeres de 15 a 49 años y sus hijos menores de 5; personas de 15 o más; niños de 0 a 11", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "1"}
+      - {field: tipo_de_muestra, value: "bietápica, probabilística e independiente, autoponderada a nivel departamental y por área urbana y rural", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "1"}
+      - {field: muestra_viviendas_programadas, value: "29806 (11950 sede, 6432 resto urbano, 11424 rural)", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "1-2"}
+      - {field: muestra_conglomerados, value: 1558, mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "3"}
+      - {field: dominios, value: "anual: nacional, urbano/rural, Lima Metropolitana, Costa, Sierra, Selva y cada uno de los 24 departamentos y el Callao", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "3"}
+      - {field: panel, value: "cuatro submuestras semestrales, una de ellas de tipo panel del año siguiente; la ficha no dice que HV001 se conserve", mark: "[V]", source: endes-2014-violencia-Ficha_Tecnica, page: "2"}
+  "2015":
+    facts:
+      - {field: marco, value: "Censos 2007 + Actualización SISFOH 2012-2013 (más cartografía actualizada)", mark: "[V]", source: endes-2015-FICHA_TECNICA_2015, page: "2"}
+      - {field: muestra_viviendas_programadas, value: "35 mil 900", mark: "[V]", source: endes-2015-FICHA_TECNICA_2015, page: "2"}
+      - {field: peso_salud_15mas, value: "PESO15_AJUS", mark: "[V]", source: endes-2015-FICHA_TECNICA_2015, page: "8"}
+      - {field: panel, value: "panel de conglomerados entre semestres continuos que no involucra las mismas viviendas", mark: "[V]", source: endes-2015-FICHA_TECNICA_2015, page: "4"}
+  "2016":
+    facts:
+      - {field: marco, value: "Censos 2007 + Actualización SISFOH 2012-2013", mark: "[V]", source: endes-2016-FICHA_TECNICA_2016, page: "2"}
+      - {field: muestra_viviendas_programadas, value: 35910, mark: "[V]", source: endes-2016-FICHA_TECNICA_2016, page: "2 (cuadro p3)"}
+      - {field: peso_salud_15mas, value: "PESO15_AMAS", mark: "[V]", source: endes-2016-FICHA_TECNICA_2016, page: "8"}
+      - {field: panel, value: "panel de conglomerados entre semestres continuos que no involucra las mismas viviendas", mark: "[V]", source: endes-2016-FICHA_TECNICA_2016, page: "4"}
+  "2017":
+    facts:
+      - {field: marco, value: "Censos 2007 + Actualización SISFOH 2012-2013", mark: "[V]", source: endes-2017-FichaTecnica, page: "2"}
+      - {field: poblacion_objetivo, value: "hogares (residentes y no residentes que pernoctaron); mujeres 15-49 y menores de 5; una persona de 15+ por hogar; menores de 12", mark: "[V]", source: endes-2017-FichaTecnica, page: "1"}
+      - {field: muestra_viviendas_programadas, value: "35910 (14160 sede, 9300 resto urbano, 12450 rural)", mark: "[V]", source: endes-2017-FichaTecnica, page: "2-3"}
+      - {field: panel, value: "panel de conglomerados entre semestres continuos que no involucra las mismas viviendas", mark: "[V]", source: endes-2017-FichaTecnica, page: "4"}
+  "2018":
+    facts:
+      - {field: marco, value: "Censos 2007 + Actualización SISFOH 2012-2013", mark: "[V]", source: endes-2018-FichaTecnica, page: "2"}
+      - {field: poblacion_objetivo, value: "se añade a las mujeres de 12 a 14 años", mark: "[V]", source: endes-2018-FichaTecnica, page: "1"}
+      - {field: muestra_viviendas_programadas, value: 36760, mark: "[V]", source: endes-2018-FichaTecnica, page: "2"}
+      - {field: panel, value: "panel de conglomerados entre semestres continuos que no involucra las mismas viviendas", mark: "[V]", source: endes-2018-FichaTecnica, page: "4"}
+  "2019":
+    facts:
+      - {field: marco, value: "Censos 2007 + Actualización SISFOH 2012-2013", mark: "[V]", source: endes-2019-FichaTecnica, page: "2"}
+      - {field: poblacion_objetivo, value: "mujeres de 12 a 49", mark: "[V]", source: endes-2019-FichaTecnica, page: "1"}
+      - {field: muestra_viviendas_programadas, value: 36760, mark: "[V]", source: endes-2019-FichaTecnica, page: "2"}
+      - {field: panel, value: "misma muestra de conglomerados que 2018 por ser panel, salvo 1.1 % (35) cambiados", mark: "[V]", source: endes-2019-FichaTecnica, page: "2, 6"}
+      - {field: formula_peso, value: "peso = factor / 1 000 000", mark: "[V]", source: endes-2019-FichaTecnica, page: "9-10"}
+  "2020":
+    facts:
+      - {field: marco, value: "Censos 2007 + SISFOH 2012-2013 + CPV 2017; 83.4 % de los conglomerados del marco SISFOH (panel con 2018 y 2019) y 16.6 % del CPV 2017", mark: "[V]", source: endes-2020-FichaTecnica, page: "1-2"}
+      - {field: muestra_viviendas_ejecutadas, value: 37390, mark: "[V]", source: endes-2020-FichaTecnica, page: "2"}
+      - {field: modo_entrevista, value: "presencial y telefónica; la cuarentena (16 mar-30 jun) suspendió el trabajo presencial y se aplicaron cuestionarios modificados por teléfono a viviendas con teléfono, con recuperación presencial posterior", mark: "[V]", source: endes-2020-FichaTecnica, page: "2, 7-8, 10"}
+      - {field: rotacion, value: "rotación del 50 % prevista, solo hasta abril por la pandemia; de mayo a diciembre la muestra se mantuvo como panel con 2018 y 2019", mark: "[V]", source: endes-2020-FichaTecnica, page: "6"}
+      - {field: pesos_adicionales, value: "HV005A (niño, RECH6), V005A (mujer, REC0111), V005V (violencia, REC84DV)", mark: "[V]", source: endes-2020-FichaTecnica, page: "11-12"}
+  "2021":
+    facts:
+      - {field: marco, value: "CPV 2017; muestra de conglomerados al 100 % del marco maestro CPV 2017", mark: "[V]", source: endes-2021-FICHA_TECNICA_ENDES_2021, page: "1-2"}
+      - {field: muestra_viviendas_programadas, value: 36760, mark: "[V]", source: endes-2021-FICHA_TECNICA_ENDES_2021, page: "2"}
+      - {field: modo_entrevista, value: "presencial y telefónica", mark: "[V]", source: endes-2021-FICHA_TECNICA_ENDES_2021, page: "9"}
+      - {field: panel, value: "no declara panel con 2020", mark: "[V]", source: endes-2021-FICHA_TECNICA_ENDES_2021, page: "1, 6"}
+  "2022":
+    facts:
+      - {field: marco, value: "CPV 2017", mark: "[V]", source: endes-2022-FICHA_TECNICA-ENDES_2022, page: "1-2"}
+      - {field: muestra_viviendas_conglomerados, value: "programados 36760 viviendas y 3254 conglomerados; ejecutados 36650 y 3245 (99.7 %)", mark: "[V]", source: endes-2022-FICHA_TECNICA-ENDES_2022, page: "2"}
+      - {field: modo_entrevista, value: "entrevista directa presencial", mark: "[V]", source: endes-2022-FICHA_TECNICA-ENDES_2022, page: "9"}
+      - {field: panel_hv001, value: "la ficha declara la misma numeración de HV001 con 2021 (mismo conglomerado)", mark: "[V]", source: endes-2022-FICHA_TECNICA-ENDES_2022, page: "2"}
+  "2023":
+    facts:
+      - {field: marco, value: "CPV 2017", mark: "[V]", source: endes-2023-FICHA_TECNICA-ENDES_2023, page: "3"}
+      - {field: modo_entrevista, value: "entrevista directa presencial", mark: "[V]", source: endes-2023-FICHA_TECNICA-ENDES_2023, page: "10"}
+      - {field: panel_hv001, value: "la ficha declara la misma numeración de HV001 con 2022", mark: "[V]", source: endes-2023-FICHA_TECNICA-ENDES_2023, page: "3"}
+      - {field: formula_peso, value: "peso = factor / 1 000 000", mark: "[V]", source: endes-2023-FICHA_TECNICA-ENDES_2023, page: "10"}
+  "2024":
+    facts:
+      - {field: marco, value: "CPV 2017; UPM con probabilidad proporcional al tamaño (viviendas ocupadas); viviendas por muestreo equilibrado", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "2-3"}
+      - {field: poblacion_objetivo, value: "mujeres de 12 a 49 y menores de 5; una persona de 15+ por hogar; menores de 12", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "2"}
+      - {field: muestra_viviendas_conglomerados, value: "programadas 36760 viviendas (14840 sede, 9260 resto urbano, 12660 rural) y 3254 conglomerados", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "3-4"}
+      - {field: dominios, value: "anual: nacional, urbano, rural, región natural, 24 departamentos y Callao; semestral: nacional, urbano, rural, región natural", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "7"}
+      - {field: rotacion, value: "rotación de 1/3 de la muestra por año (se mantiene 66.7 % de conglomerados del año anterior); muestra maestra de 6 submuestras", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "7"}
+      - {field: panel_hv001, value: "la ficha declara la misma numeración de HV001 con 2023", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "3"}
+      - {field: modo_entrevista, value: "entrevista directa presencial con tableta", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "10"}
+      - {field: pesos_hogar_mujer_salud, value: "hogar HV001/HV022/HV005; mujer V001/V022/V005 (REC0111); salud 15+ qhcluster/HV022/PESO15_AMAS (CSALUD01); menores de 12 Pesomen12 (CSALUD08); todos /1 000 000", mark: "[V]", source: endes-2024-FICHA_TECNICA-ENDES_2024, page: "11"}

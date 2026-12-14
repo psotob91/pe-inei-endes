@@ -1,0 +1,15 @@
+indicator,variante,grupo_ue,filas,pasa,puntual_pasa_EE_no,no_pasa,sin_par,max_abs_d_est,max_abs_d_se
+csmc-tratamiento-depresion-12m,Taylor; R con adjust.domain.lonely (F2D-1),2014-2020 (sin UPM únicas),12,12,0,0,0,3.60822483003176e-16,4.22838847269347e-17
+csmc-tratamiento-depresion-12m,Taylor; R con adjust.domain.lonely (F2D-1),2021-2024 (17 estratos con una UPM),8,6,2,0,0,3.53883589099269e-16,6.93732365129873e-08
+csmc-brecha-tratamiento,Taylor; R con adjust.domain.lonely (F2D-1),2014-2020 (sin UPM únicas),48,20,28,0,0,2.66453525910038e-15,7.36524757798101e-05
+csmc-brecha-tratamiento,Taylor; R con adjust.domain.lonely (F2D-1),2021-2024 (17 estratos con una UPM),32,4,28,0,0,3.5527136788005e-15,3.3267924513164e-05
+csmc-tratamiento-alcohol,Taylor; R con adjust.domain.lonely (F2D-1),2014-2020 (sin UPM únicas),24,24,0,0,0,4.97648797170847e-17,3.14283688505369e-09
+csmc-tratamiento-alcohol,Taylor; R con adjust.domain.lonely (F2D-1),2021-2024 (17 estratos con una UPM),16,16,0,0,0,4.77048955893622e-17,4.21650303946341e-10
+csmc-tratamiento-minsa,Taylor; R con adjust.domain.lonely (F2D-1),2014-2020 (sin UPM únicas),36,24,12,0,0,6.66133814775094e-16,0.0001459778760367
+csmc-tratamiento-minsa,Taylor; R con adjust.domain.lonely (F2D-1),2021-2024 (17 estratos con una UPM),24,12,12,0,0,1.66533453693773e-15,8.75786128595804e-05
+csmc-sintomas-depresivos-9items,Taylor; R con adjust.domain.lonely (F2D-1),2014-2020 (sin UPM únicas),24,24,0,0,0,3.46389583683049e-14,3.67761376907083e-16
+csmc-sintomas-depresivos-9items,Taylor; R con adjust.domain.lonely (F2D-1),2021-2024 (17 estratos con una UPM),16,12,4,0,0,3.73034936274053e-14,4.96980055629537e-07
+tgf,jk1 mse; conglomerado = año-V001 (el de R),"no aplica (tasas, jackknife sin estratos)",31,6,25,0,0,4.66293670342566e-15,1.62324885776e-07
+tgf,SENSIBILIDAD Stata cluster=V001 frente a R año-V001,"no aplica (tasas, jackknife sin estratos)",15,0,15,0,0,3.77475828372553e-15,0.00303318256332662
+mortalidad-infantil,jk1 mse; conglomerado = año-V001 (el de R),"no aplica (tasas, jackknife sin estratos)",186,13,173,0,0,1.45661260830821e-13,9.01800462305147e-07
+mortalidad-infantil,SENSIBILIDAD Stata cluster=V001 frente a R año-V001,"no aplica (tasas, jackknife sin estratos)",90,0,90,0,0,1.33226762955019e-13,0.0657688932407332

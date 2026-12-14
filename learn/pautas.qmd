@@ -1,0 +1,14 @@
+---
+title: "Pautas"
+---
+
+Pautas propias de la ENDES para decisiones que no son mecánicas y no tienen respuesta oficial del INEI ni del DHS. Una pauta
+**nunca** es la posición del INEI. Viven en `guidance/` del repositorio (no se copian aquí, para que haya una sola versión):
+
+| Pauta | Tema | Estado |
+|---|---|---|
+| [G-001](https://github.com/psotob91/pe-inei-endes/blob/main/guidance/G-001-unir-anios-pesos.md) | Unir años: pesos, estratos y conglomerado | approved (2026-12-14) |
+| [G-002](https://github.com/psotob91/pe-inei-endes/blob/main/guidance/G-002-upm-unicas.md) | Estratos con una sola UPM y UPM únicas en dominios | approved (2026-12-14) |
+| [G-003](https://github.com/psotob91/pe-inei-endes/blob/main/guidance/G-003-indice-riqueza.md) | El índice de riqueza no se compara entre años | approved (2026-12-14) |
+
+Índice y formato: [`guidance/README.md`](https://github.com/psotob91/pe-inei-endes/blob/main/guidance/README.md). Los enlaces llevan a los archivos en GitHub (PUB-6).

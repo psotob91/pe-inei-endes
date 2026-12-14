@@ -1,0 +1,76 @@
+---
+title: "endes_design: declarar el diseño muestral"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+## 1. Proposito y firma
+
+`endes_design(dt, questionnaire, year, variance, pool_weights, target_pop)` devuelve un diseño de `survey` con la
+convencion L1-2 del catalogo. **No filtra filas**: los universos se declaran con `subset()` sobre el diseño.
+
+## 2. Ejemplos
+
+- RECH0 2019: 8 hogares, 2 estratos, 2 UPM cada uno. UPM = 4, estratos = 2, grados de libertad = 4 − 2 = 2.
+  La proporcion rural ponderada es 4/8 = 0,5.
+- RECH0 2021: un estrato tiene **una sola UPM**. `survey` se detendria; `endes_design` fija `lonely.psu = "adjust"` y avisa.
+
+## 3. Pseudocodigo
+
+1. Tomar el año de `YEAR` y buscar las variables de peso, conglomerado, departamento y estrato.
+2. Comprobar que existen y que ningun peso es `NA`.
+3. Peso = valor del archivo ÷ 1 000 000.
+4. Estrato = año × departamento × estrato del archivo; UPM = año × conglomerado.
+5. Fijar `survey.lonely.psu = "adjust"` y declarar el diseño con `nest = TRUE`.
+
+## 4. Codigo paso a paso
+
+```{r}
+dt <- endes_read(2021, "RECH0", c("HHID", "HV001", "HV005", "HV022", "HV024", "HV025"), vault)
+dt[, rural := as.numeric(HV025 == 2)]
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/design.R
+```
+
+## 5. Empaquetado
+
+```{r}
+resultado <- diseno
+dt <- dt[, .(YEAR, HHID, HV001, HV005, HV022, HV024, HV025, rural)]   # el paso a paso añadio columnas internas
+paquete <- endes_design(dt, "household")
+c(paso_a_paso = coef(survey::svymean(~rural, resultado)), funcion = coef(survey::svymean(~rural, paquete)))
+c(paso_a_paso = survey::SE(survey::svymean(~rural, resultado)), funcion = survey::SE(survey::svymean(~rural, paquete)))
+survey::degf(paquete)
+```
+
+El intervalo de confianza usa la t de los grados de libertad del diseño (F2D-3):
+
+```{r}
+endes_ci(survey::svymean(~rural, paquete), paquete)
+```
+
+### Varios años (F2D-4 y F2D-9)
+
+Con dos años hay que elegir como se unen los pesos; los estratos y las UPM se separan por año porque un mismo
+codigo de conglomerado en dos años **no** es la misma unidad.
+
+```{r}
+dos <- rbind(dt, endes_read(2019, "RECH0", names(dt)[2:6], vault), fill = TRUE)
+d2 <- endes_design(dos, "household", pool_weights = "inei")
+c(UPM = nlevels(d2$cluster[[1]]), estratos = nlevels(d2$strata[[1]]))
+```
+
+### Tasas: jackknife (F2D-2)
+
+```{r}
+dj <- endes_design(dt, "household", variance = "jk1")
+class(dj)
+```
+
+`survey` no admite JK1 sobre un diseño estratificado; el jackknife del DHS y del INEI tampoco usa estratos, asi que
+`variance = "jk1"` declara el diseño sin estratos y toma un conglomerado menos de toda la muestra.  `"jk1"` (`mse = TRUE`) centra en la estimacion de la muestra completa: es la formula de pseudovalores del manual DHS (p89) y del INEI 2024 (p319), y sirve para analisis y para replicar (RV2-D1). `"jk1_mean"` (`mse = FALSE`) centra en la media de las replicas: opcion tecnica, no publicada.

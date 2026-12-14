@@ -1,0 +1,46 @@
+file,var_regex,years,q_number,kind,check_regex,q_text,note
+CSALUD01,QS707,,707,direct,recibido tratamiento,"Tratamiento por un profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad en los últimos 12 meses (sí, no, no sabe)",Se pregunta a todos: los dos caminos del filtro 705 llevan a 707 (revisado en el cuestionario del año)
+CSALUD01,QS700[A-I],,700,direct,ultimos 14 dias,"Batería de 9 molestias en los últimos 14 días (ítems A-I), frecuencia de 0 a 3",Ítems A-I = 9 ítems del instrumento (nombre oficial: Q017)
+CSALUD01,QS702,,702,direct,dificultado,"Cuánto le dificultaron las molestias de 14 días sus actividades (mucho, poco, nada)",Tras el filtro 701 (algún ítem 700 con 1-3)
+CSALUD01,QS703,,703,direct,12 meses.*molestias,"Si tuvo en los últimos 12 meses alguna de las molestias listadas",
+CSALUD01,QS704[A-I],,704,direct,recuerde en los ultimos 12 meses,"Batería de 12 meses: frecuencia de cada molestia (A-I) en uno de los momentos de los últimos 12 meses que la persona elige y fecha",
+CSALUD01,QS704(T|PRV),,704,direct,recuerde en los ultimos 12 meses,"Texto de referencia del momento recordado (cuándo fue)",Campo de texto del entrevistador; no es un ítem
+CSALUD01,QS706,,706,direct,dificultado,"Cuánto le dificultaron las molestias de 12 meses sus actividades",
+CSALUD01,QS708.*,,708,direct,donde recibio tratamiento,"Lugar donde recibió el tratamiento por depresión (respuesta múltiple)",Una variable con código de lugar hasta 2022 (+ QS708X texto 2014-2018); una variable por lugar QS708_* desde 2023: ver mapa de códigos qs708_codigos.csv
+CSALUD01,QS730,,730,direct,alcohol,"Tratamiento por un profesional de salud por consumo de alcohol en los últimos 12 meses","Dentro del bloque 730, tras el filtro por la pregunta 206 (quien nunca bebió pasa a 731A)"
+CSALUD01,QS731(X|_.*)?,,731,direct,donde recibio tratamiento,"Lugar donde recibió el tratamiento por alcohol (respuesta múltiple)",Misma desagregación que 708
+CSALUD01,QS731A[HM],,731A,direct,hora de termino,"Hora y minuto de término de la entrevista","No es un lugar de tratamiento: entra por la expresión ^QS73[01].*$ de la lista prioritaria"
+CSALUD01,QS206,,206,direct,consumido alguna bebida,"Si alguna vez en la vida consumió bebidas alcohólicas",
+CSALUD01,QS207,,207,direct,primera vez,"Edad a la que tomó alcohol por primera vez",
+CSALUD01,QS208,,208,direct,12 meses,"Si consumió alcohol en los últimos 12 meses",
+CSALUD01,QS209,,209,direct,12 veces o mas,"Si en los últimos 12 meses tomó alcohol 12 veces o más",
+CSALUD01,QS210,,210,direct,30 dias,"Si consumió alcohol en los últimos 30 días",
+CSALUD01,QS100,,100,direct,presion arterial,"Si en los últimos 12 meses un profesional de salud le midió la presión arterial",
+CSALUD01,QS101,,101,direct,presion arterial,"Lugar donde le midieron la presión la última vez",
+CSALUD01,QS102,,102,direct,hipertension,"Si alguna vez un médico le diagnosticó hipertensión",
+CSALUD01,QS106,,106,direct,medicamentos,"Si en los últimos 12 meses tomó los medicamentos para la presión como le indicó el médico","NO es glucosa: es adherencia al tratamiento de la presión alta (la lista prioritaria la ponía como glucosa; la glucosa es QS107-QS109)"
+CSALUD01,QS107,,107,direct,glucosa,"Si en los últimos 12 meses un profesional de salud le midió la glucosa en sangre",
+CSALUD01,QS409,,409,direct,examen fisico de mama,"Si alguna vez un profesional de salud le hizo un examen físico de mama","NO es Papanicolaou: el Papanicolaou es la pregunta 411 (y 412 el tiempo)"
+CSALUD01,QS410[UC],,410,direct,examen fisico,"Hace cuánto fue el último examen físico de mama (unidad y cantidad)","NO es Papanicolaou (ver QS409)"
+CSALUD01,QSSEXO,,,derived,sexo,"Sexo de la persona seleccionada, transcrito del listado del hogar",[C: inferido de la pregunta 20 del cuestionario de salud (registro del listado del hogar)]; verificado solo que figura en el diccionario del año
+CSALUD01,QS23,,23,direct,anos cumplidos,"Edad en años cumplidos",
+CSALUD01,QS25(N|A|G|AG),,25,direct,grado de estudios,"Nivel, año o grado de estudios más alto aprobado","QS25A es el AÑO de estudios de la pregunta 25, no la pregunta 25A (lengua materna, que es QS25AA)"
+CSALUD01,QS25AA,,25A,direct,lengua materna,"Idioma o lengua materna con la que aprendió a hablar",La variable QS25AA corresponde a la pregunta 25A
+CSALUD01,QS25BB,,25B,direct,antepasados,"Autoidentificación étnica por costumbres y antepasados",La variable QS25BB corresponde a la pregunta 25B
+CSALUD01,QS26,,26,direct,seguro de salud,"Si tiene seguro de salud",
+CSALUD01,QHCLUSTER,,,frame,conglomerado|cluster,"Conglomerado de la muestra",Variable de diseño; verificada contra el diccionario del año
+CSALUD01,HHID,,,derived,identif,"Identificador del hogar (construido por el INEI)",Variable de diseño; verificada contra el diccionario del año
+CSALUD01,QSNUMERO,,,derived,numero,"Número de orden de la persona seleccionada en el listado del hogar",Verificada contra el diccionario del año
+CSALUD01,QSRESULT,,,derived,resultado,"Resultado final de la entrevista de salud",Carátula del cuestionario (sin número de pregunta)
+CSALUD01,PESO.*,,,derived,ponder|factor|peso|weight,"Factor de ponderación de la persona de 15+ (el nombre cambia por año)",Interpretación del peso: Q020 y Q035 (lote 1)
+RECH0,HV022,,,frame,estrato|stratum,"Estrato de la muestra",
+RECH0,HV024,,,frame,region|departamento,"Departamento (región)",
+RECH0,HV025,,,frame,residencia|residence,"Área de residencia urbana o rural",
+RECH0,HV040,,,frame,altitud|altitude,"Altitud del conglomerado en metros",
+RECH0,UBIGEO,,,frame,ubigeo|ubicacion,"Código de ubicación geográfica (departamento, provincia y distrito)",Columna desde 2018
+RECH23,HV27[01],,,derived,riqueza|wealth,"Índice de riqueza: puntaje y quintil (calculado por el INEI)",Calculado por encuesta: no comparable entre años sin pauta
+RECH23,SHREGION,,,frame,region,"Región natural",
+RECH23,SHPROVIN,,,frame,provincia|province,"Provincia",Pieza del UBIGEO 2009-2017 (knowledge/derived/ubigeo-por-anio.md)
+RECH23,SHDISTRI,,,frame,distrito|district,"Distrito",Pieza del UBIGEO 2009-2017 (knowledge/derived/ubigeo-por-anio.md)
+CSALUD01,QS411,,411,direct,papanicola,"Si alguna vez un profesional de salud le hizo la prueba de Papanicolaou",Control negativo nc3 desde 2026-11-12 (decisión de Percy)
+CSALUD01,QS412[UC],,412,direct,papanicola,"Hace cuánto fue el último Papanicolaou (unidad y cantidad)",Control negativo nc3 desde 2026-11-12 (decisión de Percy)

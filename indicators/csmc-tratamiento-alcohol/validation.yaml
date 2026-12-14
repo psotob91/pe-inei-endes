@@ -1,0 +1,84 @@
+type: agent
+tbl: ~getOption("peineiendes.validation_table")
+tbl_name: csmc-tratamiento-alcohol
+label: Validacion de csmc-tratamiento-alcohol (reglas del repo; sin extractos de filas)
+lang: en
+locale: en
+actions:
+  warn_count: 1.0
+  stop_count: 10.0
+steps:
+- col_exists:
+    columns: vars(QSRESULT)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(PESO15)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(QHCLUSTER)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(HV022)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(HV024)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_vals_in_set:
+    columns: vars(QSRESULT)
+    set:
+    - 1.0
+    - 2.0
+    preconditions: ~. %>% dplyr::filter(YEAR == 2014, !is.na(QSRESULT))
+    label: 'RV2-D8: QSRESULT en 2014: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QSRESULT)
+    set:
+    - 1.0
+    - 2.0
+    - 3.0
+    - 4.0
+    - 5.0
+    - 6.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(YEAR >= 2015, !is.na(QSRESULT))
+    label: 'RV2-D8: QSRESULT desde 2015: 1-6 y 9 [V: catalog/variables/CSALUD01.csv]'
+- col_vals_not_null:
+    columns: vars(QSRESULT)
+    actions:
+      warn_fraction: 0.5
+      stop_count: 1000000000.0   # solo aviso (en pointblank un umbral >= 1 es un conteo)
+    label: 'RV2-D8: aviso si QSRESULT esta mayormente perdido (caso 2015; RV2-D12, Q050) [V: docs/fase2/qsresult_peso.csv, derived]'
+- col_vals_gt:
+    columns: vars(PESO15)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv,
+      weight_n_pos]'
+- rows_distinct:
+    columns: vars(HHID)
+    label: 'una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves
+      de CSALUD01]'
+- col_exists:
+    columns: vars(QS206, QS730)
+    label: 'QS206 y QS730 existen [V: Cuestionario de Salud 2019 p19 pregunta 730;
+      filtro por la 206]'
+- col_vals_in_set:
+    columns: vars(QS206)
+    set:
+    - 1.0
+    - 2.0
+    - 8.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS206 en 1 si, 2 no, 8 no sabe, 9 perdido [V: catalog/variables/CSALUD01.csv;
+      lineage.csv p6 del cuestionario 2019]'
+- col_vals_in_set:
+    columns: vars(QS730)
+    set:
+    - 1.0
+    - 2.0
+    - 8.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1, QS206 == 1, !is.na(QS730))
+    label: 'QS730 en 1, 2, 8 o 9 entre quienes bebieron alguna vez (QS206 = 1) [V:
+      Cuestionario de Salud 2019 p19 pregunta 730]'

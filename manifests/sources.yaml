@@ -1,0 +1,3768 @@
+sources:
+- id: endes-2012-CUESTIONARIO_INDIVIDUAL_2012
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2012'
+  vault_path: endes/sources/2012/CUESTIONARIO_INDIVIDUAL_2012.pdf
+  bytes: 673571.0
+  sha256: 73b2af0700fa4b5c5eee8f41a5ab62aedc0b074f67ea763f58cb793c2aa9510e
+  origin: incluido en endes/raw/2012/portal/323-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2012-Ficha_tecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2012'
+  vault_path: endes/sources/2012/Ficha_tecnica.pdf
+  bytes: 229073.0
+  sha256: 79b88104d7ebf7c38ad9998542dfc48ad5486537d908a0cd741abefe58afe0be
+  origin: incluido en endes/raw/2012/portal/323-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2013-CUESTIONARIO_DE_SALUD_2013
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2013'
+  vault_path: endes/sources/2013/CUESTIONARIO_DE_SALUD_2013.pdf
+  bytes: 801078.0
+  sha256: 8acb647463ce6f082a99bad6e15e69f53a443bbbe6da65c19c3c61b1018f369d
+  origin: incluido en endes/raw/2013/portal/407-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2013-CUESTIONARIO_INDIVIDUAL_2013
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2013'
+  vault_path: endes/sources/2013/CUESTIONARIO_INDIVIDUAL_2013.pdf
+  bytes: 2337448.0
+  sha256: e22d2e1fa9ee681bd08eb8f74798ccca1c6aa84fe5d3caa9afd2bdd9553be2f7
+  origin: incluido en endes/raw/2013/portal/407-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-CuestionarioSalud
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2014'
+  vault_path: endes/sources/2014/CuestionarioSalud.pdf
+  bytes: 801244.0
+  sha256: bbc716ed7839eb57a32d548be693c741c05a3441cc79046d50247b76739e0a5a
+  origin: incluido en endes/raw/2014/portal/441-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-DiccionarioSalud
+  publisher: INEI
+  kind: diccionario
+  year: '2014'
+  vault_path: endes/sources/2014/DiccionarioSalud.pdf
+  bytes: 398784.0
+  sha256: c2b4c62d434dd22426e99afbec44ce4c69a3fb4539008ce22dc2009055ba8381
+  origin: incluido en endes/raw/2014/portal/441-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-Diccionario_Hogar
+  publisher: INEI
+  kind: diccionario
+  year: '2014'
+  vault_path: endes/sources/2014/Diccionario_Hogar.pdf
+  bytes: 146645.0
+  sha256: af6dfa0580e481a20ffe4823eed8647831facf713877f8f55145cfcd1d18206c
+  origin: incluido en endes/raw/2014/portal/441-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-CuestionarioIndividual
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2014'
+  vault_path: endes/sources/2014/CuestionarioIndividual.pdf
+  bytes: 2264865.0
+  sha256: 74bb753120a922c9e096dfd4fa4483c8d19ebcea988ec6e2db8c80694d45e2ed
+  origin: incluido en endes/raw/2014/portal/441-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-Diccionario_Individual
+  publisher: INEI
+  kind: diccionario
+  year: '2014'
+  vault_path: endes/sources/2014/Diccionario_Individual.pdf
+  bytes: 573901.0
+  sha256: 7d47c22c291081e1476be92ca485f096d5210e6ea731c159d48028a0e321c78a
+  origin: incluido en endes/raw/2014/portal/441-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2015-CUESTIONARIO_DE_SALUD_2015
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2015'
+  vault_path: endes/sources/2015/CUESTIONARIO_DE_SALUD_2015.pdf
+  bytes: 737223.0
+  sha256: 812c933bd2d160d4db711674d3eaaab584544c5425d664f421701ad21a91b7cf
+  origin: incluido en endes/raw/2015/portal/504-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2015-FICHA_TECNICA_2015
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2015'
+  vault_path: endes/sources/2015/FICHA_TECNICA_2015.pdf
+  bytes: 490642.0
+  sha256: 4d538806df8d0feda1f002a4e110580baba3b20bcdef27892f4b01a9d4211fce
+  origin: incluido en endes/raw/2015/portal/504-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-CUESTIONARIO_DE_SALUD_2016
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2016'
+  vault_path: endes/sources/2016/CUESTIONARIO_DE_SALUD_2016.pdf
+  bytes: 733463.0
+  sha256: 6428c3c0ad4fa5fea951b4d89e3becf64afc6b2f46aeac750fcb8a5e5dda35c5
+  origin: incluido en endes/raw/2016/portal/548-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-FICHA_TECNICA_2016
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2016'
+  vault_path: endes/sources/2016/FICHA_TECNICA_2016.pdf
+  bytes: 628940.0
+  sha256: 3ee449ece05fdd618116da896f6098458c48625979dcd6878279cb252a9b90c5
+  origin: incluido en endes/raw/2016/portal/548-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-CUESTIONARIO_INDIVIDUAL_2016
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2016'
+  vault_path: endes/sources/2016/CUESTIONARIO_INDIVIDUAL_2016.pdf
+  bytes: 2594052.0
+  sha256: 8522009adf9b3494de9bf5edb9993189e5820c3319d86411771b7adb747349b1
+  origin: incluido en endes/raw/2016/portal/548-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-CuestionarioSalud
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2017'
+  vault_path: endes/sources/2017/CuestionarioSalud.pdf
+  bytes: 743615.0
+  sha256: a0d7717cca6f4cce06efa4efcc4fa987dd6d517648fb8005625196fad8beb6c8
+  origin: incluido en endes/raw/2017/portal/605-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-FichaTecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2017'
+  vault_path: endes/sources/2017/FichaTecnica.pdf
+  bytes: 595481.0
+  sha256: 9c9545294014daf3fea59e10dcee024b2cc4aab2542699ec7de2d782baff7287
+  origin: incluido en endes/raw/2017/portal/605-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-CuestionarioSalud
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2018'
+  vault_path: endes/sources/2018/CuestionarioSalud.pdf
+  bytes: 1843409.0
+  sha256: 92ca94fe1a9f0587f35c361b2806224a0f1256b086bf15f698711e9d0e9a1ab5
+  origin: incluido en endes/raw/2018/portal/638-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-FichaTecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2018'
+  vault_path: endes/sources/2018/FichaTecnica.pdf
+  bytes: 404087.0
+  sha256: 27787120135ed535acf90585f196bfd7eff2c6cb9e80c9d89f8c4d243369aebf
+  origin: incluido en endes/raw/2018/portal/638-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-CuestionarioIndividual
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2018'
+  vault_path: endes/sources/2018/CuestionarioIndividual.pdf
+  bytes: 6835081.0
+  sha256: 659d44942b7267779a0d7b15a211291f15aa0c63a66c7086bf0f7150b9e16bc4
+  origin: incluido en endes/raw/2018/portal/638-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-CuestionarioSalud
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2019'
+  vault_path: endes/sources/2019/CuestionarioSalud.pdf
+  bytes: 1906997.0
+  sha256: 7a580619e5ce587ca77de399e4f8957d63edbb387cc2cc559f14ccfe9f0042dd
+  origin: incluido en endes/raw/2019/portal/691-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioSalud_-_CSALUD01
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioSalud_-_CSALUD01.pdf
+  bytes: 298471.0
+  sha256: aa8a6b73d8212dd71056c780874b515c03bd17a9356eb2acea3eb00b1e2972c3
+  origin: incluido en endes/raw/2019/portal/691-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioSalud_-_CSALUD08
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioSalud_-_CSALUD08.pdf
+  bytes: 155512.0
+  sha256: d063541f06d46437c2e63af4499343d0508d260324920958938987750c7715b3
+  origin: incluido en endes/raw/2019/portal/691-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-FichaTecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2019'
+  vault_path: endes/sources/2019/FichaTecnica.pdf
+  bytes: 776940.0
+  sha256: 7f9a7006d4a1657e5e900c5ccac8024998b1e91356f68fe4218e4271e87e3bd0
+  origin: incluido en endes/raw/2019/portal/691-Modulo414.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioHogar_-_RECH0
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioHogar_-_RECH0.pdf
+  bytes: 131190.0
+  sha256: 59300572253aa0850267c4c1834d1ed9a4e392363caa545a01acaec5eebdf22c
+  origin: incluido en endes/raw/2019/portal/691-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioHogar_-_RECH1
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioHogar_-_RECH1.pdf
+  bytes: 130787.0
+  sha256: e2a5f84e5c25d381d2251c2a7862348bb93def9cf671f25509e38ad5b248f610
+  origin: incluido en endes/raw/2019/portal/691-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioHogar_-_RECH4
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioHogar_-_RECH4.pdf
+  bytes: 124865.0
+  sha256: 5f4398817292414eeda8f44b7083e9bb3cb7dfae2a74be1528e2208612dd1110
+  origin: incluido en endes/raw/2019/portal/691-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioHogar_-_RECHM
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioHogar_-_RECHM.pdf
+  bytes: 102550.0
+  sha256: 002edd7e1686f0d1fd4928650d4209588403103d3359f29279989d3acabecbaa
+  origin: incluido en endes/raw/2019/portal/691-Modulo64.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioHogar_-_RECH23
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioHogar_-_RECH23.pdf
+  bytes: 222339.0
+  sha256: d6789a2ee8fcb1bd329b5a7254e80afe7753e9f965d6f0e9a8ba59a2266c3f3d
+  origin: incluido en endes/raw/2019/portal/691-Modulo65.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo65.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-CuestionarioIndividual
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2019'
+  vault_path: endes/sources/2019/CuestionarioIndividual.pdf
+  bytes: 6907024.0
+  sha256: c9c0babaac52631dad5d6b0af0bb8e5a35a41c49134b4bf593f2a63e33097d06
+  origin: incluido en endes/raw/2019/portal/691-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC0111
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC0111.pdf
+  bytes: 238732.0
+  sha256: 50f72ba0ec6a33bf54b0fe5f40e54348480773f20ccd3da13d1ea3db5a33c822
+  origin: incluido en endes/raw/2019/portal/691-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-Diccionarioindividual_-_REC91
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/Diccionarioindividual_-_REC91.pdf
+  bytes: 468989.0
+  sha256: 7758cffa5e35657ea2c3f266d7ee1b79f520a93d5a482e29689ce18b2eda1c88
+  origin: incluido en endes/raw/2019/portal/691-Modulo66.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_RE223132
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_RE223132.pdf
+  bytes: 279806.0
+  sha256: 1c5cf8c0865897e384023ae8db2dcfa52f52b6e2b80ec69dcbc599a9288ef3af
+  origin: incluido en endes/raw/2019/portal/691-Modulo67.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo67.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC21
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC21.pdf
+  bytes: 132156.0
+  sha256: df6f39ab774af472354a52d11f14b8f6903da7ecad914ddd81bfecbbd785df2f
+  origin: incluido en endes/raw/2019/portal/691-Modulo67.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo67.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC41
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC41.pdf
+  bytes: 302592.0
+  sha256: d93f327d034f01598a8b3287e0aa85c00f1cd893a936f3e67df633a64085cd30
+  origin: incluido en endes/raw/2019/portal/691-Modulo69.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo69.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC94
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC94.pdf
+  bytes: 171623.0
+  sha256: 28d4f9da700af48d814e2d84dbae5f979c5084322fab2db14f6d16da55a664b5
+  origin: incluido en endes/raw/2019/portal/691-Modulo69.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo69.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-Diccionarioindividual_-_DIT
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/Diccionarioindividual_-_DIT.pdf
+  bytes: 173114.0
+  sha256: cd595d6a5c5d2390fc139165f1a3b4c4c90a970b4ad890603b3ccb1701315886
+  origin: incluido en endes/raw/2019/portal/691-Modulo70.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo70.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC42
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC42.pdf
+  bytes: 253752.0
+  sha256: ce749a3c3728eb12be4daa504a4bef23a0e15a89c4c852354ca2446881cda23d
+  origin: incluido en endes/raw/2019/portal/691-Modulo70.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo70.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC43
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC43.pdf
+  bytes: 251567.0
+  sha256: 76b8029096148d43844f6c1b2596cfb7fbdcd741615ca04dba430b8bcfdf5c38
+  origin: incluido en endes/raw/2019/portal/691-Modulo70.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo70.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_REC95
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_REC95.pdf
+  bytes: 448642.0
+  sha256: 7486a1bc22e14855c50e054c6dc8d98d520f23a2981c95c99c357aaeba20c93b
+  origin: incluido en endes/raw/2019/portal/691-Modulo70.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo70.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_RECH44
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_RECH44.pdf
+  bytes: 113192.0
+  sha256: 79e0981c97fe81ddf42649a55d6ff796493c0c196cc1d0743dd9fbfeaf50cef9
+  origin: incluido en endes/raw/2019/portal/691-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo74.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_RECH5
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_RECH5.pdf
+  bytes: 133015.0
+  sha256: 7df646091c66de91914c82402ff76e48b7fe93f199f418ac32a9b98ed6dc2e7d
+  origin: incluido en endes/raw/2019/portal/691-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo74.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-DiccionarioIndividual_-_RECH6
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/DiccionarioIndividual_-_RECH6.pdf
+  bytes: 132559.0
+  sha256: df005a8c0462ccc0f11b0ac1d700d3cd07aeae6497747b1306c7d669d0a5a37a
+  origin: incluido en endes/raw/2019/portal/691-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo74.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-FichaTecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2020'
+  vault_path: endes/sources/2020/FichaTecnica.pdf
+  bytes: 633493.0
+  sha256: 45ac4da446bf138b664fcaf9bdd6865c58342fa4bc31ef21531272bf4d65121a
+  origin: incluido en endes/raw/2020/portal/739-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-CUESTIONARIO_INDIVIDUAL_ENDES_2020
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2020'
+  vault_path: endes/sources/2020/CUESTIONARIO_INDIVIDUAL_ENDES_2020.pdf
+  bytes: 7080468.0
+  sha256: 696e95ef198b5a5297aa910525f5fcc41a63dccac24896f70837e95d774af16b
+  origin: incluido en endes/raw/2020/portal/739-Modulo1631.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2020'
+  vault_path: endes/sources/2020/CUESTIONARIO_DE_SALUD_ENDES_2020.pdf
+  bytes: 1929121.0
+  sha256: cfb98019e16a126fa9a6c9bf79699c884435cfe5f385008ac9aa7233ee8c8934
+  origin: incluido en endes/raw/2020/portal/739-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-FICHA_TECNICA_ENDES_2021
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2021'
+  vault_path: endes/sources/2021/FICHA_TECNICA_ENDES_2021.pdf
+  bytes: 965692.0
+  sha256: 59215fa5f31ddb1146e09b992ba3126d58651ac3de623666cfc0374620fde80e
+  origin: incluido en endes/raw/2021/portal/760-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2021'
+  vault_path: endes/sources/2021/CUESTIONARIO_DE_SALUD_ENDES_2021.pdf
+  bytes: 756475.0
+  sha256: de690acdc80f2194547dc291dffe21c1c8d65ccdfd85099d74c2d8ac3e0f6e6f
+  origin: incluido en endes/raw/2021/portal/760-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2022-FICHA_TECNICA-ENDES_2022
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2022'
+  vault_path: endes/sources/2022/FICHA_TECNICA-ENDES_2022.pdf
+  bytes: 1104875.0
+  sha256: fbd398dcc86397e7f91cd5e7fd35368b1e59840f8fbf6b9d8ba3b7bf0500caef
+  origin: incluido en endes/raw/2022/portal/786-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2022-CUESTIONARIO_INDIVIDUAL_ENDES_2022
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2022'
+  vault_path: endes/sources/2022/CUESTIONARIO_INDIVIDUAL_ENDES_2022.pdf
+  bytes: 3140080.0
+  sha256: c39384d8e8904ca8a7f23086cadb1907ac47e849fa98611daff3d806b3dc7582
+  origin: incluido en endes/raw/2022/portal/786-Modulo1631.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2022'
+  vault_path: endes/sources/2022/CUESTIONARIO_DE_SALUD_ENDES_2022.pdf
+  bytes: 768001.0
+  sha256: fd6a820d39e97cb470e9911ebfdfd87649dc9de62a9503952137e2f6e35076d5
+  origin: incluido en endes/raw/2022/portal/786-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-FICHA_TECNICA-ENDES_2023
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2023'
+  vault_path: endes/sources/2023/FICHA_TECNICA-ENDES_2023.pdf
+  bytes: 3161471.0
+  sha256: abca03cacbd239c279c4d33d4def10ea2b939e1dc86fb5e3233260573f6e1684
+  origin: incluido en endes/raw/2023/portal/910-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2023'
+  vault_path: endes/sources/2023/CUESTIONARIO_DE_SALUD_ENDES_2023.PDF
+  bytes: 778411.0
+  sha256: 803fd34ebf861b4d768f328461563914306339a6c52d432da121c3037c2685d1
+  origin: incluido en endes/raw/2023/portal/910-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-Diccionario_-_RECH0
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/Diccionario_-_RECH0.pdf
+  bytes: 119201.0
+  sha256: 208d5d3c0e3d29ef353f9875691b77cc47f028623c7807c3a1ce275abbd6bda5
+  origin: incluido en endes/raw/2024/portal/968-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-FICHA_TECNICA-ENDES_2024
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2024'
+  vault_path: endes/sources/2024/FICHA_TECNICA-ENDES_2024.pdf
+  bytes: 706542.0
+  sha256: ad40972dc93a37980da5c7298d7ebfb6407749e184289201206d327f45556393
+  origin: incluido en endes/raw/2024/portal/968-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-CUESTIONARIO_INDIVIDUAL_ENDES_2024
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2024'
+  vault_path: endes/sources/2024/CUESTIONARIO_INDIVIDUAL_ENDES_2024.pdf
+  bytes: 7079549.0
+  sha256: a3016cafe624118c8d6231eb557039f6806e7b40d5318a752390ad39eb1c8e7e
+  origin: incluido en endes/raw/2024/portal/968-Modulo1631.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-Diccionario_-_REC43
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/Diccionario_-_REC43.pdf
+  bytes: 162226.0
+  sha256: 13ee9a49abbacb433062c47ee43ffea0e946f6a67d21b5bf513d274c1c93897e
+  origin: incluido en endes/raw/2024/portal/968-Modulo1634.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-Diccionario_-_REC44
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/Diccionario_-_REC44.pdf
+  bytes: 112592.0
+  sha256: ef2341d56c62a3d3f18ae48f6f2ea4213953823b21e9f3db209def10734da83b
+  origin: incluido en endes/raw/2024/portal/968-Modulo1638.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024
+  publisher: INEI
+  kind: cuestionario-salud
+  year: '2024'
+  vault_path: endes/sources/2024/CUESTIONARIO_DE_SALUD_ENDES_2024.pdf
+  bytes: 1913248.0
+  sha256: 9189f36ee8093c3a23cb3d238105d95f7aaec30716de925043b5711d60dfa609
+  origin: incluido en endes/raw/2024/portal/968-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-Diccionario_-_CSALUD01
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/Diccionario_-_CSALUD01.pdf
+  bytes: 211002.0
+  sha256: c524b6bdcede19969512095f1aa0341df791129f8647a6cbcde9d89da4313859
+  origin: incluido en endes/raw/2024/portal/968-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-Diccionario_-_CSALUD08
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/Diccionario_-_CSALUD08.pdf
+  bytes: 319465.0
+  sha256: 59ace0f2e814f3b32943c06d759030fb25e3392d0e15b93495dbe499f90278f4
+  origin: incluido en endes/raw/2024/portal/968-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-11'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: dhs-DHSQ6-model-questionnaire-phase6
+  publisher: The DHS Program (ICF)
+  kind: cuestionario-modelo
+  year: .na
+  vault_path: endes/sources/dhs/DHS6_Questionnaires_5Nov2012_DHSQ6.pdf
+  bytes: 1129510.0
+  sha256: ae80780f6113593e4a11c25b10afb9cdedb7430e0c8448fa538c7c2144d8de95
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSQ6/DHS6_Questionnaires_5Nov2012_DHSQ6.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSG4-recode6-manual
+  publisher: The DHS Program (ICF)
+  kind: manual-recode
+  year: .na
+  vault_path: endes/sources/dhs/Recode6_DHS_22March2013_DHSG4.pdf
+  bytes: 1542297.0
+  sha256: 9b3c7c71c2cbdab8ac315bdca9980923e2c177bd050a8db106dba1b4a933a3be
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG4/Recode6_DHS_22March2013_DHSG4.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSG4-recode6-map
+  publisher: The DHS Program (ICF)
+  kind: mapa-recode
+  year: .na
+  vault_path: endes/sources/dhs/Recode6_Map_22March2013_DHSG4.pdf
+  bytes: 1103127.0
+  sha256: 5440b1c1d89ee0112f67836c17a9c254ebf78b2ac0a422fcb4a39bc06b6c0126
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG4/Recode6_Map_22March2013_DHSG4.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSG4-recode7-manual
+  publisher: The DHS Program (ICF)
+  kind: manual-recode
+  year: .na
+  vault_path: endes/sources/dhs/Recode7_DHS_10Sep2018_DHSG4.pdf
+  bytes: 1300131.0
+  sha256: f978284a94d28d2b5054c1300a5ffd3f68c71308ad107b4a9f961bf6c701294e
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG4/Recode7_DHS_10Sep2018_DHSG4.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSG4-recode7-map
+  publisher: The DHS Program (ICF)
+  kind: mapa-recode
+  year: .na
+  vault_path: endes/sources/dhs/Recode7_Map_31Aug2018_DHSG4.pdf
+  bytes: 347898.0
+  sha256: 8bb154e82982e5ff8963abe7865a941525b48bc7a0e89d16405603749935a763
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG4/Recode7_Map_31Aug2018_DHSG4.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSG1-guide-statistics-dhs7-2020
+  publisher: The DHS Program (ICF)
+  kind: guia-estadisticas
+  year: .na
+  vault_path: endes/sources/dhs/Guide_to_DHS_Statistics_DHS-7_v2.pdf
+  bytes: 4914605.0
+  sha256: c92f43f3703806fae16894e9925e193e789c02169a82db010a069e21a8f79517
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-7_v2.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSM4-sampling-manual-dhs6
+  publisher: The DHS Program (ICF)
+  kind: manual-muestreo
+  year: .na
+  vault_path: endes/sources/dhs/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf
+  bytes: 4453150.0
+  sha256: b4cb1008a14b36067c3a4383c550b1107197d17cf422c647ca4e1c67964e39c1
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSM4/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: dhs-DHSM1-interviewer-manual-dhs6
+  publisher: The DHS Program (ICF)
+  kind: manual-entrevistador
+  year: .na
+  vault_path: endes/sources/dhs/DHS6_Interviewer_Manual_19Oct2012_DHSM1.pdf
+  bytes: 1500405.0
+  sha256: 50332981cf21404abf1ef32110aae0422fe79c0fb75d4ee8c4c9a97deedcf158
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSM1/DHS6_Interviewer_Manual_19Oct2012_DHSM1.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-11-11'
+  provided_by: psotob91
+- id: percy-D0-pre-captura-protocolos
+  publisher: documento no identificado (captura aportada por Percy)
+  kind: captura-pantalla
+  year: 2026.0
+  vault_path: endes/sources/aportes_percy/D0-pre_captura_protocolos_2026-11-11.png
+  bytes: 63838.0
+  sha256: 22e8bfa0b6e639b65a676dbb9f6589e7e5c0010f87f4c4d7e9ba45a1907bc907
+  origin: captura de pantalla aportada por Percy en la sesion de la fase 0 (D0-pre)
+    y reenviada en el chat el 2026-11-11
+  origin_url: '[C: URL no registrada; documento de origen no identificado]'
+  provided_by: psotob91
+  license: no aplica (captura de un documento de Percy)
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-11-12'
+  note: 'Lista de entregables: informes de desarrollo del protocolo de los estudios
+    CSMC (ENDES 2014-2024) y El Nino costero (2017 y 2023), presentados a la Direccion
+    de Investigacion y al CIEI.'
+- id: percy-csmc-protocol-a-ensap
+  publisher: Percy (psotob91), estudio csmc-mental-health (repo hermano)
+  kind: protocolo-estudio
+  year: 2026.0
+  vault_path: endes/sources/aportes_percy/csmc_protocol-a-ensap_2026-11-12.docx
+  bytes: 94796.0
+  sha256: ed8d7ed200c5d27bcad9ab0a78da1e09ac9cb4b451f225eb40c3b98d9fddc875
+  origin: copia de C:/health-research-workspace/csmc-mental-health/04_protocol/protocol-a-ensap.docx
+    (commit eef4bcd, 2026-11-11 23:03 -0500), tomada el 2026-11-12 antes de extraer
+    su texto (fase 1, sesion A)
+  origin_url: '[C: URL no registrada; repo privado csmc-mental-health, ruta 04_protocol/protocol-a-ensap.docx]'
+  provided_by: psotob91
+  license: no aplica (protocolo propio de Percy, aun no publicado)
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-11-12'
+  note: Protocolo de nivel A (ENSAP) del estudio CSMC y brecha de tratamiento de la
+    depresion, ENDES 2014-2024. Insumo de solo lectura para fijar variables e indicadores
+    prioritarios de la fase 1. Texto extraido con scripts/protocol_to_text.R a endes/sources/_txt/
+    (local, no va a git).
+- id: endes-2015-violencia-CUESTIONARIO_INDIVIDUAL_2015
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2015'
+  vault_path: endes/sources/2015/violencia_CUESTIONARIO_INDIVIDUAL_2015.pdf
+  bytes: 3170661.0
+  sha256: a6ccc8c0c5e141bd30733fa5b20d9ea71dc814fdcbd890de171de8bd41d6b29d
+  origin: incluido en endes/raw/2015/portal/504-Modulo73.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo73.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-violencia-CuestionarioIndividual
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2017'
+  vault_path: endes/sources/2017/violencia_CuestionarioIndividual.pdf
+  bytes: 2621145.0
+  sha256: a630ac2b9164e51a0e407509f10dc81cb18f621043891ab6ad073099aa33fe77
+  origin: incluido en endes/raw/2017/portal/605-Modulo73.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo73.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-violencia-DiccionarioIndividual_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/violencia_DiccionarioIndividual_-_REC84DV.pdf
+  bytes: 306189.0
+  sha256: 91c18a0f2e300297e4d92f42d95bd95d957af15a024b428a9219da9527ae41ee
+  origin: incluido en endes/raw/2019/portal/691-Modulo73.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo73.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-violencia-Diccionario_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/violencia_Diccionario_-_REC84DV.pdf
+  bytes: 184185.0
+  sha256: 2b85ff7851d4ab20792dd6d99aeb6299df4835b3034e30e7f62e9c0575570eb2
+  origin: incluido en endes/raw/2020/portal/739-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-violencia-CUESTIONARIO_INDIVIDUAL_ENDES_2021
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2021'
+  vault_path: endes/sources/2021/violencia_CUESTIONARIO_INDIVIDUAL_ENDES_2021.pdf
+  bytes: 3036375.0
+  sha256: b151e8f719547f529e59dfa3774d78ff6f5359cb611aef2aeefe2e7cedaaf22d
+  origin: incluido en endes/raw/2021/portal/760-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-violencia-Diccionario_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/violencia_Diccionario_-_REC84DV.pdf
+  bytes: 186079.0
+  sha256: 278676cd9031b33a5684e2bb1e5ca7ec9c47265b9e7ddf0c55da27c3c47a7e77
+  origin: incluido en endes/raw/2021/portal/760-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2022-violencia-Diccionario_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2022'
+  vault_path: endes/sources/2022/violencia_Diccionario_-_REC84DV.pdf
+  bytes: 186079.0
+  sha256: 278676cd9031b33a5684e2bb1e5ca7ec9c47265b9e7ddf0c55da27c3c47a7e77
+  origin: incluido en endes/raw/2022/portal/786-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/786-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-violencia-CUESTIONARIO_INDIVIDUAL_ENDES_2023
+  publisher: INEI
+  kind: cuestionario-individual
+  year: '2023'
+  vault_path: endes/sources/2023/violencia_CUESTIONARIO_INDIVIDUAL_ENDES_2023.PDF
+  bytes: 3161303.0
+  sha256: 3cfa02ff93e2361f862a5ae296f2b2ffd5aa8893d42ff7ada81195181c19b947
+  origin: incluido en endes/raw/2023/portal/910-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-violencia-Diccionario_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/violencia_Diccionario_-_REC84DV.pdf
+  bytes: 474315.0
+  sha256: 0dbc874c61062ad5ba65902e7da6fb59dabf62ed05454e6b7d1c3561b9f1ae26
+  origin: incluido en endes/raw/2023/portal/910-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-violencia-Diccionario_-_REC84DV
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/violencia_Diccionario_-_REC84DV.pdf
+  bytes: 179774.0
+  sha256: 0e63cf2aa027d07735845990ec98f8eb12899447c31efd28b6713b7a65a14bea
+  origin: incluido en endes/raw/2024/portal/968-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2014-violencia-Ficha_Tecnica
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2014'
+  vault_path: endes/sources/2014/violencia_Ficha_Tecnica.pdf
+  bytes: 491230.0
+  sha256: 79c02a1c4e911429077e14ffd88e6a4bbb77a1bf796f2ab7c3989f448d86abd2
+  origin: incluido en endes/raw/2014/portal/441-Modulo73.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-11-12'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/441-Modulo73.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2009-dicc-Diccionario2009
+  publisher: INEI
+  kind: diccionario
+  year: '2009'
+  vault_path: endes/sources/2009/dicc_m64_Diccionario2009.pdf
+  bytes: 3225467.0
+  sha256: de9f76c2377b8d666f9e4f7db3f2a2cd15779091231db272a425e1760748c0f0
+  origin: incluido en endes/raw/2009/portal/238-Modulo64.zip
+  also_in: endes/raw/2009/portal/238-Modulo65.zip; endes/raw/2009/portal/238-Modulo66.zip;
+    endes/raw/2009/portal/238-Modulo67.zip; endes/raw/2009/portal/238-Modulo69.zip;
+    endes/raw/2009/portal/238-Modulo70.zip; endes/raw/2009/portal/238-Modulo71.zip;
+    endes/raw/2009/portal/238-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/238-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2010-dicc-Diccionario_ENDES_2010
+  publisher: INEI
+  kind: diccionario
+  year: '2010'
+  vault_path: endes/sources/2010/dicc_m64_Diccionario_ENDES_2010.pdf
+  bytes: 700452.0
+  sha256: 75a888d1a2d94b9aecadc9836447f7120f4d41bf6e6d0ac3cf558926bfa1c71d
+  origin: incluido en endes/raw/2010/portal/260-Modulo64.zip
+  also_in: endes/raw/2010/portal/260-Modulo65.zip; endes/raw/2010/portal/260-Modulo66.zip;
+    endes/raw/2010/portal/260-Modulo67.zip; endes/raw/2010/portal/260-Modulo69.zip;
+    endes/raw/2010/portal/260-Modulo70.zip; endes/raw/2010/portal/260-Modulo71.zip;
+    endes/raw/2010/portal/260-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/260-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2011-dicc-Diccionario2011
+  publisher: INEI
+  kind: diccionario
+  year: '2011'
+  vault_path: endes/sources/2011/dicc_m64_Diccionario2011.pdf
+  bytes: 612392.0
+  sha256: ed12203c1f9ed62898e5bd3df2467a56efa64348734c34ff2981aa4dfac122d5
+  origin: incluido en endes/raw/2011/portal/290-Modulo64.zip
+  also_in: endes/raw/2011/portal/290-Modulo65.zip; endes/raw/2011/portal/290-Modulo66.zip;
+    endes/raw/2011/portal/290-Modulo67.zip; endes/raw/2011/portal/290-Modulo69.zip;
+    endes/raw/2011/portal/290-Modulo70.zip; endes/raw/2011/portal/290-Modulo71.zip;
+    endes/raw/2011/portal/290-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/290-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2012-dicc-Diccionario_2012
+  publisher: INEI
+  kind: diccionario
+  year: '2012'
+  vault_path: endes/sources/2012/dicc_m64_Diccionario_2012.pdf
+  bytes: 222123.0
+  sha256: 61fd99a069693cbc7e0a59193fa715c86888956472fda28a0c17d09b411d7a70
+  origin: incluido en endes/raw/2012/portal/323-Modulo64.zip
+  also_in: endes/raw/2012/portal/323-Modulo65.zip; endes/raw/2012/portal/323-Modulo66.zip;
+    endes/raw/2012/portal/323-Modulo67.zip; endes/raw/2012/portal/323-Modulo69.zip;
+    endes/raw/2012/portal/323-Modulo70.zip; endes/raw/2012/portal/323-Modulo71.zip;
+    endes/raw/2012/portal/323-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/323-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2013-dicc-Diccionario_salud
+  publisher: INEI
+  kind: diccionario
+  year: '2013'
+  vault_path: endes/sources/2013/dicc_m64_Diccionario_salud.pdf
+  bytes: 70716.0
+  sha256: 3689a97143ec8d41251adad4392e2a58349356a46855d709bb96e74dc321ce06
+  origin: incluido en endes/raw/2013/portal/407-Modulo64.zip
+  also_in: endes/raw/2013/portal/407-Modulo65.zip; endes/raw/2013/portal/407-Modulo66.zip;
+    endes/raw/2013/portal/407-Modulo67.zip; endes/raw/2013/portal/407-Modulo69.zip;
+    endes/raw/2013/portal/407-Modulo70.zip; endes/raw/2013/portal/407-Modulo71.zip;
+    endes/raw/2013/portal/407-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2013-dicc-Diccionario
+  publisher: INEI
+  kind: diccionario
+  year: '2013'
+  vault_path: endes/sources/2013/dicc_m64_Diccionario.pdf
+  bytes: 479477.0
+  sha256: cfba1284441ae716f76cc99eb361ba536ec436ea119a32b1fa6b64e18ba492ae
+  origin: incluido en endes/raw/2013/portal/407-Modulo64.zip
+  also_in: endes/raw/2013/portal/407-Modulo65.zip; endes/raw/2013/portal/407-Modulo66.zip;
+    endes/raw/2013/portal/407-Modulo67.zip; endes/raw/2013/portal/407-Modulo69.zip;
+    endes/raw/2013/portal/407-Modulo70.zip; endes/raw/2013/portal/407-Modulo71.zip;
+    endes/raw/2013/portal/407-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/407-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2015-dicc-DICCIONARIO_DE_DATOS_HOGAR_2015
+  publisher: INEI
+  kind: diccionario
+  year: '2015'
+  vault_path: endes/sources/2015/dicc_m64_DICCIONARIO_DE_DATOS_HOGAR_2015.pdf
+  bytes: 176047.0
+  sha256: b3da5eb3d879c7804e15d57cfaf761aa3929985b053c4161cd6373469b03b1b8
+  origin: incluido en endes/raw/2015/portal/504-Modulo64.zip
+  also_in: endes/raw/2015/portal/504-Modulo65.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2015-dicc-DICCIONARIO_DE_DATOS_MUJER_2015
+  publisher: INEI
+  kind: diccionario
+  year: '2015'
+  vault_path: endes/sources/2015/dicc_m66_DICCIONARIO_DE_DATOS_MUJER_2015.pdf
+  bytes: 882492.0
+  sha256: b0a2793bab9bbfab416d17e983e39efa055d1eb9c50fefeb5f8e037fcf6f5650
+  origin: incluido en endes/raw/2015/portal/504-Modulo66.zip
+  also_in: endes/raw/2015/portal/504-Modulo67.zip; endes/raw/2015/portal/504-Modulo69.zip;
+    endes/raw/2015/portal/504-Modulo70.zip; endes/raw/2015/portal/504-Modulo71.zip;
+    endes/raw/2015/portal/504-Modulo73.zip; endes/raw/2015/portal/504-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2015-dicc-DICCIONARIO_SALUD_2015
+  publisher: INEI
+  kind: diccionario
+  year: '2015'
+  vault_path: endes/sources/2015/dicc_m414_DICCIONARIO_SALUD_2015.pdf
+  bytes: 163904.0
+  sha256: 84680d61a2c11bd706dd0b919e8c89f7e62a389e8f46cbdff67328e5fa211021
+  origin: incluido en endes/raw/2015/portal/504-Modulo414.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/504-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-dicc-DICCIONARIO_DE_DATOS_DEL_HOGAR_2016
+  publisher: INEI
+  kind: diccionario
+  year: '2016'
+  vault_path: endes/sources/2016/dicc_m64_DICCIONARIO_DE_DATOS_DEL_HOGAR_2016.pdf
+  bytes: 177677.0
+  sha256: 9094edbf7f21a81433f43c23921b8f1bbf2bea79a32a5b1f693e75077e452dd4
+  origin: incluido en endes/raw/2016/portal/548-Modulo64.zip
+  also_in: endes/raw/2016/portal/548-Modulo65.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-dicc-DICCIONARIO_DE_DATOS_INDIVIDUAL_2016
+  publisher: INEI
+  kind: diccionario
+  year: '2016'
+  vault_path: endes/sources/2016/dicc_m66_DICCIONARIO_DE_DATOS_INDIVIDUAL_2016.pdf
+  bytes: 895502.0
+  sha256: 551723a319dbd1e033393f01b1186be75a8a6792e898da057960dd911869c190
+  origin: incluido en endes/raw/2016/portal/548-Modulo66.zip
+  also_in: endes/raw/2016/portal/548-Modulo67.zip; endes/raw/2016/portal/548-Modulo69.zip;
+    endes/raw/2016/portal/548-Modulo70.zip; endes/raw/2016/portal/548-Modulo71.zip;
+    endes/raw/2016/portal/548-Modulo73.zip; endes/raw/2016/portal/548-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2016-dicc-DICCIONARIO_DE_DATOS_SALUD_2016
+  publisher: INEI
+  kind: diccionario
+  year: '2016'
+  vault_path: endes/sources/2016/dicc_m414_DICCIONARIO_DE_DATOS_SALUD_2016.pdf
+  bytes: 178474.0
+  sha256: 4141ba81ee74de622ec738c9a53cb6bb527c78551499b7393af58c141abf1134
+  origin: incluido en endes/raw/2016/portal/548-Modulo414.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-dicc-DiccionarioHogar
+  publisher: INEI
+  kind: diccionario
+  year: '2017'
+  vault_path: endes/sources/2017/dicc_m64_DiccionarioHogar.pdf
+  bytes: 196622.0
+  sha256: 9da14af6c27eaa856588e65fe83854ca732ff57b518f63aae87873da44642352
+  origin: incluido en endes/raw/2017/portal/605-Modulo64.zip
+  also_in: endes/raw/2017/portal/605-Modulo65.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-dicc-DiccionarioIndividual
+  publisher: INEI
+  kind: diccionario
+  year: '2017'
+  vault_path: endes/sources/2017/dicc_m66_DiccionarioIndividual.pdf
+  bytes: 963242.0
+  sha256: f2193b319488dd2cc933e7dbe36a21a2458c17ba9bff2d75a74460c7fbccc13a
+  origin: incluido en endes/raw/2017/portal/605-Modulo66.zip
+  also_in: endes/raw/2017/portal/605-Modulo67.zip; endes/raw/2017/portal/605-Modulo69.zip;
+    endes/raw/2017/portal/605-Modulo70.zip; endes/raw/2017/portal/605-Modulo71.zip;
+    endes/raw/2017/portal/605-Modulo73.zip; endes/raw/2017/portal/605-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2017-dicc-DiccionarioSalud
+  publisher: INEI
+  kind: diccionario
+  year: '2017'
+  vault_path: endes/sources/2017/dicc_m414_DiccionarioSalud.pdf
+  bytes: 298011.0
+  sha256: eece6029be08362ff23bacb29186798916eb7cd90a2a7cad2e32110b4c1f0fda
+  origin: incluido en endes/raw/2017/portal/605-Modulo414.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/605-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-dicc-DiccionarioHogar
+  publisher: INEI
+  kind: diccionario
+  year: '2018'
+  vault_path: endes/sources/2018/dicc_m64_DiccionarioHogar.pdf
+  bytes: 2559295.0
+  sha256: 9922ba7ac3f1589271eac74e74319389e6e1cf435dee8b1df354a2ce7da6b90f
+  origin: incluido en endes/raw/2018/portal/638-Modulo64.zip
+  also_in: endes/raw/2018/portal/638-Modulo65.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo64.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-dicc-DiccionarioIndividual
+  publisher: INEI
+  kind: diccionario
+  year: '2018'
+  vault_path: endes/sources/2018/dicc_m66_DiccionarioIndividual.pdf
+  bytes: 2012564.0
+  sha256: a9dabdb1ab1d41516f9e636c3c565ce8e64841dda1647d466701646d8912fead
+  origin: incluido en endes/raw/2018/portal/638-Modulo66.zip
+  also_in: endes/raw/2018/portal/638-Modulo67.zip; endes/raw/2018/portal/638-Modulo69.zip;
+    endes/raw/2018/portal/638-Modulo70.zip; endes/raw/2018/portal/638-Modulo71.zip;
+    endes/raw/2018/portal/638-Modulo73.zip; endes/raw/2018/portal/638-Modulo74.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo66.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2018-dicc-DiccionarioSalud
+  publisher: INEI
+  kind: diccionario
+  year: '2018'
+  vault_path: endes/sources/2018/dicc_m414_DiccionarioSalud.pdf
+  bytes: 320312.0
+  sha256: 1c1bdefba276e1c37c7eee988138aae70f7ff9341ed6c1cc69393f3b830e957c
+  origin: incluido en endes/raw/2018/portal/638-Modulo414.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/638-Modulo414.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-dicc-DiccionarioIndividual_-_RE516171
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/dicc_m71_DiccionarioIndividual_-_RE516171.pdf
+  bytes: 288636.0
+  sha256: ff6ccd215f1cfd90be920f8667922af6e922a941785bd50390e1bacb6ed63d1a
+  origin: incluido en endes/raw/2019/portal/691-Modulo71.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo71.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2019-dicc-DiccionarioIndividual_-_REC83
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  vault_path: endes/sources/2019/dicc_m73_DiccionarioIndividual_-_REC83.pdf
+  bytes: 109320.0
+  sha256: 96d949a6dd5ac8ce8429ce3db8cfc32488e2ece9fb7c74d4fe2aded06de559f1
+  origin: incluido en endes/raw/2019/portal/691-Modulo73.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/691-Modulo73.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH0
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1629_Diccionario_-_RECH0.pdf
+  bytes: 120680.0
+  sha256: 24fb4b4ca6b8c7c95f1596653614a92ec679e0bf0ee5bfb15ced081969d2ab61
+  origin: incluido en endes/raw/2020/portal/739-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH1
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1629_Diccionario_-_RECH1.pdf
+  bytes: 119364.0
+  sha256: 7d302efc37ef1818a9468d286d52cfc5da2837d9a508afa1adfd23a6068915a7
+  origin: incluido en endes/raw/2020/portal/739-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH4
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1629_Diccionario_-_RECH4.pdf
+  bytes: 114803.0
+  sha256: c114b5f973004fa194f423edd531613fc76b74451da1bb32964023dfd5abf122
+  origin: incluido en endes/raw/2020/portal/739-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECHM
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1629_Diccionario_-_RECHM.pdf
+  bytes: 105774.0
+  sha256: 369a8a518860e0c7f8f0536d8189c8d517a8b082c735cff567ffb11f9d720238
+  origin: incluido en endes/raw/2020/portal/739-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH23
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1630_Diccionario_-_RECH23.pdf
+  bytes: 165385.0
+  sha256: 0e72fb9ca94676e58b4736e52439180a09d3807381bdd4ee603b01323b493a55
+  origin: incluido en endes/raw/2020/portal/739-Modulo1630.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1630.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC0111
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1631_Diccionario_-_REC0111.pdf
+  bytes: 162581.0
+  sha256: 837d1034440c9a9fcb42217e78a6215f5cf229533464eea85c1cd244f0b4f0bd
+  origin: incluido en endes/raw/2020/portal/739-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC91
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1631_Diccionario_-_REC91.pdf
+  bytes: 294186.0
+  sha256: c51b9a591ce512932a33f08dd95cea00b5f690ca693b8a3e001c22576a06a478
+  origin: incluido en endes/raw/2020/portal/739-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RE223132
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1632_Diccionario_-_RE223132.pdf
+  bytes: 181827.0
+  sha256: b5e0e67ad623f25284d0565feed1608b70387601c275799a50ecd3d5d25f7578
+  origin: incluido en endes/raw/2020/portal/739-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC21
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1632_Diccionario_-_REC21.pdf
+  bytes: 116461.0
+  sha256: 722b129ea0d6c1e2077b742bf1ef2de1e553aea07863787eb4595f5a03a62b37
+  origin: incluido en endes/raw/2020/portal/739-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC41
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1633_Diccionario_-_REC41.pdf
+  bytes: 227910.0
+  sha256: 43c8ae87eb333005289c1afc2ea0d2076cce9b41964cdaf989d58348d9a2169e
+  origin: incluido en endes/raw/2020/portal/739-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC94
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1633_Diccionario_-_REC94.pdf
+  bytes: 132643.0
+  sha256: 78c72388b3a1d34455d213b780a6c4b8aa446843e9202f72b1b44152882ac04c
+  origin: incluido en endes/raw/2020/portal/739-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_DIT
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1634_Diccionario_-_DIT.pdf
+  bytes: 133769.0
+  sha256: 0f9eede7bbd2150ccb080164b052247dba355032a6f86c1adc86cb36a987d27e
+  origin: incluido en endes/raw/2020/portal/739-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC42
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1634_Diccionario_-_REC42.pdf
+  bytes: 165550.0
+  sha256: 93dea242b6eab4c700898cac377b03bc7cdae3b0e731621e8ca7f9dcd1b03f9e
+  origin: incluido en endes/raw/2020/portal/739-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC43
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1634_Diccionario_-_REC43.pdf
+  bytes: 162914.0
+  sha256: e53aa7c603388283ef0cfb57c7d0d0072c31241bf10b528094047f8bb626c31a
+  origin: incluido en endes/raw/2020/portal/739-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC95
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1634_Diccionario_-_REC95.pdf
+  bytes: 1003002.0
+  sha256: 70fcefcbb08c721807f40ee3489e50bdce8a462e707ac5eed510f1ee7c3231ae
+  origin: incluido en endes/raw/2020/portal/739-Modulo1634.zip
+  inherited_by:
+  - '2021'
+  - '2022'
+  also_in: endes/raw/2021/portal/760-Modulo1634.zip; endes/raw/2022/portal/786-Modulo1634.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RE516171
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1635_Diccionario_-_RE516171.pdf
+  bytes: 177155.0
+  sha256: 23255f546cf280ff9df3b4e48c71ce42016b791716e1f8a380665d593b37807c
+  origin: incluido en endes/raw/2020/portal/739-Modulo1635.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1635.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_REC83
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1637_Diccionario_-_REC83.pdf
+  bytes: 108124.0
+  sha256: a26f7378b69784bb93a1a973e060adadb2fd14354451c8bebdefa34c693670d0
+  origin: incluido en endes/raw/2020/portal/739-Modulo1637.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH44
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1638_Diccionario_-_RECH44.pdf
+  bytes: 115058.0
+  sha256: 7d74f35fa8dd019c3f0aeba7d300dec007cefd5cb188bb062183ab3a25eee5d7
+  origin: incluido en endes/raw/2020/portal/739-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH5
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1638_Diccionario_-_RECH5.pdf
+  bytes: 117764.0
+  sha256: e4abf4ac48f3ac7bdec97954f8f790ccad04a29d11b32dc313550477d11fc89f
+  origin: incluido en endes/raw/2020/portal/739-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_RECH6
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1638_Diccionario_-_RECH6.pdf
+  bytes: 116815.0
+  sha256: 6474562ea7245bf6bbc055ab983616cc131280828e8b220bd92c952262ea4d8d
+  origin: incluido en endes/raw/2020/portal/739-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_CSALUD01
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1640_Diccionario_-_CSALUD01.pdf
+  bytes: 355508.0
+  sha256: 06defa2c1e756df3ce42ef060900cf60dcd408afef4372b32647b844a6eb684a
+  origin: incluido en endes/raw/2020/portal/739-Modulo1640.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2020-dicc-Diccionario_-_CSALUD08
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  vault_path: endes/sources/2020/dicc_m1640_Diccionario_-_CSALUD08.pdf
+  bytes: 167927.0
+  sha256: 15af9285f5d7a1e47f7d7da9b9e0d8d779a063c0df01fbd1ee6475d55e0585f4
+  origin: incluido en endes/raw/2020/portal/739-Modulo1640.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/739-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH0
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1629_Diccionario_-_RECH0.pdf
+  bytes: 152072.0
+  sha256: 24d1d118914d219e3fdcc41febc3f23de1462f389c0f253321a30b8eb0ebd5fa
+  origin: incluido en endes/raw/2021/portal/760-Modulo1629.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH1
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1629_Diccionario_-_RECH1.pdf
+  bytes: 117603.0
+  sha256: 7f5a94b4f40daf199c3efde0a839348eb706b1a47a5ec1d7d724c3757c91d8af
+  origin: incluido en endes/raw/2021/portal/760-Modulo1629.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH4
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1629_Diccionario_-_RECH4.pdf
+  bytes: 112577.0
+  sha256: 1dc4276663a30c7ff378294fe9a5e6c34bdea9337af3575b0a369491b84fc928
+  origin: incluido en endes/raw/2021/portal/760-Modulo1629.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECHM
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1629_Diccionario_-_RECHM.pdf
+  bytes: 103440.0
+  sha256: e3970ccd51d9e06122f21a756fc4dae667404041107805e9e0dea08a60afef79
+  origin: incluido en endes/raw/2021/portal/760-Modulo1629.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1629.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH23
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1630_Diccionario_-_RECH23.pdf
+  bytes: 161872.0
+  sha256: 30c3a7f74d2abe8353815fa90185a10023a4b4a138d6b15f526030ed055bf993
+  origin: incluido en endes/raw/2021/portal/760-Modulo1630.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1630.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1630.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC0111
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1631_Diccionario_-_REC0111.pdf
+  bytes: 162945.0
+  sha256: ac1a7e7a23c746c8fdd26c8ef48a6ed37af554a6e9d88877de9ace38cba3c4c5
+  origin: incluido en endes/raw/2021/portal/760-Modulo1631.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1631.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC91
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1631_Diccionario_-_REC91.pdf
+  bytes: 295479.0
+  sha256: 0833efed4b8504be71e61fd47b0bb0c6845d632ccff3ee3a85ce099b4f5fb210
+  origin: incluido en endes/raw/2021/portal/760-Modulo1631.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1631.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RE223132
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1632_Diccionario_-_RE223132.pdf
+  bytes: 179085.0
+  sha256: cda9f3f4dbd61e9c0419be69b5f998a6358a6ddaddb01f8efc74daf8c1c71c9b
+  origin: incluido en endes/raw/2021/portal/760-Modulo1632.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1632.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC21
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1632_Diccionario_-_REC21.pdf
+  bytes: 118431.0
+  sha256: b6c35d0af7f09ed4d2a699dc08033d8b1e957b644527f8d8313f65887b7f952f
+  origin: incluido en endes/raw/2021/portal/760-Modulo1632.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1632.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC41
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1633_Diccionario_-_REC41.pdf
+  bytes: 227805.0
+  sha256: 4c9e432e4fff02a21fec37667d4ffda508b464427a36aa473fd6cee199a15779
+  origin: incluido en endes/raw/2021/portal/760-Modulo1633.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1633.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC94
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1633_Diccionario_-_REC94.pdf
+  bytes: 133872.0
+  sha256: 45b6967504e35b21e2a9fc0bf7ef460f52629f5ed66032d1d5650072533e6a44
+  origin: incluido en endes/raw/2021/portal/760-Modulo1633.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1633.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_DIT
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1634_Diccionario_-_DIT.pdf
+  bytes: 135960.0
+  sha256: 058408b5941a2c0bf39364240318d17ed9baed6885a9314191908555dba0d334
+  origin: incluido en endes/raw/2021/portal/760-Modulo1634.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1634.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC42
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1634_Diccionario_-_REC42.pdf
+  bytes: 164821.0
+  sha256: 251be085380e05770030fd215804b96d21b71e32e00e0c9dcf5c0ae2510473b1
+  origin: incluido en endes/raw/2021/portal/760-Modulo1634.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1634.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC43
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1634_Diccionario_-_REC43.pdf
+  bytes: 163667.0
+  sha256: 8b2bac6662507256774e4e33398ccc87fac8096d3dcd346fd35f4c87dfe8ea7e
+  origin: incluido en endes/raw/2021/portal/760-Modulo1634.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1634.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RE516171
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1635_Diccionario_-_RE516171.pdf
+  bytes: 176456.0
+  sha256: d91d7ec2db36076b5a7d2420d81836812ca0dfeacbad38d11821667e1632ca39
+  origin: incluido en endes/raw/2021/portal/760-Modulo1635.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1635.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1635.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC83
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1637_Diccionario_-_REC83.pdf
+  bytes: 109957.0
+  sha256: d365433bab7173ccd5a84351d6b8a97d9867a6a941464a0651316fec9f779d5c
+  origin: incluido en endes/raw/2021/portal/760-Modulo1637.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1637.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_REC44
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1638_Diccionario_-_REC44.pdf
+  bytes: 112425.0
+  sha256: b051e69b63a0d8dd3a386b8e88b079e11e4119c56914dc4e2b5af40965370c3c
+  origin: incluido en endes/raw/2021/portal/760-Modulo1638.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1638.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH5
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1638_Diccionario_-_RECH5.pdf
+  bytes: 119354.0
+  sha256: dfdcbd9d1fa876db36afac9063f4ab377f84177351fba2679f88deb01e6e3143
+  origin: incluido en endes/raw/2021/portal/760-Modulo1638.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1638.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_RECH6
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1638_Diccionario_-_RECH6.pdf
+  bytes: 117903.0
+  sha256: 4851e707e7263fad4da92751c9d40063bc99dba007710822cea2b0f6f871ff90
+  origin: incluido en endes/raw/2021/portal/760-Modulo1638.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1638.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_CSALUD01
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1640_Diccionario_-_CSALUD01.pdf
+  bytes: 197118.0
+  sha256: ba2040b9c5568a6b061cbb73cc2857afd6d900ed81cbd6d87b96e5fc914252b3
+  origin: incluido en endes/raw/2021/portal/760-Modulo1640.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2021-dicc-Diccionario_-_CSALUD08
+  publisher: INEI
+  kind: diccionario
+  year: '2021'
+  vault_path: endes/sources/2021/dicc_m1640_Diccionario_-_CSALUD08.pdf
+  bytes: 131202.0
+  sha256: 7e2d8f23426302b490185e187f60aa56117386640226d3e8115c34d5bb63d727
+  origin: incluido en endes/raw/2021/portal/760-Modulo1640.zip
+  inherited_by:
+  - '2022'
+  also_in: endes/raw/2022/portal/786-Modulo1640.zip
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/760-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH0
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1629_Diccionario_-_RECH0.pdf
+  bytes: 158536.0
+  sha256: 7d5f9116ca6d2f3ef21019563bdfcde30fa01016ad347817c536a119f04f131e
+  origin: incluido en endes/raw/2023/portal/910-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH1
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1629_Diccionario_-_RECH1.pdf
+  bytes: 155528.0
+  sha256: cc59d1b8cea18aff851a3954c152b2d3155d7f8a14d60c42140c39158779300b
+  origin: incluido en endes/raw/2023/portal/910-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH4
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1629_Diccionario_-_RECH4.pdf
+  bytes: 129707.0
+  sha256: 287b69c563447ee64c9c9beeff8f475b6b2800ebcf39e1f0234474110b05aec2
+  origin: incluido en endes/raw/2023/portal/910-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECHM
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1629_Diccionario_-_RECHM.pdf
+  bytes: 108745.0
+  sha256: 1c1386a47ddd0f6d4fafa9c7fac2ec6162230101fe6cb7f412faf4edb95e4d33
+  origin: incluido en endes/raw/2023/portal/910-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH23
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1630_Diccionario_-_RECH23.pdf
+  bytes: 357270.0
+  sha256: ee0d87e2125756ceee9df2563e1357750bb675371818f090ac41afaf82a8929f
+  origin: incluido en endes/raw/2023/portal/910-Modulo1630.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1630.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC0111
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1631_Diccionario_-_REC0111.pdf
+  bytes: 320568.0
+  sha256: c07827e4d48823af8bc4eef2386444ce660b6de8ebb63ecef7e4f529ee1cb18d
+  origin: incluido en endes/raw/2023/portal/910-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC91
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1631_Diccionario_-_REC91.pdf
+  bytes: 684862.0
+  sha256: 8fc580f0926a0765eac2122459257cae86345bb4eb1264596c9be93fc36e506c
+  origin: incluido en endes/raw/2023/portal/910-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RE223132
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1632_Diccionario_-_RE223132.pdf
+  bytes: 392858.0
+  sha256: b8db2c1c2e1bbe2cd947986ddfad5fa48438282f151dc700996b4d90c189814f
+  origin: incluido en endes/raw/2023/portal/910-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC21
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1632_Diccionario_-_REC21.pdf
+  bytes: 94887.0
+  sha256: b49b2119fd6084986d50a90f0152963d0fb7db13ad42d78ab6aa35f9cbf072e5
+  origin: incluido en endes/raw/2023/portal/910-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC41
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1633_Diccionario_-_REC41.pdf
+  bytes: 328850.0
+  sha256: 9f5e59f434cb090cdacf7406d7763cba619b8b8600fad823613288bb69837d27
+  origin: incluido en endes/raw/2023/portal/910-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC94
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1633_Diccionario_-_REC94.pdf
+  bytes: 209953.0
+  sha256: 559cd6acce7906d9f43e60ece66e9bf2416721805bdbdbd0c74a78bedf66d892
+  origin: incluido en endes/raw/2023/portal/910-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_DIT
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1634_Diccionario_-_DIT.pdf
+  bytes: 215335.0
+  sha256: aab8973e0c855a524fc728891bcae52631876ecbfe5f2c9cbded841d9ce8e8e1
+  origin: incluido en endes/raw/2023/portal/910-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC42
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1634_Diccionario_-_REC42.pdf
+  bytes: 355616.0
+  sha256: 26eb8529770224bc05681376b321f98efc80e6854829b6e601582cfd037255da
+  origin: incluido en endes/raw/2023/portal/910-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC43
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1634_Diccionario_-_REC43.pdf
+  bytes: 376484.0
+  sha256: cc68242d11eb5128df3bfa02f3f7fb82f6dc832021d8efd8e8591362a897f099
+  origin: incluido en endes/raw/2023/portal/910-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC95
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1634_Diccionario_-_REC95.pdf
+  bytes: 546699.0
+  sha256: 6901adc53e977b7c0fb8dd77e89bbc6da8ce35dcfbdcb56d787d4f07c29d468a
+  origin: incluido en endes/raw/2023/portal/910-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RE516171
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1635_Diccionario_-_RE516171.pdf
+  bytes: 347579.0
+  sha256: 3c5d3221fe2ed0962b3a31a8aaf231665c3df297fd4efd6e9b10365a78e31946
+  origin: incluido en endes/raw/2023/portal/910-Modulo1635.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1635.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC83
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1637_Diccionario_-_REC83.pdf
+  bytes: 117239.0
+  sha256: 0b45e1f53ab4ec6f6612fcb8b782979b5101b438773d2ca2820d56ce13b7a9d9
+  origin: incluido en endes/raw/2023/portal/910-Modulo1637.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_REC44
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1638_Diccionario_-_REC44.pdf
+  bytes: 125477.0
+  sha256: a7c84098858f997e506574b22519e4ae8c1a8b574764eb4436d1383c97c01733
+  origin: incluido en endes/raw/2023/portal/910-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH5
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1638_Diccionario_-_RECH5.pdf
+  bytes: 142628.0
+  sha256: 9eb3ec38e8cbd133746067fae78cf1fd3631ee3f3927b12e71268c44a7d77830
+  origin: incluido en endes/raw/2023/portal/910-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_RECH6
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1638_Diccionario_-_RECH6.pdf
+  bytes: 141350.0
+  sha256: c114b0b2bbef3dee94b13b9c4071e940762d636c3201feae4db5729d2869a88b
+  origin: incluido en endes/raw/2023/portal/910-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_CSALUD01
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1640_Diccionario_-_CSALUD01.pdf
+  bytes: 539947.0
+  sha256: 69619ccbc9fd950471ea07fd6c0d27d754a0b4c15691e05878c1ec77f325391c
+  origin: incluido en endes/raw/2023/portal/910-Modulo1640.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2023-dicc-Diccionario_-_CSALUD08
+  publisher: INEI
+  kind: diccionario
+  year: '2023'
+  vault_path: endes/sources/2023/dicc_m1640_Diccionario_-_CSALUD08.pdf
+  bytes: 242485.0
+  sha256: 034f018e70bcaf465b74fdbe6aeac516ae3a22377d361cfd6019f1620c3fd570
+  origin: incluido en endes/raw/2023/portal/910-Modulo1640.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/910-Modulo1640.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECH1
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1629_Diccionario_-_RECH1.pdf
+  bytes: 117971.0
+  sha256: fc76f57ac9525a676c0ba7db430fed43ee8dbb5075d3c95d2ea37c417bb109e5
+  origin: incluido en endes/raw/2024/portal/968-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECH4
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1629_Diccionario_-_RECH4.pdf
+  bytes: 113801.0
+  sha256: 47c41873f043423502605eb20d0c6bc995e1ef6ba64cf27c1ea62ecd07556f5c
+  origin: incluido en endes/raw/2024/portal/968-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECHM
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1629_Diccionario_-_RECHM.pdf
+  bytes: 105965.0
+  sha256: c1faa761e3a1d872ecc60d086dae9a867f1bb6372f02e2603de13e77ff120943
+  origin: incluido en endes/raw/2024/portal/968-Modulo1629.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1629.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECH23
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1630_Diccionario_-_RECH23.pdf
+  bytes: 163188.0
+  sha256: 650451e9c1017e201992edae5d28054763d7e156c6396648262cc46c66eebfd1
+  origin: incluido en endes/raw/2024/portal/968-Modulo1630.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1630.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC0111
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1631_Diccionario_-_REC0111.pdf
+  bytes: 161078.0
+  sha256: 2d7a72690dc5f17ed8da95969fbc59a981910c0246c5797bd9920cb86f40ec99
+  origin: incluido en endes/raw/2024/portal/968-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC91
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1631_Diccionario_-_REC91.pdf
+  bytes: 297719.0
+  sha256: 20abf771c2ec309c8de3d51b177fc04c87aa22c95b7e8f31875a548d701bb866
+  origin: incluido en endes/raw/2024/portal/968-Modulo1631.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1631.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RE223132
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1632_Diccionario_-_RE223132.pdf
+  bytes: 178829.0
+  sha256: 030ce2acf5cb2ad8e996a5b41fd5d016d207ce5284537eaf8b4cea470d85f314
+  origin: incluido en endes/raw/2024/portal/968-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC21
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1632_Diccionario_-_REC21.pdf
+  bytes: 117883.0
+  sha256: 2246cd989b5e023300383d42d7f6eb0c64cdaf934b9fd2ae7d961def059291cd
+  origin: incluido en endes/raw/2024/portal/968-Modulo1632.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1632.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC41
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1633_Diccionario_-_REC41.pdf
+  bytes: 156398.0
+  sha256: 21833390f009dfffe3457f5f09c51a225b3dd1248876a30b292970f88b3a725f
+  origin: incluido en endes/raw/2024/portal/968-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC94
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1633_Diccionario_-_REC94.pdf
+  bytes: 134321.0
+  sha256: 05ae524723b84c671228b1b8adde8242fd5c8e8974af888c277d23ccf9d867de
+  origin: incluido en endes/raw/2024/portal/968-Modulo1633.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1633.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_DIT
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1634_Diccionario_-_DIT.pdf
+  bytes: 134377.0
+  sha256: ea026cad95a17a9619043cffce7043a2f85e4150013902ff01c1800baf082a94
+  origin: incluido en endes/raw/2024/portal/968-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC42
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1634_Diccionario_-_REC42.pdf
+  bytes: 164339.0
+  sha256: 83a374f701a2d8a274ca1b4bb61334753f6f07913a99a2036886b7c03657f915
+  origin: incluido en endes/raw/2024/portal/968-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC95
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1634_Diccionario_-_REC95.pdf
+  bytes: 206668.0
+  sha256: e792db3d02777ffc999005434491961eed5fbf403f16f9580f0e4c1b5d86ba96
+  origin: incluido en endes/raw/2024/portal/968-Modulo1634.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1634.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RE516171
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1635_Diccionario_-_RE516171.pdf
+  bytes: 177936.0
+  sha256: d60f4bbe5925ccad3c30be639e6cc70203fce423f2018c6bbf384b9ad76d88a4
+  origin: incluido en endes/raw/2024/portal/968-Modulo1635.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1635.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_REC83
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1637_Diccionario_-_REC83.pdf
+  bytes: 109587.0
+  sha256: 5ca5958ff562ce95f260496949db309a34cb100d94828b235c2bf4cde22cdc00
+  origin: incluido en endes/raw/2024/portal/968-Modulo1637.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1637.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECH5
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1638_Diccionario_-_RECH5.pdf
+  bytes: 119681.0
+  sha256: 2d8aed2e5d568b6adacb37433ae66f7165183c24a13b1ff12098cc24679451a8
+  origin: incluido en endes/raw/2024/portal/968-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: endes-2024-dicc-Diccionario_-_RECH6
+  publisher: INEI
+  kind: diccionario
+  year: '2024'
+  vault_path: endes/sources/2024/dicc_m1638_Diccionario_-_RECH6.pdf
+  bytes: 119246.0
+  sha256: 343b83eea184dc96b7d088cd10602a7f0be4264bed3fca64558b55e3df235e19
+  origin: incluido en endes/raw/2024/portal/968-Modulo1638.zip
+  also_in: ~
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  extracted: '2026-12-08'
+  origin_zip_url: https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/968-Modulo1638.zip
+  link_shareable: yes
+  file_shareable: no
+  provided_by: psotob91
+- id: inei-2025-ENT_2025
+  publisher: INEI
+  kind: informe-ent
+  year: '2025'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2025'
+  vault_path: endes/sources/inei/2025/ENT_2025.pdf
+  bytes: 4.819355e+07
+  sha256: bf05c3987b474d80bef6c3996def4e97be9d2b5b92b4eb923fdb4d401aeb8f29
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2090/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2025-ENFERMEDADES_2025
+  publisher: INEI
+  kind: informe-ent
+  year: '2025'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2025 (copia proyectos.inei)'
+  vault_path: endes/sources/inei/2025/ENFERMEDADES_2025.pdf
+  bytes: 4.8190587e+07
+  sha256: 77d133913602ded77fa547b0bf419cbaebe67835909876af4cb69f8302cfcaba
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2025/SALUD/ENFERMEDADES_ENDES_2025.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2023-ENT_2024
+  publisher: INEI
+  kind: informe-ent
+  year: '2023'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2023 (idéntico a ENFERMEDADES_2023.pdf;
+    el nombre local ''ENT_2024'' es engañoso)'
+  vault_path: endes/sources/inei/2023/ENT_2024.pdf
+  bytes: 5.9609235e+07
+  sha256: f5818796b73881db0ee1c64b534df6740c4e1eb66b2abf8a6e01f0845d830141
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1951/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+  also_in: https://encuestas.inei.gob.pe/endes/2023/SALUD/ENFERMEDADES_ENDES_2023.pdf
+- id: inei-2024-ENFERMEDADES_ENDES_2024
+  publisher: INEI
+  kind: informe-ent
+  year: '2024'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2024'
+  vault_path: endes/sources/inei/2024/ENFERMEDADES_ENDES_2024.pdf
+  bytes: 7.6841295e+07
+  sha256: 225db16e2a33fca778c6c4b976ded0613856debb1bc1903e673f2bef5143c1e4
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2024/SALUD/ENFERMEDADES_ENDES_2024.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2022-ENT_2022
+  publisher: INEI
+  kind: informe-ent
+  year: '2022'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2022'
+  vault_path: endes/sources/inei/2022/ENT_2022.pdf
+  bytes: 4.0116707e+07
+  sha256: f7008bd17cdedc177c7af81c707930a541799fca0b487cd9027fd8591d0d738d
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1899/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2018-ENFERMEDADES_ENDES_2018
+  publisher: INEI
+  kind: informe-ent
+  year: '2018'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2018'
+  vault_path: endes/sources/inei/2018/ENFERMEDADES_ENDES_2018.pdf
+  bytes: 4.3475998e+07
+  sha256: 26c69d3bd08edca7d31aa835ed3affcc9895755f40af2708a64fe463dea1ba76
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2018/SALUD/ENFERMEDADES_ENDES_2018.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2019-ENFERMEDADES_ENDES_2019
+  publisher: INEI
+  kind: informe-ent
+  year: '2019'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2019'
+  vault_path: endes/sources/inei/2019/ENFERMEDADES_ENDES_2019.pdf
+  bytes: 4.4478844e+07
+  sha256: 87a57cb1c28fb20f32f364042735312fa40f83e36858ae9f2612a49a53649316
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2019/SALUD/ENFERMEDADES_ENDES_2019.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2020-ENFERMEDADES_ENDES_2020
+  publisher: INEI
+  kind: informe-ent
+  year: '2020'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2020'
+  vault_path: endes/sources/inei/2020/ENFERMEDADES_ENDES_2020.pdf
+  bytes: 4024880.0
+  sha256: 116c71f13123627326c5e7d28bf33d09ed99d90301f611da75a1dc1c5179e77b
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2020/SALUD/ENFERMEDADES_ENDES_2020.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+  also_in: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1796/libro.pdf
+- id: inei-2021-ENFERMEDADES_ENDES_2021
+  publisher: INEI
+  kind: informe-ent
+  year: '2021'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2021'
+  vault_path: endes/sources/inei/2021/ENFERMEDADES_ENDES_2021.pdf
+  bytes: 3.7449143e+07
+  sha256: 9e12dfdeebd0d0a98e11df73e77723aed5677d70fcff7b44560fafdc81498640
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2021/SALUD/ENFERMEDADES_ENDES_2021.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2024-InformePrincipal_ENDES_2024_Lib2016
+  publisher: INEI
+  kind: informe-principal
+  year: '2024'
+  title: 'Perú: Encuesta Demográfica y de Salud Familiar 2024, Nacional y Departamental
+    (informe principal)'
+  vault_path: endes/sources/inei/2024/InformePrincipal_ENDES_2024_Lib2016.pdf
+  bytes: 1.7685896e+08
+  sha256: 692c6cdd17bc5365268f96691f4b56fde77582a26b1a87e4db42adeac0e6f8db
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib2016/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2024-PPR_indicadores_2024
+  publisher: INEI
+  kind: indicadores-ppr
+  year: '2024'
+  title: 'Perú: Indicadores de Resultados de los Programas Presupuestales, 2024'
+  vault_path: endes/sources/inei/2024/PPR_indicadores_2024.pdf
+  bytes: 2.1946434e+07
+  sha256: c40ffb3fa0b98bb41b831c47a991968693ead5f787c61ad842e588762a1adf59
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2024/ppr2/indicadores_de_resultados_de_los_programas_presupuestales_endes_2024.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2023-Lib1953
+  publisher: INEI
+  kind: series-anuales
+  year: '2023'
+  title: 'Perú: Series anuales de indicadores principales de la ENDES, 1986-2023'
+  vault_path: endes/sources/inei/2023/Lib1953.pdf
+  bytes: 2520586.0
+  sha256: 50a5a4eb6cac8c4e5b73cd82f3a62d757bdcba0957c86fc4c68599f983de9216
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1953/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2021-Lib1839_anexo05
+  publisher: INEI
+  kind: informe-ent
+  year: '2021'
+  title: ENT y Transmisibles 2021, Anexo 5 Ficha técnica
+  vault_path: endes/sources/inei/2021/Lib1839_anexo05.pdf
+  bytes: 452481.0
+  sha256: a85e6aeed98d3391002cfd91a0ebb91c1b2d8fc3a77d74feafda57948bc40300
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1839/anexo05.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2021-Lib1839_cap01
+  publisher: INEI
+  kind: informe-ent
+  year: '2021'
+  title: ENT y Transmisibles 2021, Capítulo 1
+  vault_path: endes/sources/inei/2021/Lib1839_cap01.pdf
+  bytes: 2.9773255e+07
+  sha256: 8fd485978174ce0ef8b52d5f18384a63748fae59c1ac761de21c523c0326871a
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1839/cap01.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2021-Lib1839_libro
+  publisher: INEI
+  kind: informe-ent
+  year: '2021'
+  title: 'Perú: Enfermedades No Transmisibles y Transmisibles, 2021 (libro completo;
+    duplicado de ENFERMEDADES_ENDES_2021 por contenido, hash distinto)'
+  vault_path: endes/sources/inei/2021/Lib1839_libro.pdf
+  bytes: 3.7455674e+07
+  sha256: 8c32d935d71048422163a51b30fcb534c86a454c7a673a06cabe6d57dbee3dd1
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1839/libro.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2019-Lib1734_cap01
+  publisher: INEI
+  kind: informe-ent
+  year: '2019'
+  title: ENT y Transmisibles 2019, Capítulo 1
+  vault_path: endes/sources/inei/2019/Lib1734_cap01.pdf
+  bytes: 3.1355432e+07
+  sha256: 6972fb39e058a0b4c8ab6ca01a1e482d53fd4d091a8620141a0a146e0e8f48a0
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1734/cap01.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2018-Lib1657_cap01
+  publisher: INEI
+  kind: informe-ent
+  year: '2018'
+  title: ENT y Transmisibles 2018, Capítulo 1
+  vault_path: endes/sources/inei/2018/Lib1657_cap01.pdf
+  bytes: 3.0230904e+07
+  sha256: 0481783625ec120004e2a2f5129e1338fed9f4d069b82da5619af8f5a6a400c9
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1657/cap01.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2020-DiccionarioSalud_2020
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  title: Diccionario de variables Cuestionario de Salud CSALUD01
+  vault_path: endes/sources/inei/2020/DiccionarioSalud_2020.pdf
+  bytes: 242741.0
+  sha256: 49d91b9ffb545651db487483ae67f605050abd8b9405c8be4e4631d61fcaf6a5
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/DATOS_ABIERTOS/ENDES/DICCIONARIO/2020/DiccionarioSalud.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2020-DiccionarioHogar_2020
+  publisher: INEI
+  kind: diccionario
+  year: '2020'
+  title: Diccionario de variables Cuestionario del Hogar (RECH0, RECH1...)
+  vault_path: endes/sources/inei/2020/DiccionarioHogar_2020.pdf
+  bytes: 1719231.0
+  sha256: 5ef854e7ef9f2f90bc1facb336fcd870b3fd5ae7eefbd2913e1a9301184071b4
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/DATOS_ABIERTOS/ENDES/DICCIONARIO/2020/DiccionarioHogar.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2019-DiccionarioHogar_2019
+  publisher: INEI
+  kind: diccionario
+  year: '2019'
+  title: Diccionario de variables Cuestionario del Hogar (RECH0, RECH1...)
+  vault_path: endes/sources/inei/2019/DiccionarioHogar_2019.pdf
+  bytes: 377332.0
+  sha256: 139c02b9a5d605ff8debb1ceb5ada09243f5d2641ca27d59a1723b3afd2d167a
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/DATOS_ABIERTOS/ENDES/DICCIONARIO/2019/DiccionarioHogar.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2019-ficha-endes2019
+  publisher: INEI
+  kind: ficha-tecnica
+  year: '2019'
+  title: Ficha técnica ENDES 2019
+  vault_path: endes/sources/inei/2019/ficha-endes2019.pdf
+  bytes: 673309.0
+  sha256: ee3cc635e350dee13d8c19a8492677f5f6dc9bb0e184a511dfa60a169e0ca957
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/descargar/encuestas/documentos/ficha-endes2019.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2022-FICHA_TECNICA_ENDES_2022
+  publisher: INEI
+  kind: informe-ent
+  year: '2022'
+  title: Ficha técnica ENDES 2022
+  vault_path: endes/sources/inei/2022/FICHA_TECNICA_ENDES_2022.pdf
+  bytes: 1141960.0
+  sha256: 7efe1e6ebbc7e6bba1bffd980f15688fceb18da225cef6649c1dad9a32ee165f
+  origin: descarga directa
+  origin_url: https://proyectos.inei.gob.pe/endes/2022/DOCUMENTOS/FICHA_TECNICA_ENDES_2022.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2019-ApendiceA_Endes2019
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2019'
+  title: ENDES 2019, Apéndice A Diseño y cobertura de la muestra
+  vault_path: endes/sources/inei/2019/ApendiceA_Endes2019.pdf
+  bytes: 1403361.0
+  sha256: 13d65a442541a651c24add2f9940461f419dbdb56008c2fd3e36ca3c8abf4a2c
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Endes2019/pdf/ApendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2020-ApendiceA_Lib1795_ENDES2020
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2020'
+  title: ENDES 2020, Apéndice A Diseño y cobertura de la muestra
+  vault_path: endes/sources/inei/2020/ApendiceA_Lib1795_ENDES2020.pdf
+  bytes: 1091936.0
+  sha256: ffe565d324cb0da2c466cffbdcfff2cba9f643abb4425fa1b56c08dfbbee8115
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1795/pdf/ApendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2021-ApendiceA_Lib1838
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2021'
+  title: ENDES 2021, Apéndice A Diseño y cobertura de la muestra
+  vault_path: endes/sources/inei/2021/ApendiceA_Lib1838.pdf
+  bytes: 676025.0
+  sha256: 777b4b9af0f3100a1fdab22dbcd8c79dc60932543f6b7a296fd9734465e7edb9
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1838/pdf/ApendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2016-ApendiceA_Lib1433
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2016'
+  title: ENDES 2016, Apéndice A Diseño y cobertura de la muestra
+  vault_path: endes/sources/inei/2016/ApendiceA_Lib1433.pdf
+  bytes: 498714.0
+  sha256: 253af3043c62c172c0ec9a76fe19b9664b975b77ceec9ca64b39a724c7d89b53
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1433/pdf/ApendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2015-ApendiceA_Lib1356
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2015'
+  title: ENDES 2015, Apéndice A Diseño y cobertura de la muestra
+  vault_path: endes/sources/inei/2015/ApendiceA_Lib1356.pdf
+  bytes: 449689.0
+  sha256: f2cf46970ff94082288a75363c2eaf2953765bd0e01f1cf36dc45ef3bbcd16aa
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1356/pdf/ApendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2014-ApendiceA_Lib1318
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2014'
+  title: ENDES 2014, Apéndice A Diseño y cobertura de la muestra (1558 conglomerados)
+  vault_path: endes/sources/inei/2014/ApendiceA_Lib1318.pdf
+  bytes: 635234.0
+  sha256: 7298425eedd60f8408eb3134ac55e0e981146d3ae770723668d204d74c7247c0
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1318/PDF/apendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2013-ApendiceA_Lib1223
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2013'
+  title: 'ENDES 2013, Apéndice A Diseño y cobertura de la muestra (texto: ''Familiar
+    2013''; DUDOSO, ver Lib1228)'
+  vault_path: endes/sources/inei/2013/ApendiceA_Lib1223.pdf
+  bytes: 427585.0
+  sha256: 231d02e292c6a3c8eda6b20b73f0abbeafbbd4cf5720970abf29224fbeddee9e
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1223/PDF/apendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: inei-2013-ApendiceA_Lib1228
+  publisher: INEI
+  kind: apendice-diseno-muestral
+  year: '2013'
+  title: 'Apéndice A ENDES 2012-2014 (texto también dice ''Familiar 2013''; DUDOSO:
+    mismo año que Lib1223, posible versión/regional distinta)'
+  vault_path: endes/sources/inei/2013/ApendiceA_Lib1228.pdf
+  bytes: 376485.0
+  sha256: f94ee775be676f28b0eab3e8366d5dbcc964644a9bc1e1d42a699eae49d7eff3
+  origin: descarga directa
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1228/PDF/apendiceA.pdf
+  license: sin declarar (derecho de autor, DL 822 art. 9)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-SAR7
+  publisher: The DHS Program (ICF)
+  kind: informe-metodologico
+  year: '2013'
+  title: Geographic Displacement Procedure and Georeferenced Data Release Policy for
+    the DHS (SAR 7, 2013)
+  vault_path: endes/sources/dhs/SAR7.pdf
+  bytes: 2350582.0
+  sha256: 932084747fb77bc16191216421edd5ec46518ab44c6cb9e76ed108e6d2955732
+  origin: descarga directa
+  origin_url: https://dhsprogram.com/pubs/pdf/SAR7/SAR7.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-SAR8
+  publisher: The DHS Program (ICF)
+  kind: informe-metodologico
+  year: '2013'
+  title: Guidelines on the Use of DHS GPS Data (SAR 8, 2013)
+  vault_path: endes/sources/dhs/SAR8.pdf
+  bytes: 1.5900301e+07
+  sha256: ac358c4e4ac8fc92af9c77cd3d66213a703a4d0123f060ee1ea03975e18307a0
+  origin: descarga directa
+  origin_url: https://dhsprogram.com/pubs/pdf/SAR8/SAR8.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-Guide_to_DHS_Statistics_DHS-7
+  publisher: The DHS Program (ICF)
+  kind: guia-estadisticas
+  year: '.na'
+  title: Guide to DHS Statistics DHS-7
+  vault_path: endes/sources/dhs/Guide_to_DHS_Statistics_DHS-7.pdf
+  bytes: 4503313.0
+  sha256: 5ce1b6868d68fdd6884c0257106541a204bb9a46085a1110178801068be0413b
+  origin: descarga directa
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-7.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-Guide_to_DHS_Statistics_DHS-8
+  publisher: The DHS Program (ICF)
+  kind: guia-estadisticas
+  year: '2023'
+  title: Guide to DHS Statistics DHS-8 (2023)
+  vault_path: endes/sources/dhs/Guide_to_DHS_Statistics_DHS-8.pdf
+  bytes: 5984728.0
+  sha256: 9e679af22864f3916c4f99aa193b297e318d8249cc9bfbf6bef61e1201864d8e
+  origin: descarga directa
+  origin_url: https://www.dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-8.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-OP8
+  publisher: The DHS Program (ICF)
+  kind: informe-metodologico
+  year: '2014'
+  title: The Peru Continuous DHS Experience (Occasional Paper 8, 2014)
+  vault_path: endes/sources/dhs/OP8.pdf
+  bytes: 1078975.0
+  sha256: 7abe0ae310bcbc786f4ab2cf6228f7a9f6599dcd55402a679165d6ccf7c2f7a0
+  origin: descarga directa
+  origin_url: https://dhsprogram.com/pubs/pdf/OP8/OP8.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-08'
+  provided_by: descarga del agente a pedido de psotob91 (2026-12-08, lote 1)
+- id: dhs-DHSG1-guide-statistics-dhs6-2012
+  publisher: The DHS Program (ICF)
+  kind: guia-estadisticas
+  year: .na
+  vault_path: endes/sources/dhs/Guide_to_DHS_Statistics_29Oct2012_DHSG1.pdf
+  bytes: 1123509.0
+  sha256: d9fa710503a5f61beb1009670f79968b186402d6e7b33ca6f077844e12f78dd5
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_29Oct2012_DHSG1.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente a pedido de psotob91
+- id: dhs-AISM5-sampling-manual-dhs3-1996
+  publisher: The DHS Program (ICF)
+  kind: manual-muestreo
+  year: .na
+  vault_path: endes/sources/dhs/DHS_III_Sampling_Manual.pdf
+  bytes: 3741093.0
+  sha256: 9b67e5ad743193dff6e329cabd874c138cbcee0d62280c2618a02f2cac5e56bc
+  origin: descarga directa dhsprogram.com
+  origin_url: https://dhsprogram.com/pubs/pdf/AISM5/DHS_III_Sampling_Manual.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente a pedido de psotob91
+- id: traspaso-pbd-encargo-para-la-sesion
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: encargo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENCARGO-para-la-sesion.md
+  bytes: 2927.0
+  sha256: ab3c29fefc6fa44b4132b794e21a09a25571e28e8f320d6ff2aa77de11665b64
+  origin: copia local de C:/pe-bd-demography-ws/traspaso-endes-dhs (traspaso 2026-11-12)
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-paquete-para-pe-inei-endes
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: paquete-traspaso
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-paquete-para-pe-inei-endes.md
+  bytes: 6987.0
+  sha256: d483e08ec5ed95d76d7d4d147872c74903fd98f9eb2f97a4ecb83cb33f75bba5
+  origin: copia local de C:/pe-bd-demography-ws/traspaso-endes-dhs (traspaso 2026-11-12)
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-extracto-guia-dhs
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: extracto-subagente
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-extracto-guia-dhs.md
+  bytes: 17240.0
+  sha256: 1ebb683d23092066b0e0e03c1e5f1bed1690611715a48787425a63ee7e605608
+  origin: copia local de C:/pe-bd-demography-ws/traspaso-endes-dhs (traspaso 2026-11-12)
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-extracto-manual-muestreo-dhs
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: extracto-subagente
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-extracto-manual-muestreo-dhs.md
+  bytes: 8086.0
+  sha256: 06510ca38e859edaa035103d6f3ebec9a27f25ba8b0d9623c5613cdaf80f31f7
+  origin: copia local de C:/pe-bd-demography-ws/traspaso-endes-dhs (traspaso 2026-11-12)
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-extracto-codigo-dhs
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: extracto-subagente
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-extracto-codigo-dhs.md
+  bytes: 22320.0
+  sha256: 6474bce97fb72b03350b9e8e1a53834f2ff917f59f361fa408d5a7edd857459e
+  origin: copia local de C:/pe-bd-demography-ws/traspaso-endes-dhs (traspaso 2026-11-12)
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-replica_resumen
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-replica_resumen.md
+  bytes: 7802.0
+  sha256: 7c4090a0a7c7aa280e60786cbc644dd2bd4ac42aed193d0e8152183505b7ce4c
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-replica_mortalidad_ninez
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-replica_mortalidad_ninez.json
+  bytes: 426205.0
+  sha256: 868fdbb8d5eae461da8a32bad86a84b2a0b0d96785d599a536a3d69562e8c11b
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-replica_fecundidad_edad
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-replica_fecundidad_edad.json
+  bytes: 135706.0
+  sha256: ecf2b27df54ae514405491d1c7b2e5b3afd1f2bfafbf59af348b313c93b7f0ed
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-replica_dhs_microdatos
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-replica_dhs_microdatos.json
+  bytes: 22981.0
+  sha256: d67da24df6a94ec7adb9a9222b5aebe9756fdb35504a7f265469af57ac26c70e
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-replica_variantes
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-replica_variantes.json
+  bytes: 36246.0
+  sha256: 99d401a8f320c587ae9145566907cd0fbe50e2a277322c2c9eaf2b1acfee412b
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: traspaso-pbd-endes-diag_tgf_departamento
+  publisher: pe-bd-demography (repo privado de Percy)
+  kind: digest-derived-externo
+  year: '2026'
+  vault_path: endes/sources/traspaso-pe-bd-demography/ENDES-diag_tgf_departamento.json
+  bytes: 13965.0
+  sha256: 41a2a2f5e9bbc82b87952ab41d4dca7751e8743438a6d969d208b8b882c4c1b1
+  origin: copia local de digest/ en pe-bd-demography@330a911
+  origin_url: '[C: URL no registrada] (archivo local, repo privado sin remoto público)'
+  license: obra propia de Percy en otro repo; contiene citas cortas de manuales DHS
+  redistributable: no
+  link_shareable: no
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: psotob91 (traspaso desde pe-bd-demography)
+- id: dhs-DHSG3-data-editing-imputation-croft-1991
+  publisher: The DHS Program (ICF)
+  kind: manual-procesamiento
+  year: '1991'
+  vault_path: endes/sources/dhs/DHS_Data_Editing.pdf
+  bytes: 86059.0
+  sha256: fa648c4ed5d07a75397cf66f161676baffbad45399182bbe87967676a1cb97cb
+  origin: descarga directa del sitio oficial
+  origin_url: https://www.dhsprogram.com/pubs/pdf/DHSG3/DHS_Data_Editing.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente autorizada por psotob91 en el chat (RV2-D2)
+- id: inei-2019-boletin38-proyecciones-Lib1665
+  publisher: INEI
+  kind: proyecciones-poblacion
+  year: '2019'
+  vault_path: endes/sources/inei/2019/Lib1665_boletin38_libro.pdf
+  bytes: 4129074.0
+  sha256: 9c7234fe843e058e2865c1275af3c4a466bbc1980a326790dfc0020eb705bdce
+  origin: descarga directa del sitio oficial
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1665/libro.pdf
+  license: sin verificar (publicacion del INEI; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente autorizada por psotob91 en el chat (RV2-D10)
+- id: inei-boletin-especial-24-poblacion-anual-edad-simple
+  publisher: INEI
+  kind: proyecciones-poblacion
+  year: '[C: no leído aún]'
+  vault_path: endes/sources/inei/proyecciones/libro_bol_esp_24_4.pdf
+  bytes: 1271875.0
+  sha256: 50671ed795339fcf63c0e577c0725a7222df6619a87d7947fb4f2e493817f87f
+  origin: descarga directa del sitio oficial
+  origin_url: https://www.inei.gob.pe/media/principales_indicadores/libro_bol_esp_24_4.pdf
+  license: sin verificar (publicacion del INEI; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente autorizada por psotob91 en el chat (RV2-D16)
+- id: inei-2020-boletin-especial-25-departamental-Lib1722
+  publisher: INEI
+  kind: proyecciones-poblacion
+  year: '2020'
+  vault_path: endes/sources/inei/proyecciones/Lib1722_boletin_especial25_libro.pdf
+  bytes: 7941817.0
+  sha256: 32b4e7e81744562fc95266c0595d0ef7e25e31388e7dd906d440533d2552bb4d
+  origin: descarga directa del sitio oficial
+  origin_url: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1722/libro.pdf
+  license: sin verificar (publicacion del INEI; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-13'
+  provided_by: descarga del agente autorizada por psotob91 en el chat (RV2-D16)
+- id: dhs-MR9-comparative-wealth-index-2014
+  publisher: The DHS Program (ICF)
+  kind: informe-metodologico
+  year: '2014'
+  title: 'Making the Demographic and Health Surveys Wealth Index Comparable (Rutstein y Staveteig, DHS Methodological Reports No. 9, 2014)'
+  vault_path: endes/sources/dhs/MR9.pdf
+  bytes: 724656.0
+  sha256: fb57d36a869a02e9ef94836be5cad81d6cbc27e62cbf22be0d19a8927d486df8
+  origin: descarga directa
+  origin_url: https://dhsprogram.com/pubs/pdf/MR9/MR9.pdf
+  license: sin verificar (derechos ICF; LEGAL.md)
+  redistributable: no
+  link_shareable: yes
+  file_shareable: no
+  extracted: '2026-12-14'
+  provided_by: descarga del agente autorizada por psotob91 en el chat (fase 3 S4, G-003)

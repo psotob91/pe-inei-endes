@@ -1,0 +1,17 @@
+area,year,n_conglomerados,coords_por_conglomerado_media,coords_por_conglomerado_max,ccpp_por_conglomerado_media,pct_conglomerados_coords_igual_ccpp,max_coords_en_un_ccpp
+urbano,2016,2345,1,1,1,100,1
+rural,2016,830,1.75,10,1.75,100,1
+urbano,2018,2410,1,2,1,100,1
+rural,2018,844,1.76,13,1.76,99.9,1
+urbano,2019,2410,1,1,1,100,1
+rural,2019,843,1.74,5,1.74,100,1
+urbano,2020,2410,1,2,1,99.9,2
+rural,2020,844,2.09,12,2.09,99.9,2
+urbano,2021,2410,1,1,1,100,1
+rural,2021,844,1,1,1.81,36.5,1
+urbano,2022,2405,1,1,1,100,1
+rural,2022,840,1.95,4,1.95,100,1
+urbano,2023,2410,1,1,1,100,1
+rural,2023,844,1.95,3,1.95,99.9,3
+urbano,2024,2410,1,1,1,100,1
+rural,2024,844,1.95,5,1.95,100,1

@@ -1,0 +1,30 @@
+caso,prueba,resultado,esperado
+1,corre con data.table,TRUE,TRUE
+1,"n_failed edad (NA con na_pass = FALSE) / sexo, data.table",1 / 1,1 / 1
+1,mismos conteos con data.frame,TRUE,TRUE
+1,el data.table original no cambia (identical y mismas columnas),TRUE,TRUE
+1,col_vals_in_set con un NA y set sin NA: n_failed,1,documentar
+1,col_vals_in_set con NA dentro del set: n_failed,0,documentar
+2,precondición con pipe nativo |> sobre «.»,error: objeto '.' no encontrado,documentar
+2,col_exists fecha (IDate) y ent,TRUE / TRUE,TRUE / TRUE
+2,col_is_numeric sobre integer,FALSE,documentar
+2,precondición dplyr: eval_error / n evaluadas,FALSE 5,FALSE 5
+2,precondición con sintaxis data.table,error: objeto '.' no encontrado,documentar (issue #303)
+3,YAML guarda label,TRUE,TRUE
+3,YAML guarda actions por paso,TRUE,TRUE
+3,YAML guarda brief,FALSE,FALSE (issue #586)
+3,YAML sin valores de los datos (9999),TRUE,TRUE
+3,yaml_agent_interrogate reconstruye y cuenta (n_failed),1,1
+3,label sobrevive a la lectura,"ENDES 2023, cuestionario individual, p. 45, pregunta 501",la cita
+3,si la tabla de la fórmula no existe,error (no pasa en silencio),error
+4,por defecto: extractos con filas completas (centinela),TRUE,TRUE
+4,sin extractos: agent$extracts vacío,TRUE,TRUE
+4,sin tbl_checked,TRUE,TRUE
+4,los conteos siguen disponibles,1,1
+5,#668 columna inexistente en col_vals_expr: eval_error / all_passed(),TRUE FALSE,"TRUE FALSE (si TRUE TRUE, falla silenciosa)"
+5,#625 1/13 = 0.077 con warn_at = 0.1: warn,TRUE,FALSE
+5,1/20 fallas: warn con warn_at = 1 (conteo) / 0.05 (fracción),TRUE TRUE,TRUE TRUE
+5,#633 paso con actions propio: hereda stop_at del agente,,FALSE (reemplaza)
+6,el informe incrusta filas como CSV en base64,TRUE,TRUE
+6,el informe referencia fuentes o CSS externos,TRUE,TRUE
+6,archivos creados en la carpeta de trabajo,prueba.yml,prueba.yml

@@ -1,0 +1,88 @@
+# spec.yaml — nivel E2 (definición E1 de la fase 1 + implementación, universo, estimador, varianza y validación de la fase 2, sesión C, 2026-12-13).
+# Las opciones que el E1 deja «para el estudio» siguen sin elegirse: son argumentos SIN defecto de la función (no se decide por el estudio).
+# Marcas: [V] verificado (página), [C: motivo], [P] propuesta. Ver la cabecera de csmc-tratamiento-depresion-12m.
+id: csmc-sintomas-depresivos-9items
+level: E2
+status: draft
+authored: 2026-11-12
+e2_authored: 2026-12-13
+e2_authored_by: "sonnet 5.5 (sesión C de la fase 2)"
+authored_by: "opus 5.5 high (sesión C de la fase 1)"
+decision: F1-5 (indicador 2)
+role_in_study: "desenlace secundario (1) del protocolo A [V: percy-csmc-protocol-a-ensap, 2.4.1]"
+title: Síntomas depresivos en las últimas 2 semanas — puntaje de 9 ítems y dos definiciones dicotómicas
+definition: >
+  Puntaje = suma de los 9 ítems de la pregunta 700 (A-I), cada uno de 0 a 3 según cuántos de los últimos 14 días tuvo
+  la molestia (0 para nada; 1 = 1-6 días; 2 = 7-11 días; 3 = 12 o más días). Rango 0-27. Regla del catálogo (L1-1,
+  Percy 2026-12-08): principal >= 10, sensibilidad >= 15 y, solo como comparación con la serie oficial, la regla que
+  reproduce la cifra del INEI. Un estudio que use otro corte lo declara en su protocolo antes de ver desenlaces.
+cutoffs:
+  - {id: ge10, role: principal, rule: "puntaje >= 10", basis: "síntomas depresivos moderados o más; corte que maximiza sensibilidad + especificidad (0,88 y 0,85) frente a entrevista [V: Levis et al. 2019, BMJ 365:l1476; protocolo 2.4.1, refs 28-29]"}
+  - {id: ge15, role: sensibilidad, rule: "puntaje >= 15", basis: "moderadamente severo o más; más específico; usado en la literatura peruana con ENDES [V: protocolo 2.4.1, ref 1]"}
+  - {id: inei, role: "comparación con la serie oficial, rotulada como inferida", rule: "algoritmo diagnóstico: >= 5 de los 9 ítems en 2-3 (H cuenta desde 1), con A o B en 2-3, y QS702 en {1, 2}", basis: "reproduce el «episodio depresivo en los últimos 14 días» del INEI (inei-2025-ENT_2025:20,24) con error absoluto medio 0,02 puntos en 2014-2024 [derived: docs/revision/rv18_phq9_reglas_resumen.csv]; que el INEI use esta regla es [C: inferido de la reproducción numérica, no de un documento; lote 1]"}
+inei_cutoff: "el INEI no publica corte, regla ni nombre oficial del instrumento en los documentos leídos [V: fase 0, Q017; informes ENT 2018-2025]; la regla «inei» de arriba es inferida; pregunta 3 del lote 1"
+baremos: "docs/revision/rv18_phq9_baremos.csv (2014-2024 juntos, peso 15+ renormalizado a media 1 dentro de cada año) y rv18_phq9_baremos_por_anio.csv (por año). L1-4 (Percy, 2026-12-08). Derived, solo marginales por sexo y edad"
+codes: {0: "para nada", 1: "1-6 días", 2: "7-11 días", 3: "12 o más días", 9: "perdido de usuario SPSS desde 2015"}  # [V: catalog/variables]
+variables:
+  - {file: CSALUD01, variable: "QS700A-QS700I", years: "2014-2024", lineage: "catalog/lineage.csv (verified, 11 años)"}
+  - {file: CSALUD01, variable: QS702, note: "dificultad funcional, solo si algún ítem 1-3 (filtro 701)"}
+sources:   # pregunta 700 (source id : página)
+  "2014": "endes-2014-CuestionarioSalud:14"
+  "2015": "endes-2015-CUESTIONARIO_DE_SALUD_2015:17"
+  "2016": "endes-2016-CUESTIONARIO_DE_SALUD_2016:15"
+  "2017": "endes-2017-CuestionarioSalud:15"
+  "2018": "endes-2018-CuestionarioSalud:15"
+  "2019": "endes-2019-CuestionarioSalud:15"
+  "2020": "endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020:15"
+  "2021": "endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021:15"
+  "2022": "endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022:15"
+  "2023": "endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023:14"
+  "2024": "endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024:14"
+notes:
+  - "Las categorías de respuesta se expresan en días de 14 (no en «más de la mitad de los días» como el PHQ-9 original) [V: códigos de catalog/variables]; la equivalencia con el PHQ-9 es [C: inferida, no declarada por el INEI]."
+  - "El ítem de muerte o autolesión es el H (QS700H: pensamientos de que sería mejor estar muerto o de hacerse daño), no el I; el I es sentirse mal consigo mismo o fracasado (QS700I) [V: cuestionario de salud 2019 p15-16 y etiquetas SPSS de catalog/variables/CSALUD01.csv en los 11 años; RV-02]. El H es parte del puntaje; su uso aislado exige protocolo de manejo de riesgo (no aplica a datos secundarios). Lo mismo vale para QS704H/I."
+  - "El orden de los ítems de ENDES NO es el del PHQ-9 original: quien traduzca «ítem 9 del PHQ-9» a QS700I medirá otra cosa. Ver item_map_phq9."
+item_map_phq9:   # mapa de cada ítem ENDES (QS700A-I) al ítem del PHQ-9 original. RV-02 / RV-D1, 2026-12-08
+  basis: "[V] contenido de cada ítem ENDES: cuestionario de salud 2019 p15 y etiquetas SPSS (catalog/variables/CSALUD01.csv). [C: la equivalencia con el PHQ-9 y el orden de los ítems del PHQ-9 original no los declara el INEI y no se leyeron en la fuente; memoria del modelo; Q017]"
+  map:
+    A: {endes: "poco interés o placer en hacer las cosas", phq9_item: 1}
+    B: {endes: "desanimada(o), deprimida(o), triste o sin esperanza", phq9_item: 2}
+    C: {endes: "problemas para dormir o dormir demasiado", phq9_item: 3}
+    D: {endes: "cansancio o poca energía", phq9_item: 4}
+    E: {endes: "poco apetito o comer en exceso", phq9_item: 5}
+    F: {endes: "dificultad para poner atención o concentrarse", phq9_item: 7}
+    G: {endes: "moverse o hablar más lento, o más inquieta(o)", phq9_item: 8}
+    H: {endes: "pensamientos de estar mejor muerta(o) o de hacerse daño (QS700H)", phq9_item: 9}
+    I: {endes: "sentirse mal acerca de sí misma(o), fracasada(o) (QS700I)", phq9_item: 6}
+options_for_the_study:   # [P]
+  - "Ítems con código 9 (perdido): (a) puntaje solo con los 9 ítems completos (casos completos); (b) prorrateo si falta 1 ítem; (c) imputación. (a) es lo simple y robusto; sesgo si la falta depende de la severidad."
+design:   # L1-2 (Percy, 2026-12-08; docs/decisions/lote1-evidencia_decisiones.md): convención de todo el catálogo
+  weight: "peso de salud 15+ (nombre por año en catalog/modules.csv), siempre, también en descripciones simples: desde 2015 la muestra sobrerrepresenta los hogares con niños 0-4 (knowledge/facts/diseno-muestral-cubo.md §3-4). Interpretación de la escala: Q020, Q035, Q038; ver weight_pooling_options"
+  cluster: QHCLUSTER
+  strata: "departamento × HV022 (HV024 y HV022 desde RECH0 por HHID). Igual al HV022 original salvo en 2015-2017, donde HV022 solo trae el área (3 códigos)"
+  variance: "linealización de Taylor con conglomerado y estrato; anotar que es conservadora con el muestreo equilibrado (método del cubo, 2015+) [C: lectura general del método; Deville y Tillé 2004]"
+weight_pooling_options:   # [P] no se elige aquí (nivel B). RV-D2, 2026-12-08. Aplica solo si el análisis junta años (p. ej. el DiD 2014-2024).
+  fact: "El peso de salud 15+ de CSALUD01 solo está normalizado en 2014 (suma/1e6 = n con peso > 0). De 2015 a 2024 su media entre los pesos > 0 va de 1,025 a 1,155 y crece con los años; HV005 y V005 sí lo están (salvo 2013) [V: derived, catalog/modules.csv weight_n_pos, weight_sum_div1e6, weight_mean_pos; docs/revision/rv04_pesos.csv]. Las fichas técnicas no dicen a qué se normaliza (endes-2024-FICHA_TECNICA-ENDES_2024:11); consulta al INEI: Q038."
+  options:
+    - {id: renormalize-by-year, rule: "dividir el peso de salud 15+ por su media entre los entrevistados (peso > 0) de cada año, de modo que cada año sume su n", note: "cada año aporta según su tamaño muestral; sin sesgo por la deriva de la escala; supone que el INEI no codificó información relativa entre años en la escala del peso [C: no confirmado, Q038]"}
+    - {id: as-is, rule: "usar el peso tal como viene", note: "2024 pesa ≈ 15 % más que 2014 en la estimación combinada (media 1,155 frente a 1,000). Si el desenlace crece en el tiempo, la estimación combinada se sesga hacia arriba; si decrece, hacia abajo. Para estimaciones de un solo año (diseño por año) la escala no cambia las proporciones, sí los totales"}
+mode_2020_2021:   # RV-09 / RV-D1, 2026-12-08; no se elige aquí qué hacer con esos años (nivel B)
+  fact: "2020 y 2021 son años de modo mixto. La ficha 2020 declara que parte de la encuesta se hizo por teléfono con un cuestionario modificado (salud mental: 28 preguntas presenciales y 8 telefónicas; factores de riesgo de ENT: 21 y 15) [V: endes-2020-FichaTecnica:8-9] y la ficha 2021 declara entrevista directa y telefónica [V: endes-2021-FICHA_TECNICA_ENDES_2021:9]."
+  unknown: "Cuáles son las 8 preguntas de salud mental del cuestionario telefónico (¿entran la 700?), si ese cuestionario está publicado y si el texto o el orden difieren por teléfono [C: no está en los documentos registrados; Q037]. No hay variable de modo de entrevista (Q016, Q034)."
+  study_decision: "Excluir 2020 (y 2021) o hacer una sensibilidad por modo lo decide el estudio (nivel B), no el catálogo. Un efecto de modo en 2020-2021 puede sesgar la comparación con 2014-2019 y 2022-2024 en una dirección que depende de cómo cambió el reporte por teléfono [C: no medido]."
+open: [Q017]
+
+# --- E2 (fase 2, sesión C) ---------------------------------------------------------------------------------------
+implementation: {function: "endes_ind_csmc_sintomas_depresivos_9items", file: "r/R/ind_csmc_sintomas9.R", learn: "learn/ind-csmc-sintomas9.qmd", tests: "r/tests/testthat/test-ind-csmc.R", stepbystep: "r/inst/pasoapaso/ind_csmc_sintomas9.R"}
+universe:   # E2: explícito, con fuente (catalog/variables/CSALUD01.csv, QSRESULT) y diseño de salud 15+ (catalog/modules.csv)
+  file: CSALUD01
+  filter: "QSRESULT == 1  (1 = completa); el filtro se aplica con subset() sobre el diseño, nunca antes (L1-2)"
+  age: "15+ (el cuestionario de salud se aplica a una persona de 15 años o más por hogar; peso de salud 15+) [V: catalog/modules.csv]"
+  missing: "SC-2 (Percy, 2026-12-13): el código 9 («perdido de usuario» desde 2015) y NA dentro del universo se EXCLUYEN del denominador y se informan en n_missing"
+estimator: {type: "mean (puntaje) y proportion (ge10, ge15, inei)", survey_call: "svymean(~num, subset(diseño, den))", measures: [mean, ge10, ge15, inei], note: "devuelve las cuatro medidas; el estudio declara la suya (L1-1)"}
+variance: {method: taylor, lonely_psu: "adjust con survey.adjust.domain.lonely = TRUE (F2D-1)", df: "degf(diseño), t de Student (F2D-3)", note: "Taylor conservadora con el muestreo equilibrado (L1-2)"}
+validation: {pointblank: "indicators/csmc-sintomas-depresivos-9items/validation.yaml", runner: "endes_validate('csmc-sintomas-depresivos-9items', year, vault, 'indicators')", thresholds: "enteros: warn 1, stop 10 (P12b)"}
+years_pooled: {rule: "ninguna: se estima cada año por separado; juntar años (p. ej. el DiD 2014-2024) es del nivel B y exige elegir entre renormalize-by-year y as-is (RV-D2)"}
+replication: {target: "solo la medida inei: Cuadro 1.40 (episodio depresivo en los últimos 14 días) de los informes ENT 2023 (inei-2023-ENT_2024, p186, serie 2014-2023), 2024 (p184) y 2025 (p182)", tolerance: "0,5 unidades del último decimal publicado (F3A-7)", state: discrepancy, s1_2026_12_13: "E3(a) parcial, derived: 7 de 10 estimaciones coinciden; no coinciden 2014 (R 2,65 frente a 2,9), 2016 (3,77 frente a 3,7) y 2021 (3,23 frente a 3,3); CV 2023-2024 coincide, IC en 2 de 4 límites; 2015 excluido (Q050); sin el filtro QSRESULT == 1 las 10 caen en tolerancia (post hoc, no es el veredicto); la regla inei es inferida de esta misma serie, así que no es una réplica independiente; las medidas mean, ge10 y ge15 no tienen cifra publicada; decisión S1-3; consulta Q054"}
+cross_software: {software: "Stata 19.5 (cadena independiente S2, stata/out/csmc-sintomas-depresivos-9items.csv) frente al paquete v0.2.2; docs/fase3/comparacion/ (derived, scripts/fase3_comparar_stata.R, 2026-12-14)", result: "40 filas (año × medida): puntual |Δ| ≤ 4e-14 en 40/40; EE |Δ| ≤ 1e-8 en 36/40 con el R de F2D-1 (las 4 de 2023, ≤ 5e-7, estrato con UPM única) y en 40/40 con adjust.domain.lonely = FALSE", fact: "la diferencia de EE de 2023 es de software (estrato con UPM única y ajuste de dominio, ver los otros indicadores de CSMC)", state: passed-with-software-fact, e3_gate: "no sube: la parte (a) sigue en discrepancy (S1; decisiones S1-1, S1-3, S1-5); queda en E2"}
+rv2_d12: "2015 excluido con mensaje: QSRESULT perdido en CSALUD01 2015 y el peso de salud > 0 no equivale a QSRESULT == 1 en ningún año (derived: docs/fase2/qsresult_peso.csv); consulta Q050. La función se detiene si el universo tiene n = 0."

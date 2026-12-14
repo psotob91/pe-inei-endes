@@ -1,0 +1,74 @@
+# spec.yaml — nivel E2 (definición E1 de la fase 1 + implementación, universo, estimador, varianza y validación de la fase 2, sesión C, 2026-12-13).
+# Las opciones que el E1 deja «para el estudio» siguen sin elegirse: son argumentos SIN defecto de la función (no se decide por el estudio).
+# Marcas: [V] verificado en la fuente (página), [C: motivo] sin verificar, [P] propuesta. Las páginas son las del visor
+# PDF (marcador === PAGINA n === del texto local); los documentos del INEI se citan, no se republican (LEGAL.md).
+# Lo que cada indicador decide para el análisis (corte, regla de armonización, perdidos) lo fija el estudio en su plan
+# del nivel B; aquí solo se documentan las opciones.
+id: csmc-tratamiento-depresion-12m
+level: E3-parcial
+status: draft
+authored: 2026-11-12
+e2_authored: 2026-12-13
+e2_authored_by: "sonnet 5.5 (sesión C de la fase 2)"
+authored_by: "opus 5.5 high (sesión C de la fase 1)"
+decision: F1-5 (indicador 1)
+role_in_study: "desenlace primario del protocolo A de CSMC [V: percy-csmc-protocol-a-ensap, 2.4.1 y tabla de desenlaces]"
+title: Tratamiento por depresión en los últimos 12 meses, población de 15 años o más
+definition: >
+  Proporción de personas de 15 años o más entrevistadas en el Cuestionario de Salud que declaran haber recibido
+  tratamiento de un profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad en los
+  últimos 12 meses (paráfrasis de la pregunta 707).
+numerator: "QS707 == 1 (sí)"
+denominator: >
+  Todas las personas de 15+ con Cuestionario de Salud completo, sin condicionar a síntomas [V: protocolo, tabla de
+  desenlaces]. La pregunta se hace a todos: los dos caminos del filtro 705 llevan a 707 [V: cuestionario de salud de
+  cada año, filtro 705, misma página que 704-707].
+codes: {1: "sí", 2: "no", 8: "no sabe / no recuerda", 9: "perdido de usuario SPSS desde 2015"}  # [V: catalog/variables]
+variables:
+  - {file: CSALUD01, variable: QS707, years: "2014-2024", lineage: "catalog/lineage.csv (state verified, 11 años)"}
+sources:   # pregunta 707 en el Cuestionario de Salud del año (source id de manifests/sources.yaml : página)
+  "2014": "endes-2014-CuestionarioSalud:15"
+  "2015": "endes-2015-CUESTIONARIO_DE_SALUD_2015:18"
+  "2016": "endes-2016-CUESTIONARIO_DE_SALUD_2016:16"
+  "2017": "endes-2017-CuestionarioSalud:16"
+  "2018": "endes-2018-CuestionarioSalud:16"
+  "2019": "endes-2019-CuestionarioSalud:16"
+  "2020": "endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020:16"
+  "2021": "endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021:16"
+  "2022": "endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022:16"
+  "2023": "endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023:15"
+  "2024": "endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024:15"
+design:   # L1-2 (Percy, 2026-12-08; docs/decisions/lote1-evidencia_decisiones.md): convención de todo el catálogo
+  weight: "peso de salud 15+ (nombre por año en catalog/modules.csv), siempre, también en descripciones simples: desde 2015 la muestra sobrerrepresenta los hogares con niños 0-4 (knowledge/facts/diseno-muestral-cubo.md §3-4). Interpretación de la escala: Q020, Q035, Q038; ver weight_pooling_options"
+  cluster: QHCLUSTER
+  strata: "departamento × HV022 (HV024 y HV022 desde RECH0 por HHID). Igual al HV022 original salvo en 2015-2017, donde HV022 solo trae el área (3 códigos)"
+  variance: "linealización de Taylor con conglomerado y estrato; anotar que es conservadora con el muestreo equilibrado (método del cubo, 2015+) [C: lectura general del método; Deville y Tillé 2004]"
+options_for_the_study:   # [P] no se elige aquí
+  - "Código 8 (no sabe): (a) contar como no tratamiento; (b) excluir del denominador; (c) sensibilidad con ambas. Dirección: (a) sesga hacia abajo si los que no recuerdan sí se trataron."
+  - "Modo de entrevista 2020-2021 (teléfono/presencial): no hay variable (Q016, Q034; lote 1, pregunta 1)."
+weight_pooling_options:   # [P] no se elige aquí (nivel B). RV-D2, 2026-12-08. Aplica solo si el análisis junta años (p. ej. el DiD 2014-2024).
+  fact: "El peso de salud 15+ de CSALUD01 solo está normalizado en 2014 (suma/1e6 = n con peso > 0). De 2015 a 2024 su media entre los pesos > 0 va de 1,025 a 1,155 y crece con los años; HV005 y V005 sí lo están (salvo 2013) [V: derived, catalog/modules.csv weight_n_pos, weight_sum_div1e6, weight_mean_pos; docs/revision/rv04_pesos.csv]. Las fichas técnicas no dicen a qué se normaliza (endes-2024-FICHA_TECNICA-ENDES_2024:11); consulta al INEI: Q038."
+  options:
+    - {id: renormalize-by-year, rule: "dividir el peso de salud 15+ por su media entre los entrevistados (peso > 0) de cada año, de modo que cada año sume su n", note: "cada año aporta según su tamaño muestral; sin sesgo por la deriva de la escala; supone que el INEI no codificó información relativa entre años en la escala del peso [C: no confirmado, Q038]"}
+    - {id: as-is, rule: "usar el peso tal como viene", note: "2024 pesa ≈ 15 % más que 2014 en la estimación combinada (media 1,155 frente a 1,000). Si el desenlace crece en el tiempo, la estimación combinada se sesga hacia arriba; si decrece, hacia abajo. Para estimaciones de un solo año (diseño por año) la escala no cambia las proporciones, sí los totales"}
+mode_2020_2021:   # RV-09 / RV-D1, 2026-12-08; no se elige aquí qué hacer con esos años (nivel B)
+  fact: "2020 y 2021 son años de modo mixto. La ficha 2020 declara que parte de la encuesta se hizo por teléfono con un cuestionario modificado (salud mental: 28 preguntas presenciales y 8 telefónicas; factores de riesgo de ENT: 21 y 15) [V: endes-2020-FichaTecnica:8-9] y la ficha 2021 declara entrevista directa y telefónica [V: endes-2021-FICHA_TECNICA_ENDES_2021:9]."
+  unknown: "Cuáles son las 8 preguntas de salud mental del cuestionario telefónico (¿entran la 707?), si ese cuestionario está publicado y si el texto o el orden difieren por teléfono [C: no está en los documentos registrados; Q037]. No hay variable de modo de entrevista (Q016, Q034)."
+  study_decision: "Excluir 2020 (y 2021) o hacer una sensibilidad por modo lo decide el estudio (nivel B), no el catálogo. Un efecto de modo en 2020-2021 puede sesgar la comparación con 2014-2019 y 2022-2024 en una dirección que depende de cómo cambió el reporte por teléfono [C: no medido]."
+open: [Q016, Q020, Q034, Q035]
+
+# --- E2 (fase 2, sesión C) ---------------------------------------------------------------------------------------
+implementation: {function: "endes_ind_csmc_tratamiento_depresion_12m", file: "r/R/ind_csmc_depresion_12m.R", learn: "learn/ind-csmc-depresion-12m.qmd", tests: "r/tests/testthat/test-ind-csmc.R", stepbystep: "r/inst/pasoapaso/ind_csmc_depresion_12m.R"}
+universe:   # E2: explícito, con fuente (catalog/variables/CSALUD01.csv, QSRESULT) y diseño de salud 15+ (catalog/modules.csv)
+  file: CSALUD01
+  filter: "QSRESULT == 1  (1 = completa); el filtro se aplica con subset() sobre el diseño, nunca antes (L1-2)"
+  age: "15+ (el cuestionario de salud se aplica a una persona de 15 años o más por hogar; peso de salud 15+) [V: catalog/modules.csv]"
+  missing: "SC-2 (Percy, 2026-12-13): el código 9 («perdido de usuario» desde 2015) y NA dentro del universo se EXCLUYEN del denominador y se informan en n_missing"
+estimator: {type: proportion, survey_call: "svymean(~num, subset(diseño, den))", numerator: "QS707 == 1", args_fixed_by_study: [code8]}
+variance: {method: taylor, lonely_psu: "adjust con survey.adjust.domain.lonely = TRUE (F2D-1)", df: "degf(diseño), t de Student (F2D-3)", note: "Taylor conservadora con el muestreo equilibrado (L1-2)"}
+validation: {pointblank: "indicators/csmc-tratamiento-depresion-12m/validation.yaml", runner: "endes_validate('csmc-tratamiento-depresion-12m', year, vault, 'indicators')", thresholds: "enteros: warn 1, stop 10 (P12b)"}
+years_pooled: {rule: "ninguna: se estima cada año por separado; juntar años (p. ej. el DiD 2014-2024) es del nivel B y exige elegir entre renormalize-by-year y as-is (RV-D2)"}
+replication: {target: "ninguna cifra publicada: los informes ENT 2018-2025 de la bóveda no publican este indicador (solo episodio depresivo y trastorno por consumo de alcohol)", tolerance: "no aplica a la parte (a)", state: no-published-figure, s1_2026_12_13: "E3(a) no posible con los informes de la bóveda; llegaría a E3 parcial solo por la cadena independiente en Stata (S2-S3), decisión S1-4; consulta Q055"}
+evidence_label: "E3 parcial, sin cifra oficial (S1-4): réplica (a) imposible, el INEI no publica este indicador; solo cadena independiente en Stata (b)"
+cross_software: {software: "Stata 19.5 (cadena independiente S2, stata/out/csmc-tratamiento-depresion-12m.csv) frente al paquete v0.2.2; docs/fase3/comparacion/ (derived, scripts/fase3_comparar_stata.R, 2026-12-14)", result: "20 filas (año × code8): puntual |Δ| ≤ 4e-16 en 20/20; EE |Δ| ≤ 1e-8 en 18/20 con el R de F2D-1 (adjust.domain.lonely = TRUE; las 2 restantes, 2021-2024 con UPM únicas, difieren ≤ 7e-8) y en 20/20 con adjust.domain.lonely = FALSE", fact: "la diferencia de EE con el R de F2D-1 es de software, no de método: con survey.adjust.domain.lonely = TRUE R ajusta las UPM únicas dentro del dominio y Stata (subpop sobre el diseño completo) no; con FALSE coinciden a 1e-15 (derived). También difieren los gl de la t (R: UPM con datos en el dominio; Stata: diseño completo)", state: passed-with-software-fact, decision: "F2D-1 se mantiene (conservadora); sin decisión nueva"}
+rv2_d12: "2015 excluido con mensaje: QSRESULT perdido en CSALUD01 2015 y el peso de salud > 0 no equivale a QSRESULT == 1 en ningún año (derived: docs/fase2/qsresult_peso.csv); consulta Q050. La función se detiene si el universo tiene n = 0."

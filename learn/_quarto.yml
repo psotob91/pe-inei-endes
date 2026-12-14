@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Aprender las funciones de pe-inei-endes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: read.qmd
+        text: endes_read
+      - href: merge.qmd
+        text: endes_merge
+      - href: design.qmd
+        text: endes_design
+      - href: women.qmd
+        text: endes_women
+      - href: ind-csmc-depresion-12m.qmd
+        text: csmc-depresion-12m
+      - href: ind-csmc-sintomas9.qmd
+        text: csmc-sintomas9
+      - href: ind-csmc-brecha.qmd
+        text: csmc-brecha
+      - href: ind-csmc-alcohol.qmd
+        text: csmc-alcohol
+      - href: ind-csmc-minsa.qmd
+        text: csmc-minsa
+      - href: ind-tgf.qmd
+        text: tgf
+      - href: ind-mortalidad.qmd
+        text: mortalidad
+      - href: tutorial.qmd
+        text: Tutorial
+      - href: pautas.qmd
+        text: Pautas
+      - href: tablero.qmd
+        text: Tablero
+format:
+  html:
+    theme: cosmo
+    toc: true
+lang: es
+execute:
+  warning: false

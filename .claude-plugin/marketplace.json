@@ -1,0 +1,16 @@
+{
+  "name": "unofficial-pe-inei-catalog",
+  "owner": {
+    "name": "psotob91"
+  },
+  "metadata": {
+    "description": "Catálogos no oficiales de encuestas del INEI (Perú). Hoy: ENDES. Sin afiliación al INEI."
+  },
+  "plugins": [
+    {
+      "name": "pe-inei-endes",
+      "source": "./",
+      "description": "Catálogo no oficial de la ENDES: consulta de variables, años, módulos, diseño y pesos (skill endes-reference) y programación con el paquete R peineiendes (skill endes-code)."
+    }
+  ]
+}

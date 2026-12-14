@@ -1,0 +1,76 @@
+# spec.yaml — nivel E2 (definición E1 de la fase 1 + implementación, universo, estimador, varianza y validación de la fase 2, sesión C, 2026-12-13).
+# Las opciones que el E1 deja «para el estudio» siguen sin elegirse: son argumentos SIN defecto de la función (no se decide por el estudio).
+# Marcas: [V] verificado (página), [C: motivo], [P] propuesta. Ver la cabecera de csmc-tratamiento-depresion-12m.
+id: csmc-tratamiento-minsa
+level: E3-parcial
+status: draft
+authored: 2026-11-12
+e2_authored: 2026-12-13
+e2_authored_by: "sonnet 5.5 (sesión C de la fase 2)"
+authored_by: "opus 5.5 high (sesión C de la fase 1)"
+decision: F1-5 (indicador 4)
+role_in_study: "desenlace secundario (3); la regla de armonización de 708 se fija en el nivel B [V: percy-csmc-protocol-a-ensap, 2.4.1]"
+title: Tratamiento por depresión en un establecimiento del MINSA
+definition: >
+  Proporción de personas de 15+ que recibieron tratamiento por depresión en los últimos 12 meses (QS707 = 1) y lo
+  recibieron en un establecimiento del MINSA (pregunta 708, respuesta múltiple). El denominador (toda la población 15+
+  o solo los tratados) lo fija el estudio.
+code_map: "catalog/qs708_codes.csv (derived: diccionario del año + opciones del cuestionario del año)"
+storage_by_year:   # [V: derived, catalog/qs708_codes.csv]
+  "2014-2022": "QS708: una variable de texto con letras (respuesta múltiple: 24-31 valores distintos para 12 códigos; catalog/availability.csv)"
+  "2023-2024": "QS708_<código>: una variable 0/1 por lugar"
+options_in_questionnaire:   # [V: cuestionario de salud del año, pregunta 708]
+  "2014-2021": "A hospital MINSA; B hospital EsSalud; C FFAA y PNP; D municipal; E centro/puesto MINSA; F policlínico/posta EsSalud; G-H privado; I ONG; J iglesia; X otro; Y no sabe"
+  "2022": "se suma EA centro de salud mental comunitaria"
+  "2023-2024": "A pasa a «hospital general MINSA/gobierno regional»; se suman AA hospital psiquiátrico y AB Instituto Nacional de Salud Mental"
+harmonization_options:   # [P] no se elige aquí (nivel B)
+  - {id: minsa-amplio, rule: "A, E (+ EA desde 2022; + AA y AB desde 2023)", note: "común a todos los años en sentido; AA/AB pudieron caer antes en A u otro"}
+  - {id: minsa-primer-nivel, rule: "E (+ EA desde 2022)", note: "el CSMC es primer nivel especializado; excluye hospitales"}
+  - {id: csmc-solo, rule: "EA", note: "solo 2022-2024: no sirve para el DiD 2014-2024"}
+trap_2022: >
+  En 2022 el cuestionario ofrece EA (CSMC) pero el diccionario SPSS no lo etiqueta, y QS708 es un texto de letras: no
+  se sabe si EA se graba como «EA» o se confunde con E + A [V: derived, catalog/qs708_codes.csv]. Se resuelve mirando
+  los valores distintos de QS708 2022 (marginal de una variable, celdas < 10 ocultas) o consultando al INEI.
+variables:
+  - {file: CSALUD01, variable: QS708, years: "2014-2022", lineage: verified}
+  - {file: CSALUD01, variable: "QS708X", years: "2014-2018", note: "texto «otro lugar del sector público»"}
+  - {file: CSALUD01, variable: "QS708_*", years: "2023-2024", lineage: verified}
+sources:   # pregunta 708 (source id : página)
+  "2014": "endes-2014-CuestionarioSalud:15"
+  "2015": "endes-2015-CUESTIONARIO_DE_SALUD_2015:18"
+  "2016": "endes-2016-CUESTIONARIO_DE_SALUD_2016:16"
+  "2017": "endes-2017-CuestionarioSalud:17"
+  "2018": "endes-2018-CuestionarioSalud:17"
+  "2019": "endes-2019-CuestionarioSalud:17"
+  "2020": "endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020:17"
+  "2021": "endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021:17"
+  "2022": "endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022:17"
+  "2023": "endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023:16"
+  "2024": "endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024:16"
+design:   # L1-2 (Percy, 2026-12-08; docs/decisions/lote1-evidencia_decisiones.md): convención de todo el catálogo
+  weight: "peso de salud 15+ (nombre por año en catalog/modules.csv), siempre, también en descripciones simples: desde 2015 la muestra sobrerrepresenta los hogares con niños 0-4 (knowledge/facts/diseno-muestral-cubo.md §3-4). Interpretación de la escala: Q020, Q035, Q038; ver weight_pooling_options"
+  cluster: QHCLUSTER
+  strata: "departamento × HV022 (HV024 y HV022 desde RECH0 por HHID). Igual al HV022 original salvo en 2015-2017, donde HV022 solo trae el área (3 códigos)"
+  variance: "linealización de Taylor con conglomerado y estrato; anotar que es conservadora con el muestreo equilibrado (método del cubo, 2015+) [C: lectura general del método; Deville y Tillé 2004]"
+weight_pooling_options:   # [P] no se elige aquí (nivel B). RV-D2, 2026-12-08. Aplica solo si el análisis junta años (p. ej. el DiD 2014-2024).
+  fact: "El peso de salud 15+ de CSALUD01 solo está normalizado en 2014 (suma/1e6 = n con peso > 0). De 2015 a 2024 su media entre los pesos > 0 va de 1,025 a 1,155 y crece con los años; HV005 y V005 sí lo están (salvo 2013) [V: derived, catalog/modules.csv weight_n_pos, weight_sum_div1e6, weight_mean_pos; docs/revision/rv04_pesos.csv]. Las fichas técnicas no dicen a qué se normaliza (endes-2024-FICHA_TECNICA-ENDES_2024:11); consulta al INEI: Q038."
+  options:
+    - {id: renormalize-by-year, rule: "dividir el peso de salud 15+ por su media entre los entrevistados (peso > 0) de cada año, de modo que cada año sume su n", note: "cada año aporta según su tamaño muestral; sin sesgo por la deriva de la escala; supone que el INEI no codificó información relativa entre años en la escala del peso [C: no confirmado, Q038]"}
+    - {id: as-is, rule: "usar el peso tal como viene", note: "2024 pesa ≈ 15 % más que 2014 en la estimación combinada (media 1,155 frente a 1,000). Si el desenlace crece en el tiempo, la estimación combinada se sesga hacia arriba; si decrece, hacia abajo. Para estimaciones de un solo año (diseño por año) la escala no cambia las proporciones, sí los totales"}
+open: [Q036]
+
+# --- E2 (fase 2, sesión C) ---------------------------------------------------------------------------------------
+implementation: {function: "endes_ind_csmc_tratamiento_minsa", file: "r/R/ind_csmc_minsa.R", learn: "learn/ind-csmc-minsa.qmd", tests: "r/tests/testthat/test-ind-csmc.R", stepbystep: "r/inst/pasoapaso/ind_csmc_minsa.R"}
+universe:   # E2: explícito, con fuente (catalog/variables/CSALUD01.csv, QSRESULT) y diseño de salud 15+ (catalog/modules.csv)
+  file: CSALUD01
+  filter: "QSRESULT == 1  (1 = completa); el filtro se aplica con subset() sobre el diseño, nunca antes (L1-2)"
+  age: "15+ (el cuestionario de salud se aplica a una persona de 15 años o más por hogar; peso de salud 15+) [V: catalog/modules.csv]"
+  missing: "SC-2 (Percy, 2026-12-13): el código 9 («perdido de usuario» desde 2015) y NA dentro del universo se EXCLUYEN del denominador y se informan en n_missing"
+estimator: {type: proportion, survey_call: "svymean(~num, subset(diseño, den))", numerator: "QS707 == 1 y lugar en el MINSA (708)", args_fixed_by_study: [rule, denominator, code8], note: "2022 se detiene (Q036); csmc-solo solo desde 2023"}
+variance: {method: taylor, lonely_psu: "adjust con survey.adjust.domain.lonely = TRUE (F2D-1)", df: "degf(diseño), t de Student (F2D-3)", note: "Taylor conservadora con el muestreo equilibrado (L1-2)"}
+validation: {pointblank: "indicators/csmc-tratamiento-minsa/validation.yaml", runner: "endes_validate('csmc-tratamiento-minsa', year, vault, 'indicators')", thresholds: "enteros: warn 1, stop 10 (P12b)"}
+years_pooled: {rule: "ninguna: se estima cada año por separado; juntar años (p. ej. el DiD 2014-2024) es del nivel B y exige elegir entre renormalize-by-year y as-is (RV-D2)"}
+replication: {target: "ninguna cifra publicada: los informes ENT 2018-2025 de la bóveda no publican este indicador (solo episodio depresivo y trastorno por consumo de alcohol)", tolerance: "no aplica a la parte (a)", state: no-published-figure, s1_2026_12_13: "E3(a) no posible con los informes de la bóveda; llegaría a E3 parcial solo por la cadena independiente en Stata (S2-S3), decisión S1-4; consulta Q055"}
+evidence_label: "E3 parcial, sin cifra oficial (S1-4): réplica (a) imposible, el INEI no publica este indicador; solo cadena independiente en Stata (b)"
+cross_software: {software: "Stata 19.5 (cadena independiente S2, stata/out/csmc-tratamiento-minsa.csv) frente al paquete v0.2.2; docs/fase3/comparacion/ (derived, scripts/fase3_comparar_stata.R, 2026-12-14)", result: "60 filas (año × regla × denominador × code8): puntual |Δ| ≤ 2e-15 en 60/60 tras corregir el hallazgo de S3 (code8 = exclude dejaba a los «8» en el denominador, v0.2.2); EE |Δ| ≤ 1e-8 en 36/60 con el R de F2D-1 (hasta 1,5e-4) y en 60/60 con adjust.domain.lonely = FALSE", fact: "la diferencia de EE con el R de F2D-1 es de software, no de método: con survey.adjust.domain.lonely = TRUE R ajusta las UPM únicas dentro del dominio y Stata (subpop sobre el diseño completo) no; con FALSE coinciden a 1e-15 (derived). También difieren los gl de la t (R: UPM con datos en el dominio; Stata: diseño completo)", state: passed-with-software-fact, decision: "F2D-1 se mantiene (conservadora); sin decisión nueva"}
+rv2_d12: "2015 excluido con mensaje: QSRESULT perdido en CSALUD01 2015 y el peso de salud > 0 no equivale a QSRESULT == 1 en ningún año (derived: docs/fase2/qsresult_peso.csv); consulta Q050. La función se detiene si el universo tiene n = 0."

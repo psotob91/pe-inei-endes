@@ -1,0 +1,31 @@
+i,stratum,file,variable,years,endes_label,dhs_name,dhs_record6,dhs_record7,match,rename_basis,rename_page7,file_vs_record,map_page6,map_page7,manual_page6,manual_page7,state
+1,renamed,CSALUD01,QHNUMBER,2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Vivienda seleccionada,HV002,RECH0,RECH0,renamed,questionnaire-name,167,unmapped-file,2,2,15,21,candidate
+2,renamed,CSALUD01,QRESULT,2014,Resultado cuest. individual,V015,REC01,REC01,renamed,questionnaire-name,171,unmapped-file,28,48,40,46,candidate
+3,renamed,CSALUD08,QHNUMBER,2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Vivienda seleccionada,HV002,RECH0,RECH0,renamed,questionnaire-name,167,unmapped-file,2,2,15,21,candidate
+4,renamed,REC95,Q452,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Número de orden en la historia de nacimiento,M69,"",REC41,renamed,questionnaire-name,174,other-record,"",103,67,74,candidate
+5,renamed,RE223132,V305_15,2009;2010;2011;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Alguna vez ha usado Jaleas espumas,V305,REC31,REC31,renamed,array-suffix,"",expected,40,68,53,59,candidate
+6,renamed,RE212232,V304A_07,2012,Esterilizacion masculina,V304A,REC31,REC31,renamed,array-suffix,"",expected,40,67,52,59,candidate
+7,renamed,RE223132,V307_09,2009;2010;2011;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Metodo usado actualmente Retiro,V307,REC31,REC31,renamed,array-suffix,"",expected,40,68,53,59,candidate
+8,renamed,RE223132,V304_07,2009;2010;2011;2013;2014;2015,Conoce,V304,REC31,REC31,renamed,array-suffix,"",expected,40,67,52,59,candidate
+9,renamed,RE223132,V304_15,2009;2010;2011;2013;2014;2015,Conoce,V304,REC31,REC31,renamed,array-suffix,"",expected,40,67,52,59,candidate
+10,renamed,RE212232,V304_08,2012,Conoce,V304,REC31,REC31,renamed,array-suffix,"",expected,40,67,52,59,candidate
+11,same-name-otro,RE223132,V025,2013,Type of place of residence,V025,REC01,REC01,same-name,"","",other-record,29,49,41,47,candidate
+12,same-name-otro,RECH23,HV248,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Número de personas enfermas 18-59,HV248,"","",same-name,"","",manual-only,"","",23,"",verified
+13,same-name-otro,RE223132,V138,2013,Number of eligible women in HH,V138,REC11,REC11,same-name,"","",other-record,32,55,44,49,candidate
+14,same-name-otro,RE223132,V021,2013,Primary sampling unit,V021,REC01,REC01,same-name,"","",other-record,28,49,40,46,candidate
+15,same-name-otro,CSALUD01,HHID,2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Identificación Cuestionario del Hogar,HHID,RECH0,RECH0,same-name,"","",unmapped-file,2,2,15,21,candidate
+16,same-name-otro,RECH23,HV251,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Número de huérfanos y niños vulnerables,HV251,"","",same-name,"","",manual-only,"","",23,"",verified
+17,same-name-otro,RECH1,HV132,2009;2010;2011;2012;2013;2014;2015;2016;2017,Father has been very sick for 3+ months last year,HV132,"","",same-name,"","",manual-only,"","",20,"",verified
+18,same-name-otro,RE223132,V106,2013,Highest educational level,V106,REC11,REC11,same-name,"","",other-record,30,52,42,48,candidate
+19,same-name-otro,RE223132,V115,2013,Time to get to water source,V115,REC11,REC11,same-name,"","",other-record,30,52,42,48,candidate
+20,same-name-otro,RE223132,V129,2013,Main roof material,V129,REC11,REC11,same-name,"","",other-record,32,54,43,49,candidate
+21,same-name-expected,RECH5,HA32,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Fecha de nacimiento (cmc),HA32,RECH5,RECH5,same-name,"","",expected,15,25,27,33,candidate
+22,same-name-expected,REC42,V463Z,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,No fuma,V463Z,REC42,REC42,same-name,"","",expected,68,118,72,81,candidate
+23,same-name-expected,REC84DV,D119O,2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Cuando la han maltrattado pidió ayuda a: suegra,D119O,RECDV,RECDV,same-name,"","",expected,139,250,114,131,candidate
+24,same-name-expected,RECH23,HV207,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Su hogar ¿tiene radio?,HV207,RECH2,RECH2,same-name,"","",expected,8,11,21,28,candidate
+25,same-name-expected,RE212232,V237,2012,Nacimientos entre el último y la entrevista,V237,REC22,REC22,same-name,"","",expected,39,66,51,57,candidate
+26,endes-only,REC95,S466MC3,2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Mes - Control 3,"","","",endes-only,"","","","","","","",candidate
+27,endes-only,CSALUD01,QS303,2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Lugar donde la evaluaron,"","","",endes-only,"","","","","","","",candidate
+28,endes-only,REC94,S413,2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Durante el embarazo estaba afiliada al SIS,"","","",endes-only,"","","","","","","",candidate
+29,endes-only,REC91,S816I,2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024,Síntomas de ETS en hombres: sangre en la orina,"","","",endes-only,"","","","","","","",candidate
+30,endes-only,REC91,S496BK,2009,Ayer: papilla de programas sociales,"","","",endes-only,"","","","","","","",candidate

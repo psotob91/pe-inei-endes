@@ -1,0 +1,19 @@
+{
+  "name": "pe-inei-endes",
+  "version": "0.3.0",
+  "description": "Catálogo NO OFICIAL de la ENDES del Perú (INEI), sin afiliación al INEI ni a The DHS Program. v0.3.0 (primera versión pública): skill endes-reference (consulta: variables por año, qué pregunta mide cada una, módulos, llaves, diseño y pesos, con fuente y página) y skill endes-code (programar con el paquete R peineiendes: leer, unir, declarar el diseño y estimar los indicadores prioritarios) y skill endes-methods (pautas propias de la ENDES: unir años y pesos, estratos con una sola UPM, índice de riqueza entre años; pautas G-001 a G-003 approved, siempre presentadas como del catálogo no oficial). No trae microdatos ni hooks.",
+  "author": {
+    "name": "psotob91"
+  },
+  "repository": "https://github.com/psotob91/pe-inei-endes",
+  "license": "MIT AND CC-BY-4.0 AND ODbL-1.0",
+  "keywords": [
+    "endes",
+    "inei",
+    "peru",
+    "dhs",
+    "encuestas",
+    "survey-catalog",
+    "unofficial"
+  ]
+}

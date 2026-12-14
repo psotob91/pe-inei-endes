@@ -1,0 +1,47 @@
+---
+title: "endes_merge: unir dos modulos"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+## 1. Proposito y firma
+
+`endes_merge(x, y, by = NULL, card = "1:1", how = "left")` une dos tablas leidas con `endes_read()` por sus llaves
+y **comprueba la cardinalidad declarada**; informa las filas sin pareja.
+
+## 2. Ejemplos
+
+En 2019 hay 9 mujeres (un hogar tiene dos) y 8 hogares. Unir mujeres con hogares es `"m:1"` y da 9 filas.
+Unir hogares con mujeres como `"1:1"` fallaria, porque `HHID` se repite en las mujeres.
+
+## 3. Pseudocodigo
+
+1. Deducir las llaves de las columnas comunes (`CASEID`+`BIDX`, `CASEID`, `HHID`+`HVIDX`, `HHID`); si `x` trae `CASEID` e
+   `y` solo `HHID`, sacar `HHID` quitando los 3 ultimos caracteres de `CASEID`. `YEAR` es parte de la llave si ambas la traen.
+2. Comprobar que las columnas no llaves no se repitan.
+3. Comprobar la cardinalidad (`"1:1"`, `"m:1"`, `"1:m"`).
+4. Unir y contar las filas sin pareja.
+
+## 4. Codigo paso a paso
+
+```{r}
+x <- endes_read(2019, "REC0111", c("CASEID", "V012"), vault)
+y <- endes_read(2019, "RECH0", c("HHID", "HV022"), vault)
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/merge.R
+```
+
+## 5. Empaquetado
+
+```{r}
+paquete <- endes_merge(x, y, card = "m:1")
+all.equal(paquete, unido, check.attributes = FALSE)
+```
+
+La regla `CASEID = HHID + 3 caracteres` [C: vista en el codigo de un estudio; se comprueba contra la boveda real
+en la sesion B, ver `docs/fase2/`].

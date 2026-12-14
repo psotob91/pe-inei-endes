@@ -1,0 +1,4 @@
+# Copia este archivo como paths.local.yaml (no se versiona) y ajusta la ruta.
+vault: "C:/ruta/a/pe-inei-vault"
+# Opcional: repo hermano pe-inei-ubigeos (scripts/ubigeo_*.R). Sin esta clave se usa ../pe-inei-ubigeos.
+# ubigeos: "C:/ruta/a/pe-inei-ubigeos"

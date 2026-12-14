@@ -1,0 +1,270 @@
+id,role,file_canon,variable,años_presente,años_archivo_sin_variable,archivo_descargado,label_ultimo,pct_missing_min,pct_missing_max
+csmc-y1-tratamiento12m,desenlace-primario,CSALUD01,QS707,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"En los últimos 12 meses recibió tratamiento de algún profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad",2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como:  Poco interés,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Deprimido,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: No puede dormir/dormir demasiado,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Cansado,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Poco apetito/comer en exceso,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Poner atencion,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Moverse,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Hacerse daño de alguna forma buscando morir,2.58,7.54
+csmc-y2-phq9-items,desenlace-secundario,CSALUD01,QS700I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 14 días ha sentido molestias o problemas como: Sentirse mal,2.58,7.54
+csmc-y2-phq9-dificultad,desenlace-secundario,CSALUD01,QS702,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Estas molestias o problema, cuanto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas, mucho, poco o nada",44.47,51.54
+csmc-y2-phq9-dificultad,desenlace-secundario,CSALUD01,QS703,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Últimos 12 meses, ha tenido molestias o problemas mencionados anteriormente como: sentirse con poco interés, triste, con problemas para dormir, desanimada(o), cansada(o), sin motivo, desconcentrada(o) o con poco apetito",2.58,7.54
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: tuvo pocas ganas o interés en hacer las cosas,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Últimos 12 meses: se sintió desanimada(o), deprimida(o), triste o sin esperanza",68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: tuvo problemas para dormir o mantenerse dormida(o) o en dormir demasiado,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: se sintió cansada(o) o tuvo poca energía sin motivo que lo justifique,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: tuvo poco apetito o ha comido en exceso,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: ha tenido dificultad en poner atención o concentrarse en las cosas que hace,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: dificultad para moverse o hablar más lento de lo normal o se ha sentido inquieta(o) o intranquila(o) de lo normal,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: ha tenido pensamientos de morir o de hacerse daño,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses: se ha sentido mal de sí misma(o) o ha sentido que es una(un) fracasada(o) o que se ha fallado a si misma(o) o a su familia,68.75,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704PRV,"2014,2015,2016,2017,2018,2019,2020,2021,2022","2023,2024",TRUE,"En los últimos 12 meses, uno de los momentos que tuvo estas molestias o  problemas cuando fue:",69.12,85.68
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS704T,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Ahora hablemos solo de las molestias o problemas que tuvo cuando (en),100,100
+csmc-y3-sintomas12m,desenlace-secundario,CSALUD01,QS706,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Las molestias o problema cuánto le han dificultado para realizar su trabajo, sus actividades en la casa o llevarse bien con otras personas",68.81,85.71
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708,"2014,2015,2016,2017,2018,2019,2020,2021,2022","2023,2024",TRUE,Donde recibió tratamiento,96.5,97.42
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708X,"2014,2015,2016,2017,2018","2019,2020,2021,2022,2023,2024",TRUE,Otro lugar sector publico,99.82,99.88
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_A,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_AA,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Hospital Psiquiátrico,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_AB,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Instituto Nacional de Salud Mental,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_B,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - ESSALUD,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_C,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - FFAA y PNP,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_D,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Hospital/ Otro Municipal,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_E,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Centro/ Puesto del MINSA,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_EA,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Centro de Salud Mental Comunitaria,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_F,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Policlínico/ Posta de ESSALUD/ UBAP,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_G,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Clínica Particular,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_H,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Consultorio Particular,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_I,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Clínica/ Posta de ONG,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_J,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - Hospital/ Otro de Iglesia,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_X,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Otro,96.3,96.47
+csmc-y4-lugar-tratamiento,desenlace-secundario,CSALUD01,QS708_Y,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  No Sabe/No Recuerda,96.3,96.47
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS730,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Últimos 12 meses recibió tratamiento de algún profesional de la salud por consumo de alcohol,11.53,57.16
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731,"2014,2015,2016,2017,2018,2019,2020,2021,2022","2023,2024",TRUE,Donde recibió tratamiento,99.81,99.97
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731AH,"2014,2015,2016,2017,2018","2019,2020,2021,2022,2023,2024",TRUE,Hora de termino entrevista,2.58,4.03
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731AM,"2014,2015,2016,2017,2018","2019,2020,2021,2022,2023,2024",TRUE,Minuto de termino entrevista,2.58,4.03
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731X,"2014,2015,2016,2017,2018","2019,2020,2021,2022,2023,2024",TRUE,Otro,99.97,99.99
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_A,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - General (Minsa/Gobierno Regional),99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_AA,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Hospital Psiquiátrico,99.88,99.92
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_AB,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Instituto Nacional de Salud Mental,99.88,99.92
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_B,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - ESSALUD,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_C,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - FFAA y PNP,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_D,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Hospital/ Otro Municipal,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_E,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Centro/ Puesto del MINSA,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_EA,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Centro de Salud Mental Comunitaria,99.88,99.92
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_F,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Policlínico/ Posta de ESSALUD/ UBAP,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_G,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Clínica Particular,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_H,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Consultorio Particular,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_I,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Clínica/ Posta de ONG,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_J,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? - Hospital/ Otro de Iglesia,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_X,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  Otro,99.88,99.88
+csmc-x1-alcohol-tratamiento,exploratorio,CSALUD01,QS731_Y,"2023,2024","2014,2015,2016,2017,2018,2019,2020,2021,2022",TRUE,¿Dónde recibió tratamiento? -  No Sabe/No Recuerda,99.88,99.88
+csmc-x2-alcohol-consumo,exploratorio,CSALUD01,QS206,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Ha consumido alguna vez bebidas alcohólicas,2.58,7.5
+csmc-x2-alcohol-consumo,exploratorio,CSALUD01,QS208,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,En los últimos 12 meses ha consumido alguna bebida alcohólica,11.53,15.75
+csmc-x2-alcohol-consumo,exploratorio,CSALUD01,QS209,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"En los últimos 12 meses, tomó bebidas alcohólicas 12 o más días",36.66,44.4
+csmc-x2-alcohol-consumo,exploratorio,CSALUD01,QS210,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,En los últimos 30 días ha consumido bebidas alcohólicas,36.66,44.4
+csmc-x3-violencia,exploratorio,REC84DV,D101A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero se pone (ponía) celoso o molesto si usted conversa (conversaba) con otro hombre,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero la acusa (acusaba) frecuentemente de ser infiel,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero le impide (impedia) que visite o la visiten sus amistades,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero trata (trataba) de limitar las visitas/contactos a su familia,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero insiste (insistía) siempre en saber todos los lugares dónde usted va (iba),30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero desconfía (desconfiaba) de Ud. con el dinero,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D101G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS control,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D101H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS control,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D101I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS control,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D101J,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS control,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D102,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Número de problemas de control,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D103A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez le ha dicho o le ha hecho cosas para humillarla delante de los demás,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D103B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero la ha amenazado con hacerle daño a usted o a alguien cercano a usted,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D103C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero siempre insulta o hace sentir mal,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D103D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Su esposo/compañero la  ha amenzado con irse de casa, quitarle a las hijas e hijos o la ayuda económica",30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D103E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Abuso emocional CS: siempre,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D103F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Abuso emocional CS: siempre,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D104,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Hubo violencia emocional,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Su esposo/compañero alguna vez la empujó, sacudió o le tiró algo",30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la abofeteó o le retorció el brazo,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la golpeó con el puño o con algo que pudo hacerle daño,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la ha pateado o arrastrado,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez trató de estrangularla o quemarla,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la amenazó con un cuchillo / pistola u otro tipo de arma,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la atacó/agredió con un cuchillo / pistola u otro tipo de arma,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez ha utilizado la fuerza física para obligarla a tener realciones sexuales aunque usted no quería,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez la obligó a realizar actos sexuales que Ud. no aprueba,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D105J,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero alguna vez le retorció el brazo o tiró de su cabello,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D105K,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS: violencia física,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D105L,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS: violencia física,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D105M,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS: violencia física,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D105N,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,CS: violencia física,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D106,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Experimentó cualquier violencia menos severa (D105 A, B, C o D)",30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D107,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"Experimentó cualquier violencia severa (D105 E, F o G)",30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D108,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Experimentó cualquier violencia sexual (D105 H o I),30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D109,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuánto tiempo después de haberse casado/unido con su (último) espso (compañero) empezaron a suceder estas cosas,79.89,86.37
+csmc-x3-violencia,exploratorio,REC84DV,D110A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,A causa de su esposo/compañero alguna vez tuvo moretones y/o dolores,79.89,86.37
+csmc-x3-violencia,exploratorio,REC84DV,D110B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,A causa de su esposo/compañero alguna vez ha tenido lesiones o dislocaciones,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D110C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,A causa de su esposo/compañero alguna vez  tuvo que ir al médico o centro de salud por algo que él le hizo,79.89,86.37
+csmc-x3-violencia,exploratorio,REC84DV,D110D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"A causa de su esposo/compañero alguna vez  tuvo una herida, hueso roto, y dientes rotos, quemaduras",79.89,86.37
+csmc-x3-violencia,exploratorio,REC84DV,D110E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,"A causa de su esposo/compañero alguna tuvo que ir al curandero, huesero u otra persona por algo que él le hizo",79.89,86.37
+csmc-x3-violencia,exploratorio,REC84DV,D110F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Acción CS: por el acto del marido,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D110G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Acción CS: por el acto del marido,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D110H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Acción CS: por el acto del marido,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D111,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cualquier resultado por causa de su esposo/compañero,30.91,43.45
+csmc-x3-violencia,exploratorio,REC84DV,D112,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Alguna vez usted pegó o maltrató físicamente a su esposo/compañero cuando no la estaba golpeando o maltratando físicamente,35.32,51.22
+csmc-x3-violencia,exploratorio,REC84DV,D112A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Con qué frecuencia lastimó físicamente a su esposo/compañero  en los últimos 12 meses,94.6,96.73
+csmc-x3-violencia,exploratorio,REC84DV,D113,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su esposo/compañero toma bebidas alcohólicas,35.32,51.22
+csmc-x3-violencia,exploratorio,REC84DV,D114,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Con qué frecuencia su esposo/compañero toma bebidas alcohólicas,47.68,61.46
+csmc-x3-violencia,exploratorio,REC84DV,D115B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: madre,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: padre,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: hija,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: hijo,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: hermana,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: hermano,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro pariente femenino,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro pariente masculino,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115J,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: ex pareja,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115K,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: novio actual,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115L,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: ex novio,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115M,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: madrastra,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115N,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: padrastro,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115O,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: suegra,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115P,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: suegro,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115Q,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otra suegra,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115R,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro suegro,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115S,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: amiga,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115T,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: amigo,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115U,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: vecino,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115V,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: profesor,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115W,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: empleador,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115X,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115XA,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: extraño,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115XB,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro familiar femenino del esposo,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115XC,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: otro familiar masculino del esposo,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D115XD,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: amigo,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XE,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: la policía,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XF,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: líder religioso,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XG,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: abogado,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XH,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: doctor,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XI,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XJ,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115XK,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D115Y,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Desde cuando tenía 15 años de edad fue maltratada  físicamente por: nadie más que cónyuge,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D116,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Persona que la maltrato físicamente con mayor frecuencia,87.87,91.36
+csmc-x3-violencia,exploratorio,REC84DV,D117A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Veces que fue golpeada por personas distintas de la pareja en los últimos 12 meses,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: actual (ùltimo) esposo/compañero,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: madre,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: padre,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: hija,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: hijo,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: hermana,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: hermano,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro pariente femenino,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro pariente masculino,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118J,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: ex-esposo/exc-ompañero,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118K,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: novio actual,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118L,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: ex novio,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118M,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: madrastra,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118N,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: padrastro,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118O,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: suegra,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118P,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: suegro,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118Q,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro suegra,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118R,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro suegro,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118S,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: amiga/conocida,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118T,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: amigo/conocido,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118U,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: vecina,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118V,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: maestra(o)/profesor(a),28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118W,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: empleador(a),28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118X,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otra persona,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118XA,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: extraño(a),28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118XB,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro familiar femenino del esposo,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118XC,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: otro familiar masculino del esposo,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D118XD,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: amiga,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XE,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: policía,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XF,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: líder religioso,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XG,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: abogado,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XH,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: doctor,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XI,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XJ,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118XK,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Alguna vez lastimado físicamente por: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D118Y,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Durante el embarazo fue maltratada físicamente por: nadie,28.75,41.82
+csmc-x3-violencia,exploratorio,REC84DV,D119A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: actual (ùltimo) esposo (compañero),71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: madre,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: padre,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119D,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: hija,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119E,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: hijo,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119F,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: hermana,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: hermano,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119H,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: familia propia,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119I,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: marido/pareja de familia,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119J,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: esposo/compañero actual/anterior,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119K,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: actual/ex novio,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119L,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: actual/ex novio solo,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119M,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: madrastra,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119N,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: padrastro,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119O,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: suegra,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119P,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: suegro,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119Q,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: otra familiar femenino del esposo,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119R,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: otra familiar masculino del esposo,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119S,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: amiga,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119T,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: amigo masculino,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119U,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: vecino,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119V,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: profesor,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119W,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: empleador,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119X,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: otra persona,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119XA,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: desconocido,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XB,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: organización de servicios sociales,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XC,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XD,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: amigo,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XE,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: policía,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XF,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: líder religioso,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XG,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: abogado,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XH,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: doctor,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119XI,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: otro pariente femenino,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119XJ,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: otro pariente masculino,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D119XK,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: CS,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D119Y,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cuando la han maltrattado pidió ayuda a: nadie,71.83,77.29
+csmc-x3-violencia,exploratorio,REC84DV,D120,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Razón principal por la que nunca buscó ayuda,79.47,84.29
+csmc-x3-violencia,exploratorio,REC84DV,D121,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Su padre alguna vez golpeó a su madre,13.9,29.07
+csmc-x3-violencia,exploratorio,REC84DV,D122A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Entrevista interrumpida por presencia del esposo/compañero,13.9,29.09
+csmc-x3-violencia,exploratorio,REC84DV,D122B,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Entrevista interrumpida por presencia de otro hombre adulto,13.9,29.09
+csmc-x3-violencia,exploratorio,REC84DV,D122C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Entrevista interrumpida por presencia de otra mujer adulta,13.9,29.09
+csmc-x3-violencia,exploratorio,REC84DV,D123,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,La primera relación sexual fue deseada o forzada,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D124,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Otra persona que no sea su esposo/compañero la forzó a tener relaciones sexuales durante los últimos 12 meses,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D125,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Cualquier otra persona la obligó a realizar actos sexuales,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D126,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Edad en la primera actividad sexual forzada,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D127,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Persona que la obligó a la primera actividad sexual,100,100
+csmc-x3-violencia,exploratorio,REC84DV,D128,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Alguna vez le dijo a alguien sobre la violencia,100,100
+csmc-nc1-presion,control-negativo,CSALUD01,QS100,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Algun profesional le ha medido la Presión Arterial,2.58,7.46
+csmc-nc1-presion,control-negativo,CSALUD01,QS101,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Donde le midieron la Presión Arterial,54.95,61.96
+csmc-nc1-presion,control-negativo,CSALUD01,QS102,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Le diagnosticaron Hipertensión Arterial o Presión Alta,2.58,7.46
+csmc-nc2-glucosa,control-negativo,CSALUD01,QS106,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Tomo medicamentos tal cual indico le indico el médico,93.66,95.57
+csmc-nc2-glucosa,control-negativo,CSALUD01,QS107,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Le midieron el azúcar o glucosa en la sangre,2.58,7.46
+csmc-nc3-papanicolaou,control-negativo,CSALUD01,QS409,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Alguna vez un médico/profesional salud le ha realizado un examen físico de mama,67.16,73.85
+csmc-nc3-papanicolaou,control-negativo,CSALUD01,QS410C,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Hace cuánto tiempo del examen de mama - cantidad,88.21,90.35
+csmc-nc3-papanicolaou,control-negativo,CSALUD01,QS410U,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Hace cuánto tiempo del examen de mama - Unidad,88.11,90.29
+csmc-c1-sexo,covariable,CSALUD01,QSSEXO,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Sexo de la persona seleccionada,2.58,7.44
+csmc-c2-edad,covariable,CSALUD01,QS23,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Años cumplidos,2.58,7.45
+csmc-c3-educacion,covariable,CSALUD01,QS25A,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Año de estudios,15.4,54.6
+csmc-c3-educacion,covariable,CSALUD01,QS25AG,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Grado o año,8.52,84.68
+csmc-c3-educacion,covariable,CSALUD01,QS25G,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Grado de estudios,87.43,95.87
+csmc-c3-educacion,covariable,CSALUD01,QS25N,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Nivel que aprobó,8.52,49.19
+csmc-c4-seguro,covariable-en-disputa,CSALUD01,QS26,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Tiene seguro de salud,3.88,45.29
+csmc-c5-lengua-etnia,covariable,CSALUD01,QS25AA,"2017,2018,2019,2020,2021,2022,2023,2024","2014,2015,2016",TRUE,¿Cuál es el idioma o lengua materna que aprendió hablar en su niñez,3.88,45.29
+csmc-c5-lengua-etnia,covariable,CSALUD01,QS25BB,"2017,2018,2019,2020,2021,2022,2023,2024","2014,2015,2016",TRUE,Por sus antepasados y de acuerdo a sus costumbres ¿Usted se siente o se considera:,3.88,45.29
+csmc-c6-area,covariable,RECH0,HV025,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Área de residencia,0,0
+csmc-c7-departamento,covariable,RECH0,HV024,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Región,0,0
+csmc-c8-riqueza,covariable,RECH23,HV270,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Índice de riqueza,3.16,9.66
+csmc-c8-riqueza,covariable,RECH23,HV271,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Factor de puntuación del índice de riqueza (5 decimales),3.16,23.35
+csmc-c9-region-natural,covariable,RECH23,SHREGION,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Región natural,0,0
+csmc-c10-altitud,covariable,RECH0,HV040,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Altitud del conglomerado en metros,0,0
+csmc-c11-modo-entrevista,covariable,CSALUD01,,"","2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024",TRUE,,,
+csmc-d1-peso-salud,diseno,CSALUD01,PESO_MAY15AÑOS,2014,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024",TRUE,"",0,0
+csmc-d1-peso-salud,diseno,CSALUD01,PESO15_AJUS,2015,"2014,2016,2017,2018,2019,2020,2021,2022,2023,2024",TRUE,"",0,0
+csmc-d1-peso-salud,diseno,CSALUD01,PESO15_AMAS,"2016,2017,2018,2019,2020,2021,2022,2023,2024","2014,2015",TRUE,Factor ponderado,0,7.98
+csmc-d2-conglomerado,diseno,CSALUD01,QHCLUSTER,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Conglomerado,0,0
+csmc-d3-estrato,diseno,RECH0,HV022,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Estrato,0,0
+csmc-d4-llave-hogar,diseno,CSALUD01,HHID,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Identificación Cuestionario del Hogar,0,0
+csmc-d4-llave-hogar,diseno,CSALUD01,QSNUMERO,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Número de la persona seleccionada,0,0
+csmc-d4-llave-hogar,diseno,CSALUD01,QSRESULT,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Codigo resultado final,0,99.72
+csmc-g1-ubigeo,geografia,RECH0,UBIGEO,"2018,2019,2020,2021,2022,2023,2024","2009,2010,2011,2012,2013,2014,2015,2016,2017",TRUE,Código de Ubicación Gegráfica,0,0
+csmc-g2-ubigeo-piezas,geografia,RECH23,SHDISTRI,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Distrito,0,0
+csmc-g2-ubigeo-piezas,geografia,RECH23,SHPROVIN,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024","",TRUE,Provincia,0,0

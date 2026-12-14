@@ -1,0 +1,343 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2009,64,RECH4,RECH4.SAV,1,HHID,HHID,Identificación de caso,character,"",""
+2009,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Índice de listado del hogar,numeric,"",""
+2009,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Seguro de salud: ESSALUD (IPSS),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Seguro de salud: militar,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Seguro de salud: integral,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Seguro de salud: compañía de seguro,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Seguro de salud: seguro privado,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Seguro de salud: no sabe,haven_labelled,0=No; 1=Sí; 8=NS,""
+2009,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Seguro de salud: no tiene,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,64,RECH4,RECH4.SAV,10,SH12,SH12,Alguno de los seguros está a su nombre?,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,64,RECH4,RECH4.SAV,11,SH13,SH13,Actividad de la última semana,haven_labelled,1=Trabajó; 2=Hizo algún trabajo por dinero; 3=No trabajo pero tiene trabajo; 4=Buscando un empleo; 5=Estudiante; 6=Trabajo del hogar; 7=Otro; 8=NS,""
+2009,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Máximo nivel de educación,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Secundaria - Bachillerato; 4=Superior,no universitario; 5=Superior, universitario; 8=NS",vals:9
+2009,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación en grados; 8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Nivel de educación año escolar actual,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Secundaria - Bachillerato; 4=Superior,no universitario; 5=Superior, universitario; 8=NS",vals:9
+2009,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Año de educación en año escolar actual,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grado de educación en año escolar actual,haven_labelled_spss,8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Nivel de educación del año escolar anterior,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Bachillerato; 4=Superior, no universitaria; 5=Superior, universitaria; 8=NS",vals:9
+2009,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Año de educación en año escolar anterior,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grado de educación en año escolar anterior,haven_labelled_spss,8=No sabe,vals:9
+2009,64,RECH4,RECH4.SAV,21,SH21,SH21,Resultado en años escolar anterior,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2010,64,RECH4,RECH4.SAV,1,HHID,HHID,Identificación de caso,character,"",""
+2010,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Índice de listado del hogar,numeric,"",""
+2010,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Seguro de salud: ESSALUD (IPSS),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Seguro de salud: militar,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Seguro de salud: integral,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Seguro de salud: compañía de seguro,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Seguro de salud: seguro privado,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Seguro de salud: no sabe,haven_labelled_spss,"0=No; 1=Sí, no sabe; 8=NS",vals:9
+2010,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Seguro de salud: no tiene,haven_labelled_spss,0=No; 1=Sí,vals:9
+2010,64,RECH4,RECH4.SAV,10,SH12,SH12,Alguno de los seguros está a su nombre?,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2010,64,RECH4,RECH4.SAV,11,SH13,SH13,Actividad de la última semana,haven_labelled_spss,1=Trabajó al menos una hora; 2=Realizó alguna tarea o cachuelo por dinero; 3=No trabajo pero tenía trabajo; 4=Trabajó con familiar; 5=Buscando un empleo; 6=Estudiante; 7=Trabajo del hogar; 96=Otro; 98=NS,vals:99
+2010,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Máximo nivel de educación,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2010,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación en grados; 8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Nivel de educación año escolar actual,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2010,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Año de educación en año escolar actual,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grado de educación en año escolar actual,haven_labelled_spss,8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Nivel de educación del año escolar anterior,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2010,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Año de educación en año escolar anterior,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grado de educación en año escolar anterior,haven_labelled_spss,8=No sabe,vals:9
+2010,64,RECH4,RECH4.SAV,21,SH21,SH21,Resultado en años escolar anterior,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2011,64,RECH4,RECH4.sav,1,HHID,HHID,Case Identification,character,"",""
+2011,64,RECH4,RECH4.sav,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2011,64,RECH4,RECH4.sav,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2011,64,RECH4,RECH4.sav,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2011,64,RECH4,RECH4.sav,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 96=Others; 98=DK,vals:99
+2011,64,RECH4,RECH4.sav,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2011,64,RECH4,RECH4.sav,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2011,64,RECH4,RECH4.sav,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2011,64,RECH4,RECH4.sav,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2011,64,RECH4,RECH4.sav,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2012,64,RECH4,RECH4.sav,1,HHID,HHID,Identificación del hogar,character,"",""
+2012,64,RECH4,RECH4.sav,2,IDXH4,IDXH4,Índice de listado del hogar,numeric,"",""
+2012,64,RECH4,RECH4.sav,3,SH11A,SH11A,Seguro de salud: ESSALUD (IPSS),haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,4,SH11B,SH11B,Seguro de salud: militar,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,5,SH11C,SH11C,Seguro de salud: integral,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,6,SH11D,SH11D,Seguro de salud: compañía de seguro,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,7,SH11E,SH11E,Seguro de salud: seguro privado,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,8,SH11Y,SH11Y,Seguro de salud: no sabe,haven_labelled_spss,"0=No; 1=Sí, no sabe; 8=NS",vals:9
+2012,64,RECH4,RECH4.sav,9,SH11Z,SH11Z,Seguro de salud: no tiene,haven_labelled_spss,0=No; 1=Sí,vals:9
+2012,64,RECH4,RECH4.sav,10,SH12,SH12,Alguno de los seguros está a su nombre?,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2012,64,RECH4,RECH4.sav,11,SH13,SH13,Actividad de la última semana,haven_labelled_spss,1=Trabajó al menos una hora; 2=Realizó alguna tarea o cachuelo por dinero; 3=No trabajo pero tenía trabajo; 4=Trabajó con familiar; 5=Buscando un empleo; 6=Estudiante; 7=Trabajo del hogar; 96=Otro; 98=NS,vals:99
+2012,64,RECH4,RECH4.sav,12,SH15N,SH15N,Máximo nivel de educación,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2012,64,RECH4,RECH4.sav,13,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación en grados; 8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,14,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,15,SH18N,SH18N,Nivel de educación año escolar actual,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2012,64,RECH4,RECH4.sav,16,SH18Y,SH18Y,Año de educación en año escolar actual,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,17,SH18G,SH18G,Grado de educación en año escolar actual,haven_labelled_spss,8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,18,SH20N,SH20N,Nivel de educación del año escolar anterior,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=NS",vals:9
+2012,64,RECH4,RECH4.sav,19,SH20Y,SH20Y,Año de educación en año escolar anterior,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,20,SH20G,SH20G,Grado de educación en año escolar anterior,haven_labelled_spss,8=No sabe,vals:9
+2012,64,RECH4,RECH4.sav,21,SH21,SH21,Resultado en años escolar anterior,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2013,64,RECH4,RECH4.SAV,1,HHID,HHID,Case Identification,character,"",""
+2013,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2013,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2013,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2013,64,RECH4,RECH4.SAV,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 96=Others; 98=DK,vals:99
+2013,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2013,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2013,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2013,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2013,64,RECH4,RECH4.SAV,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2014,64,RECH4,RECH4.SAV,1,HHID,HHID,Case Identification,character,"",""
+2014,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2014,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2014,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2014,64,RECH4,RECH4.SAV,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 96=Others; 98=DK,vals:99
+2014,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2014,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2014,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2014,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2014,64,RECH4,RECH4.SAV,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2015,64,RECH4,RECH4.SAV,1,HHID,HHID,Case Identification,character,"",""
+2015,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2015,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2015,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2015,64,RECH4,RECH4.SAV,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 96=Others; 98=DK,vals:99
+2015,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2015,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2015,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2015,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2015,64,RECH4,RECH4.SAV,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2016,64,RECH4,RECH4.SAV,1,HHID,HHID,Case Identification,character,"",""
+2016,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2016,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2016,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2016,64,RECH4,RECH4.SAV,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 8=Retired; 96=Others; 98=DK,vals:99
+2016,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2016,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2016,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2016,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2016,64,RECH4,RECH4.SAV,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2017,64,RECH4,RECH4.SAV,1,HHID,HHID,Case Identification,character,"",""
+2017,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Index to household schedule,numeric,"",""
+2017,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Health insurance: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Health insurance: military,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Health insurance: integral,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Health insurance: insurance company,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Health insurance: private insurance,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Health insurance: don't know,haven_labelled_spss,"0=No; 1=Yes, Don't Know; 8=DK",vals:9
+2017,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Health insurance: don't have,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,10,SH12,SH12,Any of the insurances on your name?,haven_labelled_spss,0=No; 1=Yes; 8=DK,vals:9
+2017,64,RECH4,RECH4.SAV,11,SH13,SH13,Last week activity,haven_labelled_spss,1=Worked 1 hour; 2=Did some tasks for money; 3=Didn't work but has a job; 4=Worked with family; 5=Sought for work; 6=Student; 7=Household work; 8=Retired; 96=Others; 98=DK,vals:99
+2017,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Highest level of education,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2017,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Years of education in level,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Grade of education in level,haven_labelled_spss,8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Level of education in current school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2017,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Year of education in current school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grade of education in current school year,haven_labelled_spss,8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Level of education in previous school year,haven_labelled_spss,"0=Preschool; 1=Primary; 2=Secondary; 3=Higher, not university; 4=Higher, university; 5=Post grade; 8=DK",vals:9
+2017,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Year of education in previous school year,haven_labelled_spss,7=Education given in grades; 8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grade of education in previous school year,haven_labelled_spss,8=Don't know,vals:9
+2017,64,RECH4,RECH4.SAV,21,SH21,SH21,Result in previous school year,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2018,64,RECH4,RECH4.SAV,1,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2018,64,RECH4,RECH4.SAV,2,IDXH4,IDXH4,Índice del listado del hogar,numeric,"",""
+2018,64,RECH4,RECH4.SAV,3,SH11A,SH11A,Seguro de salud: ESSALUD (IPSS),haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,4,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,5,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,6,SH11D,SH11D,Seguro de salud: Compañía de seguro,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,7,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,8,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,9,SH11Z,SH11Z,Seguro de salud: No tiene,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,10,SH12,SH12,Alguno de los seguros esta a su nombre?,haven_labelled_spss,0=No; 1=Si; 8=No Sabe,vals:9
+2018,64,RECH4,RECH4.SAV,11,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,1=Trabajó; 2=Hizo algún trabajo por dinero; 3=No trabajo pero tiene trabajo; 4=Trabajo con familiar; 5=Buscando un empleo; 6=Estudiante; 7=Trabajador del hogar; 8=Jubilado/Pensionista; 96=Otro; 98=No Sabe,vals:99
+2018,64,RECH4,RECH4.SAV,12,SH15N,SH15N,Máximo nivel de educación,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Posgrado; 8=No Sabe",vals:9
+2018,64,RECH4,RECH4.SAV,13,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación en grados; 8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,14,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,15,SH18N,SH18N,Nivel de educación año escolar actual,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior,no universitario; 4=Superior, universitario; 5=Postgrado; 8=No Sabe",vals:9
+2018,64,RECH4,RECH4.SAV,16,SH18Y,SH18Y,Año de educación en año escolar actual,haven_labelled_spss,7=Educación dada en grados; 8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,17,SH18G,SH18G,Grado de educación en año escolar actual,haven_labelled_spss,8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,18,SH20N,SH20N,Nivel de educación del año escolar anterior,haven_labelled_spss,"0=Inicial; 1=Primaria; 2=Secundaria; 3=Superior, no universitaria; 4=Superior, universitaria; 5=Posgrado; 8=NS",vals:9
+2018,64,RECH4,RECH4.SAV,19,SH20Y,SH20Y,Año de educación en año escolar anterior,haven_labelled_spss,7=educación dada en grados; 8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,20,SH20G,SH20G,Grado de educación en año escolar anterior,haven_labelled_spss,8=No sabe,vals:9
+2018,64,RECH4,RECH4.SAV,21,SH21,SH21,Resultado en año escolar anterior,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro; 5=Inicial,""
+2019,64,RECH4,RECH4.sav,1,ID1,ID1,Año,numeric,"",""
+2019,64,RECH4,RECH4.sav,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2019,64,RECH4,RECH4.sav,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2019,64,RECH4,RECH4.sav,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2019,64,RECH4,RECH4.sav,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2019,64,RECH4,RECH4.sav,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2019,64,RECH4,RECH4.sav,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2019,64,RECH4,RECH4.sav,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2019,64,RECH4,RECH4.sav,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2019,64,RECH4,RECH4.sav,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2019,64,RECH4,RECH4.sav,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""
+2020,1629,RECH4,RECH4.sav,1,ID1,ID1,Año,numeric,"",""
+2020,1629,RECH4,RECH4.sav,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2020,1629,RECH4,RECH4.sav,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2020,1629,RECH4,RECH4.sav,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2020,1629,RECH4,RECH4.sav,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2020,1629,RECH4,RECH4.sav,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2020,1629,RECH4,RECH4.sav,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2020,1629,RECH4,RECH4.sav,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2020,1629,RECH4,RECH4.sav,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2020,1629,RECH4,RECH4.sav,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2020,1629,RECH4,RECH4.sav,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""
+2021,1629,RECH4,RECH4.SAV,1,ID1,ID1,Año,numeric,"",""
+2021,1629,RECH4,RECH4.SAV,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2021,1629,RECH4,RECH4.SAV,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2021,1629,RECH4,RECH4.SAV,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2021,1629,RECH4,RECH4.SAV,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2021,1629,RECH4,RECH4.SAV,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2021,1629,RECH4,RECH4.SAV,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2021,1629,RECH4,RECH4.SAV,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2021,1629,RECH4,RECH4.SAV,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2021,1629,RECH4,RECH4.SAV,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2021,1629,RECH4,RECH4.SAV,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""
+2022,1629,RECH4,RECH4.sav,1,ID1,ID1,Año,numeric,"",""
+2022,1629,RECH4,RECH4.sav,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2022,1629,RECH4,RECH4.sav,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2022,1629,RECH4,RECH4.sav,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2022,1629,RECH4,RECH4.sav,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2022,1629,RECH4,RECH4.sav,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2022,1629,RECH4,RECH4.sav,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2022,1629,RECH4,RECH4.sav,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2022,1629,RECH4,RECH4.sav,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Preescolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2022,1629,RECH4,RECH4.sav,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2022,1629,RECH4,RECH4.sav,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""
+2023,1629,RECH4,RECH4_2023.sav,1,ID1,ID1,Año,numeric,"",""
+2023,1629,RECH4,RECH4_2023.sav,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2023,1629,RECH4,RECH4_2023.sav,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2023,1629,RECH4,RECH4_2023.sav,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2023,1629,RECH4,RECH4_2023.sav,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2023,1629,RECH4,RECH4_2023.sav,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2023,1629,RECH4,RECH4_2023.sav,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2023,1629,RECH4,RECH4_2023.sav,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2023,1629,RECH4,RECH4_2023.sav,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2023,1629,RECH4,RECH4_2023.sav,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2023,1629,RECH4,RECH4_2023.sav,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""
+2024,1629,RECH4,RECH4_2024.sav,1,ID1,ID1,Año,numeric,"",""
+2024,1629,RECH4,RECH4_2024.sav,2,HHID,HHID,Identificacion Cuestionario del Hogar,character,"",""
+2024,1629,RECH4,RECH4_2024.sav,3,IDXH4,IDXH4,Número de orden del listado del hogar,numeric,"",""
+2024,1629,RECH4,RECH4_2024.sav,4,SH11A,SH11A,Seguro de salud: ESSALUD/IPSS,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,5,SH11B,SH11B,Seguro de salud: Militar,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,6,SH11C,SH11C,Seguro de salud: Integral,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,7,SH11D,SH11D,Seguro de salud: Compañía de seguros,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,8,SH11E,SH11E,Seguro de salud: Seguro privado,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,9,SH11Y,SH11Y,Seguro de salud: No sabe,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,10,SH11Z,SH11Z,Seguro de salud: No tienen,haven_labelled_spss,0=No; 1=Si,vals:9
+2024,1629,RECH4,RECH4_2024.sav,11,SH12,SH12,Alguno de los seguros está a su nombre,haven_labelled_spss,0=No; 1=Si; 8=No sabe,vals:9
+2024,1629,RECH4,RECH4_2024.sav,12,SH13,SH13,Actividad de la ultima semana,haven_labelled_spss,"1=Trabajó menos de una hora; 2=Realizó alguna tarea o cachuelo; 3=No trabajó pero tenia trabajo; 4=Estuvo ayudando en la chacra, tienda o negocio de un familiar, sin pago alguno; 5=Buscó trabajo; 6=Estudiaba; 7=Realizó los queaceres del hogar; 8=Es jubilado/ pensionista; 96=Otro; 98=No sabe",vals:99
+2024,1629,RECH4,RECH4_2024.sav,13,SH15N,SH15N,Nivel de educación aprobado,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2024,1629,RECH4,RECH4_2024.sav,14,SH15Y,SH15Y,Nivel de educación en años,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,15,SH15G,SH15G,Nivel de educación en grados,haven_labelled_spss,8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,16,SH18N,SH18N,Nivel de educación que actualmente asiste o se matriculó,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2024,1629,RECH4,RECH4_2024.sav,17,SH18Y,SH18Y,Año al que actualmente asiste o se matriculó,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,18,SH18G,SH18G,Grado al que actualmente asiste o se matriculó,haven_labelled_spss,8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,19,SH20N,SH20N,Nivel educativo al que asistió el año pasado,haven_labelled_spss,"0=Inicial/ Pre-escolar; 1=Primario; 2=Secundario; 3=Superior, no universitario; 4=Superior universitario; 5=Posgrado; 8=No sabe",vals:9
+2024,1629,RECH4,RECH4_2024.sav,20,SH20Y,SH20Y,Año al que asistió el año pasado,haven_labelled_spss,7=Educación dada en grados; 8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,21,SH20G,SH20G,Grado al que asistió el año pasado,haven_labelled_spss,8=No lo sé,vals:9
+2024,1629,RECH4,RECH4_2024.sav,22,SH21,SH21,Resultado de la asistencia del año escolar pasado,haven_labelled,1=Aprobó; 2=Desaprobó; 3=Se retiró; 4=Otro,""

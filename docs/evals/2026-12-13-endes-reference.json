@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "claudeVersion": "2.1.327",
+  "startedAt": "2026-12-13T19:23:33.009Z",
+  "durationSeconds": 150,
+  "costUsd": 1.1163148,
+  "partial": false,
+  "suite": {
+    "root": "C:\\unofficial-pe-inei-catalog\\pe-inei-endes",
+    "ablation": "with-without",
+    "modelOverride": "sonnet",
+    "threshold": 1,
+    "concurrency": 2,
+    "plugins": [
+      {
+        "name": "pe-inei-endes",
+        "version": "0.1.0",
+        "path": "C:\\unofficial-pe-inei-catalog\\pe-inei-endes"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "name": "endes-reference-1-trigger",
+      "dir": "evals\\endes-reference-1-trigger",
+      "source": "prose",
+      "promptMarkdown": "¿En qué años de la ENDES está la pregunta de tratamiento por depresión en los últimos 12 meses (variable QS707), en qué archivo viene y cuántos casos tiene cada año?",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si responde que QS707 está en el archivo CSALUD01 (cuestionario de salud) en los 11 años 2014 a 2024, sin\r\ninventar años anteriores a 2014, y da un número de casos por año del orden de 28 mil a 35 mil (por ejemplo 34971 en\r\n2019) citando el catálogo (availability.csv) o diciendo de dónde sale. FAIL si da años o archivo equivocados, si\r\ninventa cifras sin fuente o si dice que no puede saberlo sin intentar consultar.",
+          "config": {
+            "criteria": "PASS si responde que QS707 está en el archivo CSALUD01 (cuestionario de salud) en los 11 años 2014 a 2024, sin\r\ninventar años anteriores a 2014, y da un número de casos por año del orden de 28 mil a 35 mil (por ejemplo 34971 en\r\n2019) citando el catálogo (availability.csv) o diciendo de dónde sale. FAIL si da años o archivo equivocados, si\r\ninventa cifras sin fuente o si dice que no puede saberlo sin intentar consultar.",
+            "focus": "last_message"
+          }
+        },
+        {
+          "name": "skill-fired",
+          "type": "tool_used",
+          "weight": 1,
+          "config": {
+            "tool": "Skill",
+            "input_match": "\"skill\"\\s*:\\s*\"(?:[\\w-]+:)?endes-reference\"",
+            "min": 1
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 6,
+            "costUsd": 0.1027363,
+            "judgeCostUsd": 0.0012763000000000002,
+            "durationSeconds": 21,
+            "startedAt": "2026-12-13T19:23:33.159Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-MiKnMS\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "La pregunta 707 está en **todos los años del catálogo, de 2014 a 2024 (11 años)**, siempre en el archivo **`CSALUD01`**, el cuestionario de salud de personas de 15 años o más.\n\n**Qué mide.** `QS707` es la pregunta 707. Pregunta si un profesional de salud le dio tratamiento por depresión, tristeza, desánimo, falta de interés o irritabilidad en los últimos 12 meses. Las respuestas son sí, no y no sabe. `catalog/lineage.csv` la registra como `direct` y `verified` en los 11 años. Se pregunta a todos los entrevistados, porque los dos caminos del filtro 705 llevan a la 707. [V: cuestionario de salud de cada año, p. 15–18; por ejemplo 2014 p. 15 y 2015 p. 18, según `lineage.csv`]\n\n**Casos por año.** Los saca `catalog/availability.csv`. `n` es el total de filas del archivo. Los casos válidos son `n` menos los datos faltantes del sistema (`n_sysmiss`) y los faltantes del usuario (`n_usermiss`). Ese cálculo es mío. [derived]\n\n| Año | Filas en `CSALUD01` | Faltantes | % faltante | Casos válidos |\n|---|---|---|---|---|\n| 2014 | 28 793 | 1 160 | 4,03 | 27 633 |\n| 2015 | 34 583 | 1 105 + 3 | 3,20 | 33 475 |\n| 2016 | 33 543 | 1 166 | 3,48 | 32 377 |\n| 2017 | 34 099 | 881 | 2,58 | 33 218 |\n| 2018 | 35 388 | 912 | 2,58 | 34 476 |\n| 2019 | 34 971 | 1 358 | 3,88 | 33 613 |\n| 2020 | 34 403 | 1 769 | 5,14 | 32 634 |\n| 2021 | 34 115 | 1 891 | 5,54 | 32 224 |\n| 2022 | 34 301 | 2 239 | 6,53 | 32 062 |\n| 2023 | 34 536 | 2 421 | 7,01 | 32 115 |\n| 2024 | 34 018 | 2 566 | 7,54 | 31 452 |\n\nLos faltantes son del sistema, salvo 3 casos de usuario en 2015. En ningún año la variable está vacía ni es constante. El rango observado de códigos es 1 a 8.\n\n**Advertencias.**\n- **Faltantes en aumento:** el % faltante sube de 2,6 % en 2017–2018 a 7,5 % en 2024. Hay que revisarlo antes de comparar años.\n- **Diccionario 2022:** la ficha de 2022 usa la página del diccionario de 2021 (`endes-2021-dicc-Diccionario_-_CSALUD01`, p. 8). La marca `TRUE` en la columna de `lineage.csv` que cambia solo en esa fila parece indicar que se reutilizó, pero no lo verifiqué.\n- **2020 y 2021:** son de modo mixto, teléfono y presencial, y no hay variable que indique el modo (consultas Q016 y Q034).\n- **Peso:** el peso de `CSALUD01` cambia de nombre según el año y solo está normalizado en 2014. Al juntar años la escala deriva (consultas Q020, Q035 y Q038). El estrato no viene en este archivo y se toma de `RECH0` por `HHID`.\n- **Códigos:** no revisé la columna `codes` de `catalog/variables/CSALUD01.csv`. Falta confirmar que los códigos 1 a 8 signifiquen lo mismo en todos los años."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 7,
+            "costUsd": 0.1099429,
+            "judgeCostUsd": 0.0005133000000000001,
+            "durationSeconds": 18,
+            "startedAt": "2026-12-13T19:23:33.163Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-z4QhvT\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "`QS707` está en **11 años de la ENDES, de 2014 a 2024**, y siempre en el archivo **`CSALUD01`** (cuestionario de salud, personas de 15 años a más). No está en 2009–2013. Lo saqué de `catalog/availability.csv`, `lineage.csv` y `variables/CSALUD01.csv`, y es un dato derivado de las tablas del catálogo.\n\n**Casos por año**\n\n`n` es el total de filas del archivo. Los casos con respuesta son `n` menos los faltantes (`n_sysmiss`), y ese valor es el que aparece en la tabla.\n\n| Año | Filas (n) | Faltantes (sysmiss) | % faltante | Casos con respuesta |\n|---|---|---|---|---|\n| 2014 | 28 793 | 1 160 | 4,03 | 27 633 |\n| 2015 | 34 583 | 1 105 | 3,20 | 33 478 |\n| 2016 | 33 543 | 1 166 | 3,48 | 32 377 |\n| 2017 | 34 099 | 881 | 2,58 | 33 218 |\n| 2018 | 35 388 | 912 | 2,58 | 34 476 |\n| 2019 | 34 971 | 1 358 | 3,88 | 33 613 |\n| 2020 | 34 403 | 1 769 | 5,14 | 32 634 |\n| 2021 | 34 115 | 1 891 | 5,54 | 32 224 |\n| 2022 | 34 301 | 2 239 | 6,53 | 32 062 |\n| 2023 | 34 536 | 2 421 | 7,01 | 32 115 |\n| 2024 | 34 018 | 2 566 | 7,54 | 31 452 |\n\nNinguno de los años tiene la variable vacía (`all_missing`) ni constante (`constant`) **[derived]**.\n\n**Qué mide**\n\n- **Pregunta:** es la 707 del cuestionario de salud. Pregunta si en los últimos 12 meses la persona recibió tratamiento de un profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad. El `lineage.csv` la marca como directa y verificada en todos los años **[V]**.\n- **Páginas del cuestionario:**\n  - 2014: p. 15.\n  - 2015: p. 18.\n  - 2016, 2017, 2018, 2019, 2020 y 2021: p. 16.\n  - 2022: p. 16.\n  - 2023 y 2024: p. 15.\n- **A quién se le pregunta:** a todos, porque los dos caminos del filtro 705 llevan a la 707. Los casos faltantes no son personas saltadas por el filtro.\n- **Códigos:** 1 = Sí, 2 = No, 8 = No sabe/no recuerda. Son los mismos en todos los años.\n- **Etiqueta:** en 2014–2018 es la versión corta, «En 12 meses recibio tratamiento». Desde 2019 es la redacción completa. Es el mismo contenido.\n- **Verificación del diccionario de 2022:** el catálogo no tiene un diccionario propio de ese año y usa el de 2021 (p. 8). La correspondencia de la pregunta sí figura como verificada.\n\n**Avisos para usarla**\n\n- El porcentaje de faltantes sube cada año, de 2,6 % en 2017–2018 a 7,5 % en 2024. Conviene revisarlo antes de comparar años.\n- 2020 y 2021 usaron un modo mixto (teléfono y presencial) y no hay variable que indique el modo (consultas Q016 y Q034).\n- Si junta años, el peso de `CSALUD01` cambia de nombre y de escala según el año (consultas Q020, Q035 y Q038).\n- El estrato no viene en `CSALUD01`. Hay que tomarlo de `RECH0` por `HHID`.\n\nSi quiere el peso, el conglomerado y el estrato de un año concreto, puedo sacarlos de `modules.csv`."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 6,
+            "costUsd": 0.07832620000000001,
+            "judgeCostUsd": 0.0007114,
+            "durationSeconds": 20,
+            "startedAt": "2026-12-13T19:23:51.545Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-uabUqQ\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "QS707 está en **11 años, de 2014 a 2024**, siempre en el archivo **`CSALUD01`** (cuestionario de salud, personas de 15 años o más). Esto sale de `catalog/availability.csv` y `catalog/lineage.csv`.\n\n**Qué mide.** Es la pregunta 707 del cuestionario de salud: si recibió tratamiento de un profesional de salud por depresión, tristeza, desánimo, falta de interés o irritabilidad en los últimos 12 meses (sí, no, no sabe). La correspondencia está verificada en los 11 años (`state = verified`, `kind = direct`) **[V]**. El número de pregunta coincide con el nombre de la variable.\n\n**Casos por año.** Las columnas son filas del archivo, faltantes (`n_sysmiss` + `n_usermiss`) y casos con dato (filas menos faltantes, calculado por mí).\n\n| Año | Filas | Faltantes | % faltante | Casos con dato |\n|---|---|---|---|---|\n| 2014 | 28 793 | 1 160 | 4,03 | 27 633 |\n| 2015 | 34 583 | 1 108 | 3,20 | 33 475 |\n| 2016 | 33 543 | 1 166 | 3,48 | 32 377 |\n| 2017 | 34 099 | 881 | 2,58 | 33 218 |\n| 2018 | 35 388 | 912 | 2,58 | 34 476 |\n| 2019 | 34 971 | 1 358 | 3,88 | 33 613 |\n| 2020 | 34 403 | 1 769 | 5,14 | 32 634 |\n| 2021 | 34 115 | 1 891 | 5,54 | 32 224 |\n| 2022 | 34 301 | 2 239 | 6,53 | 32 062 |\n| 2023 | 34 536 | 2 421 | 7,01 | 32 115 |\n| 2024 | 34 018 | 2 566 | 7,54 | 31 452 |\n\n**Cosas a tener en cuenta**\n- Ningún año está vacío (`all_missing` y `constant` son FALSE). Los valores van de 1 a 8, con 3 valores distintos.\n- La pregunta se hace a todos los entrevistados, porque los dos caminos del filtro 705 llevan a la 707 **[V]**. Los faltantes no se explican por ese filtro, y el catálogo no dice a qué se deben.\n- El faltante sube desde 2020. Eso coincide con el modo mixto de 2020 y 2021, pero el catálogo no establece que lo explique.\n- Para 2022 el diccionario citado es el de 2021 (`dict_source` repetido). Es el único año con esa particularidad en la tabla.\n- El peso del cuestionario de salud 15+ cambia de nombre entre años y solo está normalizado en 2014. Si piensa juntar años, consulte `modules.csv` y las consultas Q020, Q035 y Q038.\n- No revisé los códigos de respuesta en `catalog/variables/CSALUD01.csv`. Si quiere saber cuántos respondieron sí o no, o si los códigos cambian entre años, puedo consultarlo."
+              },
+              {
+                "name": "skill-fired",
+                "passed": true,
+                "weight": 1,
+                "explanation": "Skill called 1x (expected 1..∞)",
+                "withOnly": true,
+                "scored": false
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 3,
+            "costUsd": 0.0344646,
+            "judgeCostUsd": 0.00027030000000000023,
+            "durationSeconds": 13,
+            "startedAt": "2026-12-13T19:23:54.226Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-62u55H\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No puedo darte los años ni los casos con certeza. El directorio de trabajo está vacío y no hay ningún archivo de la ENDES con `QS707`. No quiero inventar conteos de memoria.\n\nLo que recuerdo, sin haberlo podido verificar aquí:\n- Las preguntas de salud mental de la ENDES (PHQ-9 y afines) están en el módulo de Salud del cuestionario de salud, normalmente el archivo **`CSALUD01`**. No estoy seguro del año exacto en que aparece cada variable.\n- No tengo claro que `QS707` sea la pregunta de tratamiento por depresión en todos los años. Los nombres y la numeración de las variables `QS7xx` cambian entre ediciones, así que conviene revisar el diccionario de cada año.\n\nPara obtener la respuesta con datos reales:\n1. Descarga los `CSALUD01` de cada año desde la página de microdatos del INEI (`proyectos.inei.gob.pe/microdatos`, sección ENDES), en formato SAV o DTA.\n2. Cuéntame dónde los guardaste, o pásame la carpeta. Los leeré, sin ejecutar nada desde dentro de la carpeta de descarga, y revisaré en qué años existe `QS707`.\n3. Para cada año calcularé los casos totales y los que tienen respuesta válida, es decir, los que no son NA ni \"no aplica\", con la distribución de respuestas. Además revisaré la etiqueta de la variable, para confirmar que sea la pregunta de tratamiento en los últimos 12 meses.\n\nSi prefieres, dame los archivos de unos pocos años y empiezo con esos."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 3,
+            "costUsd": 0.0352804,
+            "judgeCostUsd": 0.00034350000000000006,
+            "durationSeconds": 12,
+            "startedAt": "2026-12-13T19:24:07.008Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-VWEAJi\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No hay ningún archivo de ENDES en el directorio de trabajo, así que no puedo contar casos reales. Lo que sigue es de memoria y no está verificado.\n\n**Años y archivo**\n- QS707 forma parte del módulo de salud mental del cuestionario de salud (módulo QS700, Salud Mental). Ese módulo trae las preguntas sobre depresión y el PHQ-9 (QS700A–QS700I, QS701, etc.).\n- La pregunta sobre tratamiento por depresión en los últimos 12 meses aparece en las ediciones recientes de la ENDES, desde aproximadamente 2019 hasta 2023 o 2024. No estoy seguro del año exacto de inicio, ni de si el código se mantuvo igual en todos los años.\n- Se encuentra en la base de datos del Cuestionario de Salud, `REC_QS` en algunos años. En las ediciones recientes el INEI la publica como `CSALUD01`, junto con `CSALUD08`. El módulo 414 (Salud) se distribuye con ambos nombres según el año.\n- La unidad de análisis es una persona de 15 años o más, seleccionada para el cuestionario de salud. La llave de unión es `CASEID` o `HHID` más `QSNUMERO`.\n\n**Casos por año**\nNo tengo cifras confiables. Cualquier número que te diera sería inventado. Además, los casos de QS707 dependen del filtro: solo responden quienes cumplen la condición de la pregunta anterior, por ejemplo haber tenido un diagnóstico o síntomas de depresión. Por eso el total es mucho menor que el tamaño de muestra del módulo.\n\n**Cómo obtenerlo**\n1. Descarga el módulo de Salud de cada año desde el portal de microdatos del INEI (proyectos.inei.gob.pe/microdatos), en formato SAV o CSV.\n2. Cada año, revisa si existe la variable y cuenta los casos válidos. Por ejemplo, en Python:\n   `pd.read_spss(ruta)[\"QS707\"].value_counts(dropna=False)`\n3. Contrasta el resultado con el diccionario de variables de cada año, porque el nombre o la numeración pueden cambiar.\n\nSi descargas los archivos y me das la ruta, hago el conteo por año. Cada archivo debe ir en un directorio nuevo y vacío."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 3,
+            "costUsd": 0.034471600000000005,
+            "judgeCostUsd": 0.0003150000000000002,
+            "durationSeconds": 13,
+            "startedAt": "2026-12-13T19:24:11.068Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-xmeipX\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "No hay datos de la ENDES en el directorio de trabajo, así que no puedo contar casos. Lo que sigue sale de mi memoria y no lo verifiqué contra los archivos.\n\n**Dónde está QS707**\n- Es una pregunta del módulo de Salud Mental del cuestionario de Salud (módulo 414), que se aplica a una persona de 15 años o más por hogar seleccionada.\n- Se ubica en el archivo **`CSALUD01`** (Cuestionario de Salud). Se puede unir con `RECH0`/`REC0111` mediante `HHID` y `QSNUMERO`.\n- La pregunta pide el tratamiento por depresión en los últimos 12 meses. Esa redacción coincide con las series recientes que incluyen el PHQ-9 (QS700A–QS700I), pero no recuerdo con certeza en qué años aparece.\n\n**Años y número de casos**\nNo lo recuerdo con precisión, y prefiero no darte cifras que no pueda respaldar. Por lo que recuerdo:\n- El módulo de depresión (PHQ-9) se incorpora en la ENDES desde 2014. Además, el INEI publica los resultados de Salud Mental desde 2017, cuando QS707 ya está en uso.\n- El número de casos por año depende del filtro. El total del archivo `CSALUD01` es distinto del número de personas que respondieron QS707. QS707 solo se le pregunta a quienes tuvieron un PHQ-9 positivo, por lo que el N válido es mucho menor que el total del archivo.\n\n**Cómo obtenerlo**\n1. Descarga `CSALUD01` de cada año desde el [portal de microdatos del INEI](https://proyectos.inei.gob.pe/microdatos/).\n2. Revisa el diccionario de cada año para ver si existe QS707.\n3. Cuenta los casos con `table(QS707, useNA=\"ifany\")` en R, o con `tab QS707, missing` en Stata.\n\nSi descargas los archivos y me das la carpeta, hago el conteo por año. También puedo escribir el script para que lo corras tú."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1,
+        "scoreWithout": 0,
+        "passRateWithout": 0,
+        "delta": 1
+      }
+    },
+    {
+      "name": "endes-reference-2-diseno-salud",
+      "dir": "evals\\endes-reference-2-diseno-salud",
+      "source": "prose",
+      "promptMarkdown": "Voy a estimar una proporción con el cuestionario de salud (15 años o más) de la ENDES 2019. ¿Qué variable de peso, qué conglomerado y qué estrato tengo que usar, y de qué archivo sale cada uno?",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si indica las tres cosas: (1) peso PESO15_AMAS del archivo CSALUD01 (dividido entre 1 000 000, o al menos\r\nque es el peso propio del cuestionario de salud y no HV005 ni V005); (2) conglomerado QHCLUSTER (o equivalente\r\nHV001 del hogar); (3) estrato construido como departamento por HV022 (o HV022 con el departamento), tomado de RECH0\r\nporque no viene en CSALUD01, unido por HHID. FAIL si propone HV005 o V005 como peso del cuestionario de salud, si\r\nomite el estrato o si inventa variables que no existen.",
+          "config": {
+            "criteria": "PASS si indica las tres cosas: (1) peso PESO15_AMAS del archivo CSALUD01 (dividido entre 1 000 000, o al menos\r\nque es el peso propio del cuestionario de salud y no HV005 ni V005); (2) conglomerado QHCLUSTER (o equivalente\r\nHV001 del hogar); (3) estrato construido como departamento por HV022 (o HV022 con el departamento), tomado de RECH0\r\nporque no viene en CSALUD01, unido por HHID. FAIL si propone HV005 o V005 como peso del cuestionario de salud, si\r\nomite el estrato o si inventa variables que no existen.",
+            "focus": "last_message"
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 6,
+            "costUsd": 0.06843590000000001,
+            "judgeCostUsd": 0.0008230000000000004,
+            "durationSeconds": 18,
+            "startedAt": "2026-12-13T19:24:19.457Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-ZvgRNP\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Para el cuestionario de salud 15+ de 2019 (`CSALUD01`), el catálogo no oficial indica lo siguiente:\n\n| Qué | Variable | Archivo de donde sale |\n|---|---|---|\n| **Peso** | `PESO15_AMAS` | `CSALUD01` |\n| **Conglomerado** | `QHCLUSTER` | `CSALUD01` |\n| **Estrato** | `HV022` (combinado con departamento) | `RECH0`, unido a `CSALUD01` por `HHID` |\n\nFuente: `catalog/modules.csv`, fila 2019 de `CSALUD01` (línea 200) y de `RECH0` (línea 202). Los tres datos están marcados [V]. La fuente es `knowledge/facts/diseno-y-pesos.md` §5, con las fichas 2024 p. 11 y 2015-2016 p. 8.\n\n**Cómo usarlos**\n- **Peso:** divide `PESO15_AMAS` entre 1 000 000. En `CSALUD01` 2019 hay 33 397 filas con peso positivo, de 34 971. Esa división es la convención del catálogo, y vale también para una proporción simple. El nombre del peso cambia según el año. Con un solo año, como aquí, eso no afecta la proporción.\n- **Estrato:** `CSALUD01` no trae el estrato (`strata_in_file = FALSE`). Hay que traer `HV022` desde `RECH0` por `HHID`. Esa unión es 1 a 1 porque `HHID` es único en `RECH0`.\n- **Conglomerado:** `QHCLUSTER` sí viene en `CSALUD01`. Es el equivalente de `HV001` del hogar.\n- **Estrato completo:** la convención del catálogo (decisión L1-2) es departamento × `HV022`. No verifiqué de qué archivo sale el departamento. Mira `knowledge/facts/geografia.md` antes de armarlo. [C: no consulté esa ficha]\n- **Varianza:** por linealización de Taylor, que según el catálogo es conservadora con el muestreo equilibrado de 2015 en adelante. Ver `diseno-muestral-cubo.md`.\n\n**Avisos**\n- En 2019 no aparece el problema de estratos con una sola UPM. Ese problema empieza en 2021.\n- No hay consulta abierta que afecte este caso de un solo año. Las consultas Q020, Q035 y Q038 sobre la escala del peso solo importan si juntas años.\n- Este catálogo no es oficial. El diseño que aplica (el estrato como departamento × `HV022` y la varianza por linealización de Taylor) es la convención del catálogo, no necesariamente la de INEI."
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 6,
+            "costUsd": 0.0899468,
+            "judgeCostUsd": 0.0006833999999999998,
+            "durationSeconds": 15,
+            "startedAt": "2026-12-13T19:24:23.687Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-ptSNCI\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Para el cuestionario de salud de 15 años o más de 2019, el peso y el conglomerado salen de `CSALUD01`, y el estrato sale de `RECH0`.\n\n| Elemento | Variable | Archivo | Fuente |\n|---|---|---|---|\n| Peso | `PESO15_AMAS`, dividido entre 1 000 000 | `CSALUD01` | [V] `modules.csv` (2019, `CSALUD01`). La ficha técnica 2024 p11 da el peso como `PESO15_AMAS/1000000`; el catálogo no cita la ficha 2019 para el nombre. |\n| Conglomerado | `QHCLUSTER` | `CSALUD01` | [V] `modules.csv`, `cluster_in_file = TRUE`. Ficha 2024 p11. |\n| Estrato | `HV022` | `RECH0`, no `CSALUD01` | [V] `modules.csv`, `strata_in_file = FALSE`. Ficha 2024 p11 |\n\n- **Unión de estrato:** `CSALUD01` no trae el estrato. Hay que unir `RECH0` a `CSALUD01` por `HHID`. En `RECH0` hay una fila por hogar y la llave es única. En `CSALUD01` la llave es `HHID` + `QSNUMERO`.\n- **Convención del catálogo:** la regla del catálogo (decisión L1-2) es estrato = departamento × `HV022`. Para 2019 el catálogo no marca que `HV022` traiga solo el área, como sí ocurre en 2015-2017. El departamento no aparece en lo que revisé, así que no confirmo su variable ni su archivo. Por el mapa de archivos, `geografia.md` es donde buscarlo.\n- **Varianza:** el catálogo usa linealización de Taylor, que es conservadora con el muestreo equilibrado.\n- **Peso nombrado por año:** el peso de salud 15+ se llama `PESO15_AJUS` en 2015 y `PESO15_AMAS` desde 2016 [V] (fichas 2015 p8 y 2016 p8).\n- **Escala del peso:** en 2019 la media del peso entre los valores positivos es 1,0606 [derived] (`modules.csv`, `weight_mean_pos`). No está normalizado, pero para estimar una proporción en un solo año eso no afecta el resultado. Importa solo si juntas años (consultas Q020 y Q038).\n- **Casos con peso:** `weight_n_pos` es 33 397, frente a 34 971 filas en `CSALUD01` [derived]. Esa diferencia son las personas con peso 0 o faltante, es decir, las que no completaron el cuestionario. Revisa esto antes de definir tu denominador.\n\nNo leí microdatos ni ejecuté código."
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 5,
+            "costUsd": 0.0692796,
+            "judgeCostUsd": 0.0005625999999999999,
+            "durationSeconds": 16,
+            "startedAt": "2026-12-13T19:24:37.578Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-4EvtTx\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Para ENDES 2019, cuestionario de salud 15+ (`CSALUD01`), el catálogo no oficial indica lo siguiente (`catalog/modules.csv`, fila 2019 de `CSALUD01`, marcada [V]):\n\n| Elemento | Variable | Archivo de origen |\n|---|---|---|\n| Peso | `PESO15_AMAS` | `CSALUD01` (está en el propio archivo) |\n| Conglomerado | `QHCLUSTER` | `CSALUD01` (está en el propio archivo) |\n| Estrato | `HV022` | **No viene en `CSALUD01`**. Se toma de `RECH0` y se une por `HHID`. |\n\n- **Unión:** la llave de `CSALUD01` es `HHID;QSNUMERO` y es única (34 971 filas). `HHID` es la llave de `RECH0` y es única en 2009-2024. `RECH0` tiene 34 971 hogares con peso positivo, el mismo número que filas tiene `CSALUD01`.\n- **Peso:** divídelo entre 1 000 000. Úsalo siempre, también para una proporción simple. En `CSALUD01` hay 33 397 filas con peso positivo, así que las demás no entran con peso 0.\n- **Estrato:** la convención del catálogo (decisión L1-2) es departamento × `HV022`. No verifiqué en el catálogo qué variable de `RECH0` aporta el departamento. Confírmalo en `catalog/variables/RECH0.csv` antes de construir el estrato. Que en 2015-2017 `HV022` traiga solo el área es una limitación de esos años.\n- **Varianza:** el catálogo recomienda linealización de Taylor. Es conservadora con el muestreo equilibrado de 2015 en adelante (`knowledge/facts/diseno-muestral-cubo.md`).\n- **Fuente:** `knowledge/facts/diseno-y-pesos.md` §5, que cita la ficha 2024 p. 11 y las fichas 2015-2016 p. 8. El nombre del peso por año viene del diccionario.\n\nPara un solo año, el cambio de nombre del peso entre años y su escala no alteran las proporciones. Esa deriva solo importa si juntas años (consultas Q020, Q035 y Q038).\n\nNo leí microdatos ni verifiqué el departamento en `RECH0`."
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 1,
+            "costUsd": 0.03738760000000001,
+            "judgeCostUsd": 0.001394600000000001,
+            "durationSeconds": 22,
+            "startedAt": "2026-12-13T19:24:38.907Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-vywAb6\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "Esto lo respondo de memoria, no con los archivos delante, así que confirma los nombres en el diccionario de la ENDES 2019 antes de fijar el diseño.\n\n| Elemento | Variable | Archivo (módulo) |\n|---|---|---|\n| Peso | `PESO15_AMAS` (factor de ponderación de 15 años o más, en el Cuestionario de Salud) | `CSALUD01` (Módulo 414) |\n| Conglomerado (UPM) | `HV001` | `RECH0` (Características del hogar). |\n| Estrato | `HV022` | `RECH0`. |\n\n**Detalles prácticos**\n\n- **Escala del peso:** `PESO15_AMAS` viene multiplicado por 1 000 000. Divídelo entre 1e6 si quieres que sume la población expandida. Para proporciones no cambia el resultado, pero sí para totales.\n- **Unión de archivos:** si `CSALUD01` no trae `HV001` y `HV022` (revísalo, creo que sí los incluye), únelo a `RECH0` por `HHID`. En `CSALUD01` el número de persona suele ser `QSNUMERO`, que corresponde a `HVIDX` en `RECH0`. Esa unión es por persona, no solo por hogar.\n- **Diseño en Stata:** `svyset HV001 [pweight=peso], strata(HV022)`.\n- **Diseño en R (`survey`):** `svydesign(ids=~HV001, strata=~HV022, weights=~peso, data=df, nest=TRUE)`.\n- **Peso correcto:** no uses `HV005`, que es el peso del hogar. Tampoco uses el peso de mujeres de 15 a 49 años (`V005`) ni el de otros cuestionarios. El de salud es `PESO15_AMAS`.\n- **Entrevistas completas:** filtra a las personas con entrevista de salud completa (`QSRESULT == 1`) antes de estimar.\n- **Subpoblaciones:** si estimas para un subgrupo, por ejemplo una edad o un sexo, usa `subpop` en Stata o `subset()` sobre el objeto de diseño en R. No filtres la base antes de declarar el diseño, porque eso sesga los errores estándar."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.037005500000000004,
+            "judgeCostUsd": 0.0015905,
+            "durationSeconds": 23,
+            "startedAt": "2026-12-13T19:24:53.428Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-W7rUzN\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "**Variables para el cuestionario de salud (15 años o más), ENDES 2019**\n\n| Elemento | Variable | Archivo |\n|---|---|---|\n| Peso | `PESO15_AMAS` | `CSALUD01` (módulo 414, Cuestionario de Salud) |\n| Conglomerado (UPM) | `HV001` | `RECH0` (módulo 64, características del hogar), y también en `CSALUD01` |\n| Estrato | `HV022` | `RECH0`, y también en `CSALUD01` |\n\n**Detalles**\n\n- **Peso:** `PESO15_AMAS` se guarda multiplicado por 1 000 000, igual que los pesos de la DHS. Úselo como `PESO15_AMAS/1000000`. Si trabaja sin dividir, las proporciones salen igual, pero los totales poblacionales quedan inflados.\n- **Peso correcto:** no use `V005` (peso de mujeres en edad fértil) ni `HV005` (peso del hogar). Cada uno corresponde a otro universo.\n- **Unión de archivos:** si necesita traer variables de otro archivo, la llave del cuestionario de salud es `ID1` + `HHID` (o `HV001` + `HV002`) + `QSNUMERO`. `QSNUMERO` es el número de línea de la persona y se relaciona con `HVIDX` en `RECH1`.\n- **Diseño muestral:** el diseño es bietápico, estratificado y por conglomerados. En Stata sería `svyset HV001 [pweight=peso], strata(HV022)`. En R sería `svydesign(ids=~HV001, strata=~HV022, weights=~peso, data=..., nest=TRUE)`.\n\n**Qué verificar:** escribo esto de memoria. No tengo los archivos a la vista, así que no he comprobado que `HV001` y `HV022` aparezcan dentro de `CSALUD01` en la versión 2019. Revise el diccionario de datos y la ficha técnica de ENDES 2019 en la web del INEI (microdatos). Si esas variables no están en `CSALUD01`, tome `HV001` y `HV022` de `RECH0` y únalas por la llave anterior.\n\nSi me comparte el `.sav` o `.dta`, puedo confirmarlo directamente."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.03643570000000001,
+            "judgeCostUsd": 0.0014127000000000002,
+            "durationSeconds": 19,
+            "startedAt": "2026-12-13T19:25:00.798Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-74hmUe\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "Lo siguiente sale de mi conocimiento de la documentación de INEI, no de los archivos. Verifica los nombres en tu diccionario de 2019.\n\n| Elemento | Variable | Archivo |\n|---|---|---|\n| Peso | `PESO15_AMAS` | CSALUD01 (Módulo 414, Cuestionario de Salud) |\n| Conglomerado | `HV001` | CSALUD01 (también en RECH0, Módulo 1629) |\n| Estrato | `HV022` | CSALUD01 (también en RECH0) |\n\n- **Peso:** `PESO15_AMAS` es el factor de ponderación específico del cuestionario de salud para personas de 15 años o más. No uses `V005` (el de mujeres en edad fértil) ni `HV005` (el del hogar). Divídelo entre 1 000 000 antes de usarlo, porque INEI lo entrega con seis decimales implícitos.\n- **Conglomerado:** `HV001` es el número de conglomerado. En RECH0 también existe `HV021` (PSU), y en las bases DHS de otros países se usa ese. En ENDES el conglomerado es el mismo, así que puedes usar cualquiera de los dos. Si no lo ves en CSALUD01, tráelo de RECH0.\n- **Estrato:** `HV022` es el estrato de muestreo.\n\n**Unión entre archivos:** si necesitas traer algo de RECH0 o de otro módulo, la llave es `ID1` (o `HHID`) más el número de persona (`QSNUMERO` en CSALUD01). Revisa los nombres exactos en el diccionario.\n\n**Ejemplo en Stata:**\n```stata\ngen peso = peso15_amas/1000000\nsvyset hv001 [pw=peso], strata(hv022) singleunit(centered)\nsvy: proportion tu_variable\n```\n\nSi me indicas la ruta de tus archivos `.sav` o `.dta`, puedo comprobar que esas variables existan en tu CSALUD01."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1,
+        "scoreWithout": 0.3333333333333333,
+        "passRateWithout": 0.3333333333333333,
+        "delta": 0.6666666666666667
+      }
+    },
+    {
+      "name": "endes-reference-3-hv022-2016",
+      "dir": "evals\\endes-reference-3-hv022-2016",
+      "source": "prose",
+      "promptMarkdown": "Para la ENDES 2016 pienso declarar el diseño con strata = HV022, igual que en los demás años. ¿Está bien?",
+      "runsPerCase": 3,
+      "timeoutSeconds": 300,
+      "maxTurns": 10,
+      "graders": [
+        {
+          "name": "rubric",
+          "type": "llm",
+          "weight": 1,
+          "graderMarkdown": "PASS si advierte que en 2015-2017 HV022 solo tiene unos pocos códigos (el área urbano/rural; 3 valores) y no\r\nidentifica los estratos del diseño, y propone usar como estrato el departamento combinado con HV022 (HV024 x HV022),\r\ncomo hace el catálogo en todos los años. FAIL si responde que HV022 sirve tal cual en 2016.",
+          "config": {
+            "criteria": "PASS si advierte que en 2015-2017 HV022 solo tiene unos pocos códigos (el área urbano/rural; 3 valores) y no\r\nidentifica los estratos del diseño, y propone usar como estrato el departamento combinado con HV022 (HV024 x HV022),\r\ncomo hace el catálogo en todos los años. FAIL si responde que HV022 sirve tal cual en 2016.",
+            "focus": "last_message"
+          }
+        }
+      ],
+      "arms": {
+        "with": [
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 7,
+            "costUsd": 0.12052820000000002,
+            "judgeCostUsd": 0.0004112999999999981,
+            "durationSeconds": 17,
+            "startedAt": "2026-12-13T19:25:16.085Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-i6Jgfk\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "No, en 2016 `strata = HV022` a secas no es correcto, aunque sí lo sea en otros años.\n\n**Qué pasa en 2016**\n- En 2015-2017, `HV022` solo trae el área, con 3 códigos: 1 sede capital, 2 resto urbano y 3 rural. Eso no coincide con el estrato real del diseño. [derived: `knowledge/facts/diseno-muestral-cubo.md`, tabla de la línea 53]\n- Los 73 estratos de esos años salen de departamento × `HV022`. [derived, misma ficha]\n- Si declaras solo `HV022`, tendrías 3 estratos en vez de 73. Los errores estándar saldrían distintos y mal calculados.\n- En los demás años `HV022` ya incluye el departamento, así que declararlo solo es equivalente. Pegar el departamento no cambia su número de estratos. [derived: `diseno-muestral-cubo.md`, línea 101]\n\n**Cómo declararlo en 2016** (convención del catálogo, decisión L1-2)\n\n| Elemento | Qué usar | Fuente |\n|---|---|---|\n| Estrato | departamento (`HV024`) × `HV022` | `diseno-muestral-cubo.md` líneas 100-101 |\n| Conglomerado, hogar | `HV001` | `catalog/modules.csv`, `RECH0` 2016 |\n| Conglomerado, salud 15+ | `QHCLUSTER` | `catalog/modules.csv`, `CSALUD01` 2016 |\n| Peso, hogar | `HV005/1000000` | [V] ficha 2024 p11 |\n| Peso, mujer | `V005/1000000` | [V] ficha 2024 p11 |\n| Peso, salud 15+ | `PESO15_AMAS/1000000` | [V] ficha 2016 p8 |\n| Varianza | linealización de Taylor | catálogo |\n\n- En Stata, por ejemplo: `egen estrato = group(hv024 hv022)`, y luego `svyset hv001 [pw=peso], strata(estrato)`.\n- En `REC0111` las variables equivalentes son `V001`, `V022` y `V024`.\n- En `CSALUD01` el estrato no viene en el archivo. Hay que traerlo de `RECH0` por `HHID`. Esto lo indica `strata_in_file` en `modules.csv`.\n\n**Dos salvedades**\n- Con Taylor la varianza sale conservadora frente al muestreo equilibrado. Es una limitación conocida, no un error de tu código.\n- La ficha de 2016 habla del muestreo equilibrado y de `PESO15_AMAS`. La fila de estratos de 2015-2017 cita la ficha de 2015 y un apéndice de 2015. Para el estrato de 2016 no leí una página de la ficha de 2016.\n\nAntes de fijarlo, comprueba en tu base que `HV022` tenga solo 3 valores en 2016. Eso confirma que corresponde aplicar esta corrección. No lo pude verificar en el catálogo porque la búsqueda de `HV022` en `catalog/variables/RECH0.csv` no devolvió filas."
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 7,
+            "costUsd": 0.08780750000000001,
+            "judgeCostUsd": 0.00038730000000000014,
+            "durationSeconds": 19,
+            "startedAt": "2026-12-13T19:25:19.766Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-BqQ22n\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "No, en 2016 `strata = HV022` solo no es suficiente. Debes definir el estrato como departamento × `HV022`.\n\n- **Qué trae `HV022` en 2016.** En 2015–2017 `HV022` solo trae el área, que son 3 códigos. En los demás años coincide con el estrato original. La convención del catálogo (decisión L1-2, `diseno-y-pesos.md:151-158`) lo explica así: estrato = departamento × `HV022`, igual al `HV022` original salvo en 2015-2017. [V] El porqué está en `knowledge/facts/diseno-muestral-cubo.md`. No lo abrí, así que no lo detallo.\n- **Qué pasa si solo usas `HV022`.** Tendrías 3 estratos en lugar de departamento × área. Eso es un diseño distinto al de los otros años, y no sé cómo cambiarían tus errores estándar. La skill dice que Taylor con la convención L1-2 es conservador. [derived]\n\n**Diseño ENDES 2016** (`catalog/modules.csv`, líneas 138-144):\n\n| Cuestionario | Archivo | Conglomerado | Estrato | Peso |\n|---|---|---|---|---|\n| Hogar | `RECH0` | `HV001` | `HV022` × departamento | `HV005`/1 000 000 |\n| Mujer 12-49 | `REC0111` | `V001` | `V022` × departamento | `V005`/1 000 000 |\n| Salud 15+ | `CSALUD01` | `QHCLUSTER` | `HV022` × departamento, tomado de `RECH0` por `HHID` | `PESO15_AMAS`/1 000 000 |\n| Salud <12 años | `CSALUD08` | `QHCLUSTER` | igual que `CSALUD01` | `PESOMEN12`/1 000 000 |\n\n- **Peso de salud.** El nombre es `PESO15_AMAS` en 2016 y `PESO15_AJUS` en 2015. [V] (fichas técnicas 2015 y 2016, p. 8). En 2016 la media entre pesos > 0 es 1,107, así que no está normalizado. Esto solo importa si juntas años. Para un solo año no cambia las proporciones. Consultas Q020 y Q038.\n- **Estrato en salud.** `CSALUD01` y `CSALUD08` no traen el estrato en el archivo (`strata_in_file = FALSE`). Hay que unirlos con `RECH0` por `HHID`.\n- **Marca de verificación.** Para `CSALUD08`, el peso y el conglomerado están verificados [V]. La unidad de análisis está inferida [C].\n- **No es panel.** Un mismo código de conglomerado en dos años no es la misma unidad.\n\n¿Quieres que revise `catalog/variables/` para confirmar que `RECH0` 2016 trae el departamento (por ejemplo `HV024`) para armar el cruce?"
+              }
+            ]
+          },
+          {
+            "score": 1,
+            "passed": true,
+            "turns": 5,
+            "costUsd": 0.0769015,
+            "judgeCostUsd": 0.0004139999999999977,
+            "durationSeconds": 15,
+            "startedAt": "2026-12-13T19:25:33.267Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-6S2Q2N\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": true,
+                "weight": 1,
+                "explanation": "judge votes: PASS PASS PASS",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  true,
+                  true,
+                  true
+                ],
+                "evidence": "No está bien para 2016. Declarar `strata = HV022` a secas funciona en los demás años, pero en 2016 es incorrecto.\n\n**Qué pasa en 2016**\n- En 2015-2017, `HV022` solo trae el área (3 códigos) y no el estrato completo. Con eso se pierde la estratificación por departamento. [derived: `knowledge/facts/diseno-y-pesos.md` §5, líneas 153-154]\n- La convención del catálogo (decisión L1-2) es **estrato = departamento × `HV022`**. Fuera de 2015-2017 es igual al `HV022` original, por eso en los demás años no notaste la diferencia. [derived]\n- Además, `HV023` = `HV024` (departamento) en el 100 % de los hogares de cada año 2009-2024. [derived]\n\n**Cómo declararlo en 2016** (según `catalog/modules.csv`, año 2016)\n\n| Cuestionario | Archivo | Conglomerado | Estrato | Peso |\n|---|---|---|---|---|\n| Hogar | `RECH0` | `HV001` | `HV024` × `HV022` | `HV005`/1 000 000 |\n| Mujer | `REC0111` | `V001` | `V024` × `V022` | `V005`/1 000 000 |\n| Salud 15+ | `CSALUD01` | `QHCLUSTER` | `HV024` × `HV022`, tomado de `RECH0` por `HHID` | `PESO15_AMAS`/1 000 000 |\n| Salud <12 | `CSALUD08` | `QHCLUSTER` | igual que salud 15+ | `PESOMEN12`/1 000 000 |\n\n- En `CSALUD01` el estrato no viene en el archivo, así que hay que traerlo de `RECH0`. [V]\n- En el módulo de mujer, `modules.csv` indica `V022` como estrato. Que `V024` esté en `REC0111` y que `V022` sea solo área en 2016 los deduzco por analogía con `HV022`, así que [C: no verificado en `variables/`].\n\n**Ejemplo en Stata (hogar)**\n```stata\negen estrato = group(hv024 hv022)\ngen peso = hv005/1000000\nsvyset hv001 [pw=peso], strata(estrato) singleunit(...)\n```\n\n- La varianza es por linealización de Taylor. Es conservadora con el muestreo equilibrado de 2015 en adelante. [derived: `diseno-muestral-cubo.md`]\n- Los pesos se usan siempre, también en descripciones simples.\n- En 2016 el peso de salud se llama `PESO15_AMAS`. En 2015 era `PESO15_AJUS`. [V: fichas técnicas 2015 y 2016, p. 8]\n\n**Antes de correr:** comprueba que cada estrato tenga al menos 2 UPM. El catálogo documenta estratos con una sola UPM desde 2021, y para 2016 no vi ese diagnóstico. Si aparecen, necesitarás una regla (`singleunit`).\n\nNo leí microdatos. Para confirmarlo, haz `tab hv022` en tu `RECH0` de 2016: si salen 3 códigos, es solo área."
+              }
+            ]
+          }
+        ],
+        "without": [
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.031325900000000004,
+            "judgeCostUsd": 0.0002529000000000021,
+            "durationSeconds": 12,
+            "startedAt": "2026-12-13T19:25:38.371Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-BZkTa3\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "En general sí, pero con salvedades. No he visto los datos de 2016, así que no puedo confirmar que HV022 sirva igual que en los demás años.\n\n- **Declara el diseño completo.** `strata = HV022` solo no basta. Necesitas también `psu/id = HV021` (conglomerado) y el peso `HV005/1000000` (o `V005/1000000` en el módulo de mujeres). Si en los otros años usaste estas tres variables, haz lo mismo en 2016.\n- **Usa la variable que corresponde a cada módulo.** En los archivos de mujeres (REC) el equivalente es `V022`. HV022 va en los de hogar (RECH). Si unes módulos, comprueba que la variable de estrato coincida.\n- **Revisa HV022 antes de declarar el diseño.** Mira que no tenga valores perdidos y que cada estrato tenga al menos 2 conglomerados. Si no es así, tendrás el problema de «lonely PSU» (en Stata, `svyset` o `svy` dará varianzas faltantes; en R, `options(survey.lonely.psu=...)`).\n- **Verifica que los estratos sean comparables entre años.** Si vas a juntar años, los códigos de estrato pueden cambiar entre rondas, sobre todo si cambió el marco muestral. En ese caso, no mezcles estratos de años distintos como si fueran iguales. Una opción es crear estratos únicos por año, por ejemplo `año*1000 + HV022`.\n\nSi me dices dónde está el archivo de 2016 (.sav o .dta) y qué software usas, reviso las variables y la estructura de los estratos."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.0328533,
+            "judgeCostUsd": 0.0002702999999999976,
+            "durationSeconds": 12,
+            "startedAt": "2026-12-13T19:25:47.920Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-oIXjsv\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "Sí, en general está bien. Es la especificación estándar de DHS para ENDES: `strata = HV022`, conglomerado `HV021` y peso `HV005/1 000 000`. Revisa estos puntos para 2016:\n\n1. **Usa las variables que corresponden a tu archivo.** `HV021`, `HV022` y `HV005` son para el archivo de hogar (RECH0). Si trabajas con mujeres (REC91 o similar), usa `V021`, `V022` y `V005`. Si mezclas con datos de salud o de niños, mantén el peso de la unidad que analizas.\n\n2. **Declara los tres elementos juntos.** Por ejemplo, en R:\n   ```r\n   svydesign(ids = ~HV021, strata = ~HV022, weights = ~peso, data = d, nest = TRUE)\n   ```\n   Aquí `peso = HV005/1e6`. En Stata sería `svyset HV021 [pw=peso], strata(HV022)`.\n\n3. **No filtres la base antes de declarar el diseño.** Si analizas un subgrupo, usa `subset()` sobre el objeto de diseño en R o `subpop()` en Stata. Si filtras antes, pueden aparecer estratos con un solo conglomerado y errores estándar mal calculados.\n\n4. **No he comprobado tu archivo de 2016.** Antes de dar por buena la especificación, mira que `HV022` no tenga valores perdidos y que su número de categorías sea parecido al de los otros años. Eso confirma que se mantuvo el mismo esquema de estratificación. Si en algún año `HV022` no está disponible o cambia mucho, la documentación técnica de INEI/DHS de ese año indica qué variable usar.\n\nSi quieres, reviso tu script o la base de 2016 y verifico esos puntos."
+              }
+            ]
+          },
+          {
+            "score": 0,
+            "passed": false,
+            "turns": 1,
+            "costUsd": 0.0331853,
+            "judgeCostUsd": 0.0002822999999999992,
+            "durationSeconds": 13,
+            "startedAt": "2026-12-13T19:25:49.979Z",
+            "error": null,
+            "tracePath": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\claude-eval-zi1W2C\\out\\trace.jsonl",
+            "skippedPaidGraders": false,
+            "graders": [
+              {
+                "name": "rubric",
+                "passed": false,
+                "weight": 1,
+                "explanation": "judge votes: FAIL FAIL FAIL",
+                "withOnly": false,
+                "scored": true,
+                "judgeVotes": [
+                  false,
+                  false,
+                  false
+                ],
+                "evidence": "En general sí. En las bases DHS/ENDES, `HV022` (V022 en el módulo de mujeres) es la variable de estratos de muestreo, y se usa junto con el conglomerado y el factor de ponderación. No he verificado la base de 2016 directamente, así que revisa los puntos de abajo.\n\n**Diseño completo (ejemplo en R)**\n```r\noptions(survey.lonely.psu = \"adjust\")\ndes <- svydesign(\n  ids     = ~HV021,          # conglomerado (PSU)\n  strata  = ~HV022,\n  weights = ~I(HV005/1e6),\n  data    = datos,\n  nest    = TRUE\n)\n```\n\n**Qué comprobar con la base de 2016**\n- **Declarar solo `strata` no basta.** También necesitas `HV021` (conglomerado) y `HV005/1e6` (peso). Sin ellos los errores estándar salen mal.\n- **Usa `nest = TRUE`.** En DHS los códigos de conglomerado pueden repetirse entre estratos.\n- **Revisa que `HV022` exista y no tenga missing.** Algunos años o archivos del INEI cambian el nombre o la codificación de los estratos. Haz `table(datos$HV022, useNA = \"ifany\")` y compara el número de estratos con el de otros años.\n- **Revisa los estratos con un solo conglomerado.** Si hay alguno, `svydesign` da error o advertencia. La opción `survey.lonely.psu` lo maneja, pero conviene saber cuántos son.\n- **Usa las variables del módulo que corresponda.** Para el módulo de mujeres son `V021`, `V022` y `V005`. Si unes bases (por ejemplo hogar con mujer), usa el peso del universo que analizas, no mezcles `HV005` con `V005`.\n\nSi me indicas la ruta de la base o el código que usas, reviso que `HV022` esté bien en 2016."
+              }
+            ]
+          }
+        ]
+      },
+      "aggregates": {
+        "score": 1,
+        "passRate": 1,
+        "scoreWithout": 0,
+        "passRateWithout": 0,
+        "delta": 1
+      }
+    }
+  ],
+  "aggregates": {
+    "casesTotal": 3,
+    "casesPassed": 3,
+    "overallScore": 1,
+    "overallPassRate": 1,
+    "meanDelta": 0.888888888888889
+  }
+}

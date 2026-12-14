@@ -1,0 +1,855 @@
+generated_by: scripts/catalog_surveys.R
+facts_file: catalog/surveys_facts.yaml
+common_facts:
+- field: trabajo_de_campo
+  value: hasta 2017 de marzo a diciembre; 2018 de febrero a diciembre; desde 2019
+    de enero a diciembre
+  mark: '[V]'
+  source: endes-2024-FICHA_TECNICA-ENDES_2024
+  page: '3'
+- field: unidad_primaria_de_muestreo
+  value: conglomerado (urbano) o Área de Empadronamiento Rural (rural); unidad secundaria
+    = vivienda particular
+  mark: '[V]'
+  source: endes-2024-FICHA_TECNICA-ENDES_2024
+  page: '3'
+surveys:
+  '2009':
+    survey_code: '238'
+    derived:
+      n_modules: 7
+      n_files: 17
+      n_variables: 1721
+      hogares_RECH0: 27709
+      conglomerados_distintos_HV001_RECH0: 1132
+      mujeres_REC0111: 24606
+      personas15mas_CSALUD01: ~
+      peso_salud_15mas:
+        variable: ~
+        'n': ~
+        n_pos: ~
+        suma_div1e6: ~
+        media_pos_div1e6: ~
+      peso_hogar:
+        variable: HV005
+        'n': 27709
+        n_pos: 26834
+        suma_div1e6: 26834.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 24606
+        n_pos: 24212
+        suma_div1e6: 24212.519
+        media_pos_div1e6: 1.000021
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts: []
+    facts_status: '[C: sin ficha técnica en manifests/sources.yaml]'
+  '2010':
+    survey_code: '260'
+    derived:
+      n_modules: 7
+      n_files: 19
+      n_variables: 1900
+      hogares_RECH0: 27756
+      conglomerados_distintos_HV001_RECH0: 1132
+      mujeres_REC0111: 23412
+      personas15mas_CSALUD01: ~
+      peso_salud_15mas:
+        variable: ~
+        'n': ~
+        n_pos: ~
+        suma_div1e6: ~
+        media_pos_div1e6: ~
+      peso_hogar:
+        variable: HV005
+        'n': 27756
+        n_pos: 26605
+        suma_div1e6: 26604.484
+        media_pos_div1e6: 0.999981
+      peso_mujer:
+        variable: V005
+        'n': 23412
+        n_pos: 22947
+        suma_div1e6: 22945.925
+        media_pos_div1e6: 0.999953
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts: []
+    facts_status: '[C: sin ficha técnica en manifests/sources.yaml]'
+  '2011':
+    survey_code: '290'
+    derived:
+      n_modules: 7
+      n_files: 20
+      n_variables: 1817
+      hogares_RECH0: 27709
+      conglomerados_distintos_HV001_RECH0: 1132
+      mujeres_REC0111: 22517
+      personas15mas_CSALUD01: ~
+      peso_salud_15mas:
+        variable: ~
+        'n': ~
+        n_pos: ~
+        suma_div1e6: ~
+        media_pos_div1e6: ~
+      peso_hogar:
+        variable: HV005
+        'n': 27709
+        n_pos: 26528
+        suma_div1e6: 26528.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 22517
+        n_pos: 22517
+        suma_div1e6: 22517.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts: []
+    facts_status: '[C: sin ficha técnica en manifests/sources.yaml]'
+  '2012':
+    survey_code: '323'
+    derived:
+      n_modules: 7
+      n_files: 20
+      n_variables: 1818
+      hogares_RECH0: 28376
+      conglomerados_distintos_HV001_RECH0: 1426
+      mujeres_REC0111: 24552
+      personas15mas_CSALUD01: ~
+      peso_salud_15mas:
+        variable: ~
+        'n': ~
+        n_pos: ~
+        suma_div1e6: ~
+        media_pos_div1e6: ~
+      peso_hogar:
+        variable: HV005
+        'n': 28376
+        n_pos: 27218
+        suma_div1e6: 27217.993
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 24552
+        n_pos: 23888
+        suma_div1e6: 23887.994
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: diseno
+      value: submuestra de una Muestra Maestra 2012-2014; probabilística, de áreas,
+        estratificada, bietápica e independiente por departamento
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: '2'
+    - field: marco
+      value: '1.ª etapa: Censos 2007; 2.ª etapa: actualización cartográfica y registro
+        de viviendas previo a la entrevista'
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: '2'
+    - field: poblacion_objetivo
+      value: hogares y miembros (incluye visitas que pernoctaron), mujeres 15-49,
+        menores de 5 y personas de 40+
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: '1'
+    - field: dominios
+      value: 'semestral: nacional, urbano/rural, Costa/Sierra/Selva; anual: además
+        Lima Metropolitana y los 24 departamentos'
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: '5'
+    - field: muestra_viviendas_programadas
+      value: 27889
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: 2-3
+    - field: muestra_conglomerados
+      value: '1426 (incluye 713 de panel); muestra maestra 2012-2014: 2852'
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: 2-3
+    - field: panel
+      value: cuatro submuestras semestrales, una de ellas panel del año siguiente;
+        713 conglomerados de panel; la ficha no dice que HV001 se conserve
+      mark: '[V]'
+      source: endes-2012-Ficha_tecnica
+      page: 1, 2, 4
+    facts_status: curado con fuente y página
+  '2013':
+    survey_code: '407'
+    derived:
+      n_modules: 7
+      n_files: 20
+      n_variables: 1943
+      hogares_RECH0: 28324
+      conglomerados_distintos_HV001_RECH0: 1426
+      mujeres_REC0111: 23564
+      personas15mas_CSALUD01: ~
+      peso_salud_15mas:
+        variable: ~
+        'n': ~
+        n_pos: ~
+        suma_div1e6: ~
+        media_pos_div1e6: ~
+      peso_hogar:
+        variable: HV005
+        'n': 28324
+        n_pos: 28324
+        suma_div1e6: 28709.198
+        media_pos_div1e6: 1.0136
+      peso_mujer:
+        variable: V005
+        'n': 23564
+        n_pos: 23564
+        suma_div1e6: 23729.384
+        media_pos_div1e6: 1.007019
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts: []
+    facts_status: '[C: sin ficha técnica en manifests/sources.yaml]'
+  '2014':
+    survey_code: '441'
+    derived:
+      n_modules: 9
+      n_files: 20
+      n_variables: 2297
+      hogares_RECH0: 30361
+      conglomerados_distintos_HV001_RECH0: 1558
+      mujeres_REC0111: 25761
+      personas15mas_CSALUD01: 28793
+      peso_salud_15mas:
+        variable: PESO_MAY15AÑOS
+        'n': 28793
+        n_pos: 27633
+        suma_div1e6: 27633.0
+        media_pos_div1e6: 1.0
+      peso_hogar:
+        variable: HV005
+        'n': 30361
+        n_pos: 28811
+        suma_div1e6: 28811.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 25761
+        n_pos: 24872
+        suma_div1e6: 24872.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 (XI de Población y VI de Vivienda) y cartografía actualizada
+        para la ENDES
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '1'
+    - field: poblacion_objetivo
+      value: hogares particulares y sus miembros; mujeres de 15 a 49 años y sus hijos
+        menores de 5; personas de 15 o más; niños de 0 a 11
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '1'
+    - field: tipo_de_muestra
+      value: bietápica, probabilística e independiente, autoponderada a nivel departamental
+        y por área urbana y rural
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '1'
+    - field: muestra_viviendas_programadas
+      value: 29806 (11950 sede, 6432 resto urbano, 11424 rural)
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: 1-2
+    - field: muestra_conglomerados
+      value: 1558
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '3'
+    - field: dominios
+      value: 'anual: nacional, urbano/rural, Lima Metropolitana, Costa, Sierra, Selva
+        y cada uno de los 24 departamentos y el Callao'
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '3'
+    - field: panel
+      value: cuatro submuestras semestrales, una de ellas de tipo panel del año siguiente;
+        la ficha no dice que HV001 se conserve
+      mark: '[V]'
+      source: endes-2014-violencia-Ficha_Tecnica
+      page: '2'
+    facts_status: curado con fuente y página
+  '2015':
+    survey_code: '504'
+    derived:
+      n_modules: 9
+      n_files: 20
+      n_variables: 2409
+      hogares_RECH0: 36692
+      conglomerados_distintos_HV001_RECH0: 3170
+      mujeres_REC0111: 36655
+      personas15mas_CSALUD01: 34583
+      peso_salud_15mas:
+        variable: PESO15_AJUS
+        'n': 34583
+        n_pos: 33479
+        suma_div1e6: 34312.956
+        media_pos_div1e6: 1.02491
+      peso_hogar:
+        variable: HV005
+        'n': 36692
+        n_pos: 34595
+        suma_div1e6: 34595.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 35766
+        n_pos: 35766
+        suma_div1e6: 35766.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + Actualización SISFOH 2012-2013 (más cartografía actualizada)
+      mark: '[V]'
+      source: endes-2015-FICHA_TECNICA_2015
+      page: '2'
+    - field: muestra_viviendas_programadas
+      value: 35 mil 900
+      mark: '[V]'
+      source: endes-2015-FICHA_TECNICA_2015
+      page: '2'
+    - field: peso_salud_15mas
+      value: PESO15_AJUS
+      mark: '[V]'
+      source: endes-2015-FICHA_TECNICA_2015
+      page: '8'
+    - field: panel
+      value: panel de conglomerados entre semestres continuos que no involucra las
+        mismas viviendas
+      mark: '[V]'
+      source: endes-2015-FICHA_TECNICA_2015
+      page: '4'
+    facts_status: curado con fuente y página
+  '2016':
+    survey_code: '548'
+    derived:
+      n_modules: 9
+      n_files: 20
+      n_variables: 2347
+      hogares_RECH0: 36647
+      conglomerados_distintos_HV001_RECH0: 3175
+      mujeres_REC0111: 34131
+      personas15mas_CSALUD01: 33543
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 33543
+        n_pos: 32158
+        suma_div1e6: 35606.562
+        media_pos_div1e6: 1.107238
+      peso_hogar:
+        variable: HV005
+        'n': 33543
+        n_pos: 33543
+        suma_div1e6: 33543.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 33135
+        n_pos: 33135
+        suma_div1e6: 33135.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + Actualización SISFOH 2012-2013
+      mark: '[V]'
+      source: endes-2016-FICHA_TECNICA_2016
+      page: '2'
+    - field: muestra_viviendas_programadas
+      value: 35910
+      mark: '[V]'
+      source: endes-2016-FICHA_TECNICA_2016
+      page: 2 (cuadro p3)
+    - field: peso_salud_15mas
+      value: PESO15_AMAS
+      mark: '[V]'
+      source: endes-2016-FICHA_TECNICA_2016
+      page: '8'
+    - field: panel
+      value: panel de conglomerados entre semestres continuos que no involucra las
+        mismas viviendas
+      mark: '[V]'
+      source: endes-2016-FICHA_TECNICA_2016
+      page: '4'
+    facts_status: curado con fuente y página
+  '2017':
+    survey_code: '605'
+    derived:
+      n_modules: 9
+      n_files: 20
+      n_variables: 2356
+      hogares_RECH0: 36595
+      conglomerados_distintos_HV001_RECH0: 3175
+      mujeres_REC0111: 34002
+      personas15mas_CSALUD01: 34099
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 33072
+        n_pos: 33072
+        suma_div1e6: 35746.239
+        media_pos_div1e6: 1.080861
+      peso_hogar:
+        variable: HV005
+        'n': 36595
+        n_pos: 34099
+        suma_div1e6: 34099.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 34002
+        n_pos: 33168
+        suma_div1e6: 33168.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + Actualización SISFOH 2012-2013
+      mark: '[V]'
+      source: endes-2017-FichaTecnica
+      page: '2'
+    - field: poblacion_objetivo
+      value: hogares (residentes y no residentes que pernoctaron); mujeres 15-49 y
+        menores de 5; una persona de 15+ por hogar; menores de 12
+      mark: '[V]'
+      source: endes-2017-FichaTecnica
+      page: '1'
+    - field: muestra_viviendas_programadas
+      value: 35910 (14160 sede, 9300 resto urbano, 12450 rural)
+      mark: '[V]'
+      source: endes-2017-FichaTecnica
+      page: 2-3
+    - field: panel
+      value: panel de conglomerados entre semestres continuos que no involucra las
+        mismas viviendas
+      mark: '[V]'
+      source: endes-2017-FichaTecnica
+      page: '4'
+    facts_status: curado con fuente y página
+  '2018':
+    survey_code: '638'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2424
+      hogares_RECH0: 37486
+      conglomerados_distintos_HV001_RECH0: 3254
+      mujeres_REC0111: 39745
+      personas15mas_CSALUD01: 35388
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 34291
+        n_pos: 34291
+        suma_div1e6: 35623.509
+        media_pos_div1e6: 1.038859
+      peso_hogar:
+        variable: HV005
+        'n': 37486
+        n_pos: 35388
+        suma_div1e6: 35388.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 39745
+        n_pos: 38777
+        suma_div1e6: 38777.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + Actualización SISFOH 2012-2013
+      mark: '[V]'
+      source: endes-2018-FichaTecnica
+      page: '2'
+    - field: poblacion_objetivo
+      value: se añade a las mujeres de 12 a 14 años
+      mark: '[V]'
+      source: endes-2018-FichaTecnica
+      page: '1'
+    - field: muestra_viviendas_programadas
+      value: 36760
+      mark: '[V]'
+      source: endes-2018-FichaTecnica
+      page: '2'
+    - field: panel
+      value: panel de conglomerados entre semestres continuos que no involucra las
+        mismas viviendas
+      mark: '[V]'
+      source: endes-2018-FichaTecnica
+      page: '4'
+    facts_status: curado con fuente y página
+  '2019':
+    survey_code: '691'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2421
+      hogares_RECH0: 37474
+      conglomerados_distintos_HV001_RECH0: 3253
+      mujeres_REC0111: 38335
+      personas15mas_CSALUD01: 34971
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 33397
+        n_pos: 33397
+        suma_div1e6: 35419.906
+        media_pos_div1e6: 1.060571
+      peso_hogar:
+        variable: HV005
+        'n': 37474
+        n_pos: 34971
+        suma_div1e6: 34971.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 38335
+        n_pos: 36922
+        suma_div1e6: 36922.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + Actualización SISFOH 2012-2013
+      mark: '[V]'
+      source: endes-2019-FichaTecnica
+      page: '2'
+    - field: poblacion_objetivo
+      value: mujeres de 12 a 49
+      mark: '[V]'
+      source: endes-2019-FichaTecnica
+      page: '1'
+    - field: muestra_viviendas_programadas
+      value: 36760
+      mark: '[V]'
+      source: endes-2019-FichaTecnica
+      page: '2'
+    - field: panel
+      value: misma muestra de conglomerados que 2018 por ser panel, salvo 1.1 % (35)
+        cambiados
+      mark: '[V]'
+      source: endes-2019-FichaTecnica
+      page: 2, 6
+    - field: formula_peso
+      value: peso = factor / 1 000 000
+      mark: '[V]'
+      source: endes-2019-FichaTecnica
+      page: 9-10
+    facts_status: curado con fuente y página
+  '2020':
+    survey_code: '739'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2430
+      hogares_RECH0: 38083
+      conglomerados_distintos_HV001_RECH0: 3254
+      mujeres_REC0111: 37895
+      personas15mas_CSALUD01: 34403
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 32197
+        n_pos: 32197
+        suma_div1e6: 34368.085
+        media_pos_div1e6: 1.067431
+      peso_hogar:
+        variable: HV005
+        'n': 38083
+        n_pos: 34403
+        suma_div1e6: 34403.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 37895
+        n_pos: 35430
+        suma_div1e6: 35430.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: Censos 2007 + SISFOH 2012-2013 + CPV 2017; 83.4 % de los conglomerados
+        del marco SISFOH (panel con 2018 y 2019) y 16.6 % del CPV 2017
+      mark: '[V]'
+      source: endes-2020-FichaTecnica
+      page: 1-2
+    - field: muestra_viviendas_ejecutadas
+      value: 37390
+      mark: '[V]'
+      source: endes-2020-FichaTecnica
+      page: '2'
+    - field: modo_entrevista
+      value: presencial y telefónica; la cuarentena (16 mar-30 jun) suspendió el trabajo
+        presencial y se aplicaron cuestionarios modificados por teléfono a viviendas
+        con teléfono, con recuperación presencial posterior
+      mark: '[V]'
+      source: endes-2020-FichaTecnica
+      page: 2, 7-8, 10
+    - field: rotacion
+      value: rotación del 50 % prevista, solo hasta abril por la pandemia; de mayo
+        a diciembre la muestra se mantuvo como panel con 2018 y 2019
+      mark: '[V]'
+      source: endes-2020-FichaTecnica
+      page: '6'
+    - field: pesos_adicionales
+      value: HV005A (niño, RECH6), V005A (mujer, REC0111), V005V (violencia, REC84DV)
+      mark: '[V]'
+      source: endes-2020-FichaTecnica
+      page: 11-12
+    facts_status: curado con fuente y página
+  '2021':
+    survey_code: '760'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2399
+      hogares_RECH0: 37479
+      conglomerados_distintos_HV001_RECH0: 3254
+      mujeres_REC0111: 38635
+      personas15mas_CSALUD01: 34115
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 32124
+        n_pos: 32124
+        suma_div1e6: 35723.14
+        media_pos_div1e6: 1.112039
+      peso_hogar:
+        variable: HV005
+        'n': 37479
+        n_pos: 34115
+        suma_div1e6: 34115.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 38635
+        n_pos: 36714
+        suma_div1e6: 36714.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: CPV 2017; muestra de conglomerados al 100 % del marco maestro CPV 2017
+      mark: '[V]'
+      source: endes-2021-FICHA_TECNICA_ENDES_2021
+      page: 1-2
+    - field: muestra_viviendas_programadas
+      value: 36760
+      mark: '[V]'
+      source: endes-2021-FICHA_TECNICA_ENDES_2021
+      page: '2'
+    - field: modo_entrevista
+      value: presencial y telefónica
+      mark: '[V]'
+      source: endes-2021-FICHA_TECNICA_ENDES_2021
+      page: '9'
+    - field: panel
+      value: no declara panel con 2020
+      mark: '[V]'
+      source: endes-2021-FICHA_TECNICA_ENDES_2021
+      page: 1, 6
+    facts_status: curado con fuente y página
+  '2022':
+    survey_code: '786'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2399
+      hogares_RECH0: 37350
+      conglomerados_distintos_HV001_RECH0: 3245
+      mujeres_REC0111: 38105
+      personas15mas_CSALUD01: 34301
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 31917
+        n_pos: 31917
+        suma_div1e6: 36431.708
+        media_pos_div1e6: 1.141452
+      peso_hogar:
+        variable: HV005
+        'n': 37350
+        n_pos: 34301
+        suma_div1e6: 34301.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 38105
+        n_pos: 35787
+        suma_div1e6: 35787.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: CPV 2017
+      mark: '[V]'
+      source: endes-2022-FICHA_TECNICA-ENDES_2022
+      page: 1-2
+    - field: muestra_viviendas_conglomerados
+      value: programados 36760 viviendas y 3254 conglomerados; ejecutados 36650 y
+        3245 (99.7 %)
+      mark: '[V]'
+      source: endes-2022-FICHA_TECNICA-ENDES_2022
+      page: '2'
+    - field: modo_entrevista
+      value: entrevista directa presencial
+      mark: '[V]'
+      source: endes-2022-FICHA_TECNICA-ENDES_2022
+      page: '9'
+    - field: panel_hv001
+      value: la ficha declara la misma numeración de HV001 con 2021 (mismo conglomerado)
+      mark: '[V]'
+      source: endes-2022-FICHA_TECNICA-ENDES_2022
+      page: '2'
+    facts_status: curado con fuente y página
+  '2023':
+    survey_code: '910'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2437
+      hogares_RECH0: 37486
+      conglomerados_distintos_HV001_RECH0: 3254
+      mujeres_REC0111: 38352
+      personas15mas_CSALUD01: 34536
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 31970
+        n_pos: 31970
+        suma_div1e6: 36375.208
+        media_pos_div1e6: 1.137792
+      peso_hogar:
+        variable: HV005
+        'n': 37486
+        n_pos: 34536
+        suma_div1e6: 34536.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 38352
+        n_pos: 35657
+        suma_div1e6: 35657.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: CPV 2017
+      mark: '[V]'
+      source: endes-2023-FICHA_TECNICA-ENDES_2023
+      page: '3'
+    - field: modo_entrevista
+      value: entrevista directa presencial
+      mark: '[V]'
+      source: endes-2023-FICHA_TECNICA-ENDES_2023
+      page: '10'
+    - field: panel_hv001
+      value: la ficha declara la misma numeración de HV001 con 2022
+      mark: '[V]'
+      source: endes-2023-FICHA_TECNICA-ENDES_2023
+      page: '3'
+    - field: formula_peso
+      value: peso = factor / 1 000 000
+      mark: '[V]'
+      source: endes-2023-FICHA_TECNICA-ENDES_2023
+      page: '10'
+    facts_status: curado con fuente y página
+  '2024':
+    survey_code: '968'
+    derived:
+      n_modules: 9
+      n_files: 22
+      n_variables: 2445
+      hogares_RECH0: 37390
+      conglomerados_distintos_HV001_RECH0: 3254
+      mujeres_REC0111: 37117
+      personas15mas_CSALUD01: 34018
+      peso_salud_15mas:
+        variable: PESO15_AMAS
+        'n': 31304
+        n_pos: 31304
+        suma_div1e6: 36156.96
+        media_pos_div1e6: 1.155027
+      peso_hogar:
+        variable: HV005
+        'n': 37390
+        n_pos: 34018
+        suma_div1e6: 34018.0
+        media_pos_div1e6: 1.0
+      peso_mujer:
+        variable: V005
+        'n': 37117
+        n_pos: 34252
+        suma_div1e6: 34252.0
+        media_pos_div1e6: 1.0
+      source: 'derived: scripts/catalog_modules.R -> catalog/modules.csv y catalog/availability.csv
+        (solo marginales)'
+    facts:
+    - field: marco
+      value: CPV 2017; UPM con probabilidad proporcional al tamaño (viviendas ocupadas);
+        viviendas por muestreo equilibrado
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: 2-3
+    - field: poblacion_objetivo
+      value: mujeres de 12 a 49 y menores de 5; una persona de 15+ por hogar; menores
+        de 12
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '2'
+    - field: muestra_viviendas_conglomerados
+      value: programadas 36760 viviendas (14840 sede, 9260 resto urbano, 12660 rural)
+        y 3254 conglomerados
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: 3-4
+    - field: dominios
+      value: 'anual: nacional, urbano, rural, región natural, 24 departamentos y Callao;
+        semestral: nacional, urbano, rural, región natural'
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '7'
+    - field: rotacion
+      value: rotación de 1/3 de la muestra por año (se mantiene 66.7 % de conglomerados
+        del año anterior); muestra maestra de 6 submuestras
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '7'
+    - field: panel_hv001
+      value: la ficha declara la misma numeración de HV001 con 2023
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '3'
+    - field: modo_entrevista
+      value: entrevista directa presencial con tableta
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '10'
+    - field: pesos_hogar_mujer_salud
+      value: hogar HV001/HV022/HV005; mujer V001/V022/V005 (REC0111); salud 15+ qhcluster/HV022/PESO15_AMAS
+        (CSALUD01); menores de 12 Pesomen12 (CSALUD08); todos /1 000 000
+      mark: '[V]'
+      source: endes-2024-FICHA_TECNICA-ENDES_2024
+      page: '11'
+    facts_status: curado con fuente y página

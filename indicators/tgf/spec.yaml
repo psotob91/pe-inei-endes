@@ -1,0 +1,39 @@
+# spec.yaml — nivel E2. Fase 2, sesión C, 2026-12-13 (Sonnet 5.5). Marcas: [V] verificado (fuente y página del visor PDF), derived (script del repo),
+# [C: motivo] sin verificar, [P] propuesta. Los documentos del INEI y del DHS se citan, no se republican (LEGAL.md).
+id: tgf
+level: E2
+status: draft
+authored: 2026-12-13
+authored_by: "sonnet 5.5 (sesión C de la fase 2)"
+decision: F2D-11 (indicador prioritario 6)
+title: Tasa global de fecundidad (hijos por mujer), método DHS
+definition: >
+  Suma de las tasas de fecundidad por edad (15-19 a 45-49) multiplicada por 5. Cada tasa = nacimientos ÷ años-mujer de
+  exposición en los 36 meses previos a la entrevista, sin el mes de la entrevista (meses 1-36 de V008), por grupo de edad
+  quinquenal de la madre en el mes del nacimiento [V: guía DHS-8 p210-212 y p222; knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §3].
+numerator: "nacimientos de REC21 con 1 <= V008 - B3 <= 36 de mujeres entrevistadas, por grupo int((B3 - V011)/60) en 3-9"
+denominator: "años-mujer: meses de los 36 previos (sin el de la entrevista) que la mujer pasó en cada grupo, ÷ 12 [V: guía DHS-8 p211 sección 5.3]"
+variables:
+  - {file: REC0111, variable: "V005, V008, V011, V012, V015, V001, V022, V024", years: "2009-2024", availability: "catalog/availability.csv (derived)"}
+  - {file: REC21, variable: "CASEID, BIDX, B3", years: "2009-2024", availability: "catalog/availability.csv (derived)"}
+sources:
+  - "dhs-Guide_to_DHS_Statistics_DHS-8: 210-212 (5.2-5.4), 222 (5.14)  [V]"
+  - "inei-2024-InformePrincipal_ENDES_2024_Lib2016: 318-319 (jackknife en las tasas de fecundidad)  [V]"
+  - "knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §3-§5 (reviewed)"
+design:
+  weight: "V005 / 1e6 (también en 2020: V005 es el factor mujer para indicadores de entrevista; V005A es de mediciones) [V: endes-2020-FichaTecnica p12, SB-3]"
+  cluster: V001
+  strata: "no se usa: el jackknife DHS/INEI quita un conglomerado de toda la muestra, sin estratos [V: manual de muestreo DHS-6 p88-89; INEI 2024 p318-319; SB-1]"
+universe:
+  file: REC0111
+  filter: "V015 == 1 (entrevista completa; F2D-6) con V005 > 0; la edad no se filtra (F2D-7): V012 va de 15 a 49 hasta 2017 y de 12 a 49 desde 2018, y la exposición solo se cuenta en 15-49"
+  missing: "mujeres sin V011 se excluyen y se informan (n_missing_v011); no se cuentan nacimientos de mujeres no entrevistadas; B3 tiene 2-3 perdidos en 2015, 2020 y 2024 (derived): la función se detiene por defecto; b3_missing = 'dhs' imputa con los rangos lógicos de Croft 1991 como el DHS (sin datos auxiliares, semilla fija; n_imputed_b3) y 'exclude' los excluye (n_missing_b3); método del INEI en consulta Q049 (RV2-D15). Con 'dhs' la estimación nacional 2015, 2020 y 2024 es idéntica a 'exclude' a la precisión publicada (docs/fase2/b3_sensibilidad.csv, derived)"
+implementation: {function: "endes_ind_tgf", file: "r/R/ind_tgf.R", learn: "learn/ind-tgf.qmd", tests: "r/tests/testthat/test-ind-tasas.R", stepbystep: "r/inst/pasoapaso/ind_tgf.R"}
+estimator: {type: rate, survey_call: "jackknife JK1 con totales ponderados por conglomerado (RV2-D14; == survey::withReplicates en las pruebas): 5 * sum(colSums(w * B) / colSums(w * E))", reported: "est, se, lcl/ucl con t(gl), ±2 EE (informes DHS/INEI), n_rep_dropped, n_women, women_years, births, n_missing_b3, n_imputed_b3, n_missing_v011"}
+variance: {method: jackknife-jk1, variance: "'jk1' (mse = TRUE, centrado en la estimación completa r) es la fórmula publicada [V: manual de muestreo DHS-6 p89; INEI 2024 p319] y se usa para análisis y para replicar (RV2-D1, reabre SB-2); 'jk1_mean' (centrado en la media de las réplicas) queda como opción técnica sin uso por defecto. Réplica sin tasa finita: la función se detiene y n_rep_dropped lo informa (RV2-D4)", lonely_psu: "no aplica: sin estratos (SB-1)", df: "degf del diseño replicado (F2D-3); informes DHS/INEI usan ±2 EE"}
+validation: {pointblank: "indicators/tgf/validation.yaml", runner: "endes_validate('tgf', year, vault, 'indicators')", thresholds: "enteros: warn 1, stop 10 (P12b)"}
+years_pooled: {rule: "pool_weights = 'none' (un resultado por año) por defecto; 'inei' (pesos tal como vienen, replica al INEI: 54 de 85 celdas) o 'dhs' (desnormalizar, §1.13.7: V005 × target_pop ÷ mujeres 15-49 entrevistadas del año, RV2-D3; pide target_pop por año, Q047 abierta) para unir años (F2D-9, SB-4)"}
+replication: {target: "Informe principal INEI 2024 (inei-2024-InformePrincipal_ENDES_2024_Lib2016): Principales indicadores p27 (TGF 2009-2024, 1 decimal), Cuadro B.2.33 p353 (2024: V, EE); Series anuales 1986-2023 (inei-2023-Lib1953) Cuadro 3.1 p39 (2023: IC, CV, rótulos 2016-2017 a 2018-2019)", tolerance: "0,5 unidades del último decimal publicado (F3A-7)", state: discrepancy, s1_2026_12_13: "E3(a) parcial, derived: 15 de 17 estimaciones puntuales coinciden; no coinciden 2015 (R 2,562 frente a 2,5) y, con la regla literal, B.2.33 de 2024 (V 1,7636 frente a 1,760; EE 0,0339 frente a 0,030; error relativo); IC y CV de 2023 coinciden; urbano y rural no se estiman (el paquete es nacional); docs/fase3/replicas/resultado.csv; decisiones S1-1, S1-2; consulta Q052", external_check: "pe-bd-demography reproduce 127 de 133 tasas de fecundidad por edad (derived externo, no re-ejecutado aquí)"}
+cross_software: {software: "Stata 19.5 (cadena independiente S2, stata/out/tgf.csv) frente al paquete v0.2.2; docs/fase3/comparacion/ (derived, scripts/fase3_comparar_stata.R, 2026-12-14)", result: "31 conjuntos (16 años y 15 pares con pool_weights = inei, b3_missing = exclude): puntual |Δ| ≤ 5e-15 en 31/31; EE |Δ| ≤ 1e-8 en 6/31 (máx 1,6e-7) pero 31/31 dentro de 2e-8 relativo si las réplicas de R se redondean a float32; conglomerado de años unidos: R usa año-V001 y Stata lo informa como variante principal (cluster=year_V001), así que no difieren; la variante V001 sin año (sensibilidad) mueve el EE hasta 0,003 (TGF) y 0,066 (mortalidad)", fact: "Stata guarda las réplicas del jackknife en precisión simple (float): al redondear a float32 las réplicas de R, el EE de TGF 2013 sale 0,0491783566 frente a 0,0491783575 de Stata (derived, scripts/fase3_diag_float_stata.R), mientras que en doble precisión es 0,0491782315. El método es el mismo", state: passed-with-software-fact, e3_gate: "no sube: la parte (a) sigue en discrepancy (S1; decisiones S1-1, S1-3, S1-5); queda en E2"}
+not_this: "no hay ajuste por truncamiento por edad, por omisión de nacimientos ni por mala declaración de fechas (la guía tampoco) [V: guía DHS-8 p212]"
+open: [Q013, Q043, Q047, Q048]

@@ -1,0 +1,724 @@
+# Registro de dudas y consultas (plan 2e).
+# owner: inei | dhs | nosotros ; status: open | asked | answered | no-response | guidance
+- id: Q001
+  topic: legal
+  question: ¿La ODbL de datos abiertos alcanza a los mismos archivos bajados del portal
+    de microdatos y a los años que no están en datos abiertos (2015, 2017, 2019)?
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q002
+  topic: legal
+  question: ¿El catálogo derivado (metadatos generados por script) cae bajo el compartir-igual
+    de la ODbL?
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+- id: Q003
+  topic: legal
+  question: Licencia de reutilización de la documentación del INEI (fichas, cuestionarios,
+    diccionarios) y de DHS.
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q004
+  topic: legal
+  question: La ficha de datos abiertos de 2018 y 2019 declara ODC-By y no ODbL. ¿Es
+    intencional?
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q005
+  topic: descarga
+  resolution: 2009=238, 2010=260, 2011=290, 2012=323 [V] portal 2026-11-11; sin módulo
+    414
+  question: Códigos de encuesta del portal para ENDES 2009–2012 (decisión D0-2b) y
+    si 2009–2012 tienen los mismos módulos 64–74/414.
+  owner: nosotros
+  status: answered
+  opened: '2026-11-11'
+- id: Q006
+  topic: descarga
+  question: El enlace de datos abiertos de ENDES 2019 da 404. Se bajó del portal.
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q007
+  topic: diseño
+  question: ¿Desde qué año el marco muestral de ENDES pasa del censo 2007 al de 2017,
+    y cómo afecta la comparabilidad entre años?
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+  resolution: 'Parcial [V]: 2012-2014 Censo 2007; 2015-2019 Censo 2007 + SISFOH 2012-2013;
+    2020 mixto (83.4 % SISFOH, 16.6 % CPV 2017); 2021-2024 CPV 2017 (knowledge/facts/diseno-y-pesos.md).
+    Sigue abierto el efecto sobre la comparabilidad entre años: ninguna ficha lo discute.
+    Actualización 2026-12-08 (knowledge/facts/diseno-muestral-cubo.md): desde 2015 muestreo equilibrado (método del
+    cubo) de conglomerados y viviendas, con sobremuestreo de viviendas con niños de 0-4 [V Apéndice A 2015 p7 y 2019
+    p6-7]; panel rotativo desde 2021 [V]. Derived (rv16_pesos_conglomerado.csv): conglomerados 1132/1426/1558/~3170/~3254
+    y estratos 49/73/248/240. La pregunta 6 del lote 1 pide el ajuste recomendado entre diseños.'
+- id: Q008
+  topic: variables
+  question: ¿El microdato público trae ubigeo de distrito (o de provincia) en todos
+    los años 2009–2024? Es clave para la exposición de CSMC y de El Niño.
+  owner: nosotros
+  status: answered
+  opened: '2026-11-11'
+  resolution: 'Derived (catalog/availability.csv corregido 2026-11-11; un filtro
+    defectuoso de profile.R omitió antes 2021-2022): columnas UBIGEO ya armadas en
+    RECH0 y REC0111 solo desde 2018; coordenadas de centro poblado en RECH0 en 2010-2024
+    (no en 2009; en 2017 se llaman lat_ccpp/long_ccpp). El UBIGEO de distrito se RECONSTRUYE
+    completo en 2009-2017 con HV024+SHPROVIN+SHDISTRI (hogar) o V024+SPROVIN+SDISTRI
+    (mujer), validado en 99,93-100 % en 2018-2024: ver knowledge/derived/ubigeo-por-anio.md.
+    Las coordenadas están desplazadas (Percy, [C: dicho por Percy]) y asignan bien
+    el distrito solo en 77-82 % de hogares.'
+- id: Q009
+  topic: variables
+  question: 'Cambios de definición entre años: síntomas de IRA (H31*), ajuste de hemoglobina
+    por altitud (HC56/HC57) y PHQ-9 en CSALUD01.'
+  owner: nosotros
+  status: guidance
+  opened: '2026-11-11'
+  resolution: 'Derived de profiles/definition_changes*.csv: PHQ-9 (QS700A-I) existe
+    desde 2014; cambian los perdidos SPSS de 27 variables QS7* en 2015; salen QS708X/QS731X
+    (2019) y QS708/QS731 (2023). IRA H31*: sin cambios de códigos; EDA H11*: cambio
+    de códigos en 2010 y 2019; hemoglobina: cambio de perdidos SPSS en 2018 y 2020.
+    Las etiquetas 2014 están en inglés (un cambio de texto no implica cambio de definición).
+    Falta confirmar en documentos la definición operativa de IRA y el ajuste por altitud
+    (ver fichas). Actualización 2026-11-11 (knowledge/facts/dhs-vs-endes-contraste.md,
+    reviewed): (b) cerrada, derived de catalog/levels.csv: H11 y H31 solo toman 0,
+    2 y 8 en 2009-2024 (el código 1 de 24 h nunca se usa); el cambio de H11 en 2010
+    es solo de etiqueta (Q027); el de 2019 es de H11B. (c) en parte, derived de catalog/variables/:
+    en 2024 HC56/HC57 llevan RM 363-2022-MINSA y HC56A/HC57A la directriz OMS 2024/RM
+    251-2024; la fórmula pasa a Q023. IRA: con ENDES se reproduce la definición DHS-VI
+    (tos + h31b=1 y h31c en 1,3; Guide DHS-7 p382-383 [V]); la DHS-7 no se puede afirmar
+    equivalente [C: no leído en la fuente, sin DHSQ7 (Q024)]. Sigue abierta (a): la
+    regla INEI de IRA no está en las fichas.'
+- id: Q010
+  topic: identificadores
+  question: Los códigos de hogar y conglomerado que se repiten entre años NO son la
+    misma unidad salvo que la documentación lo diga. Confirmar en la ficha técnica
+    que ENDES no es un panel.
+  owner: nosotros
+  status: guidance
+  opened: '2026-11-11'
+  resolution: '[V] Ninguna ficha técnica describe seguimiento de viviendas u hogares.
+    Solo 2021-22, 2022-23 y 2023-24 declaran que el mismo HV001 es el mismo conglomerado;
+    para 2012-14 y 2018-20 se declara panel de conglomerados sin garantizar el código.
+    Regla: no tratar códigos repetidos como la misma unidad fuera de esos pares (knowledge/facts/diseno-y-pesos.md).'
+- id: Q011
+  topic: legal
+  question: '¿Se pueden mostrar en la web extractos de registros individuales (p.
+    ej. filas que fallan un check edit) del microdato público y anonimizado? Percy:
+    no es necesario ocultarlos; LEGAL.md v0 dice no publicar registros. Resolver en
+    la revisión legal de la fase 3.'
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+- id: Q012
+  topic: anonimizacion
+  question: Política de anonimización del INEI para ENDES (qué se suprime o recodifica;
+    ¿se publican ubigeo o coordenadas?, ¿desde qué año?) y su relación con el desplazamiento
+    GPS de DHS.
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+  resolution: 'Parcial: ninguna ficha documenta qué se suprime o recodifica en la
+    base pública. DHS: desplazamiento hasta 2 km urbano y 5-10 km rural [V, blog DHS];
+    1 % rural hasta 10 km [C]; la base GPS de DHS para Perú solo existe para 2000,
+    2004, 2007 y 2009. Las coordenadas del microdato INEI están etiquetadas centro
+    poblado, no conglomerado. Ver knowledge/facts/geografia.md. Percy (2026-11-11)
+    [C: dicho por Percy, no verificado en documento]: las coordenadas del microdato
+    ENDES estan movidas/aleatorizadas por anonimizacion; no se sabe si el desplazamiento
+    basta para cruzar limites de distrito. Consecuencia: asignar distrito por coordenadas
+    tiene error de clasificacion (sesgo posible; direccion no garantizada [C: depende de si el error es no diferencial y de la estructura de la covariable]); preferir
+    uniones por codigo. Pendiente: documentar el desplazamiento (magnitud, años) y
+    medir cuanto cruza distritos donde hay UBIGEO real (2018-2024). Actualización
+    2026-11-11: incluye Q021 (se solapan; Q021 queda como parte de esta consulta).
+    Ninguno de los 8 documentos DHS ni de las fichas y diccionarios INEI describe
+    un desplazamiento [V, ausencia] (dhs-vs-endes-contraste.md §3-vi). Derived (knowledge/derived/ubigeo-por-anio.md):
+    el distrito se obtiene por código (HV024+SHPROVIN+SHDISTRI, 2009-2017; columna
+    UBIGEO 2018-2024), así que las coordenadas no hacen falta para el enlace; asignar
+    distrito por centroide más cercano acierta en 77,01-82,42 % de hogares de 2018-2024,
+    cifra que mezcla desplazamiento y error del método y no mide el desplazamiento.
+    Sigue abierta: política documental del INEI, magnitud del desplazamiento y nivel
+    de las coordenadas (conglomerado frente a centro poblado).
+    Actualización 2026-12-08 (knowledge/facts/geografia.md; docs/revision/rv17_coordenadas*.csv): DHS no publica GPS
+    de Perú desde 2010 [V página DHS]; el desplazamiento DHS se aplica a su propio punto por conglomerado [V dhs-SAR7
+    p9]. Derived: en 2016-2024 hay una coordenada por centro poblado (salvo 2021, una por conglomerado); 93,8-99,4 %
+    de los conglomerados caen en su distrito y ~99,3-100 % en su provincia; urbanos fuera de distrito a mediana
+    0,3-0,9 km; rurales con 1-11 por año a más de 10 km. No distingue sin desplazar de desplazado 2 km urbano.
+    La pieza A del lote 1 pide el documento y la pieza B la confirmación.'
+- id: Q013
+  topic: diseño
+  question: ¿Cómo se combinan los factores de ponderación HV005/V005 entre años (reescalar,
+    dividir entre 1 000 000, pooled)? Los rangos del perfil difieren mucho por año.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §4-§5
+  resolution: 'Parcial 2026-12-13 (lote lateral DHS). (1) Regla DHS [V]: los pesos normalizados no sirven para datos
+    unidos (dhs-DHSM4-sampling-manual-dhs6 p36, §1.13.5); para unir se desnormaliza por encuesta: V005 × mujeres 15-49
+    del país a la fecha de la encuesta ÷ mujeres 15-49 entrevistadas en esa encuesta (análogo para HV005 con hogares);
+    renormalizar después es opcional (mismo manual, p38-39, §1.13.7). La guía de estadísticas DHS no trae fórmula
+    para unir encuestas [C: búsqueda del subagente de pe-bd-demography en 4 ediciones, no repetida aquí]. (2) Práctica
+    del INEI, derived externo (pe-bd-demography@c11a334, traspaso-pbd-endes-replica_resumen): en las celdas nacionales
+    con dos decimales de informes que unen dos años, los pesos tal como vienen reproducen 54 de 85 y los
+    desnormalizados 12 de 85; 4 celdas de mortalidad y 2 de fecundidad solo se reproducen desnormalizando. Es decir,
+    el INEI une casi siempre sin desnormalizar. (3) Estrato al unir 2015-2017: V022/HV022 solo trae el área; el
+    catálogo usa departamento × HV022 (L1-2; knowledge/facts/diseno-muestral-cubo.md). (4) Contexto, no decisión del
+    catálogo (LD-3): pe-bd-demography decidió (D30) calcular cada encuesta por separado y por año calendario, sin unir
+    años; el paquete de traspaso lo resume como «las estimaciones propias desnormalizan», pero su resumen dice que
+    con esa regla «la cuestión no se plantea». Los spec.yaml no cambian: RV-D2 deja la elección al estudio
+    (weight_pooling_options). Sigue open: la población objetivo por año que exigiría desnormalizar (fuente y fecha) y
+    si el catálogo ofrece una función que una años con la regla DHS (fase 2).'
+- id: Q014
+  topic: diseño
+  question: ¿Los factores de ponderación están calibrados (ajuste por no respuesta
+    o a proyecciones de población) y desde qué año?
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q015
+  topic: variables
+  question: 'Población exacta de las preguntas 467-472 (diarrea, tos, fiebre): ¿solo
+    hijos vivos, último nacimiento o todos? Y asociación de H31C-E con las preguntas
+    468B y 469.'
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+- id: Q016
+  topic: diseño
+  question: 'Cuestionario telefónico o mixto de 2020: ¿qué módulos y qué diferencias
+    de modalidad afectan la comparabilidad con otros años?'
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+- id: Q017
+  topic: variables
+  question: Punto de corte y nombre oficial del PHQ-9 en los informes del INEI (no
+    figura en los cuestionarios ni diccionarios revisados).
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+  resolution: 'Actualización 2026-12-08 (knowledge/facts/cuestionario-salud-phq9.md): el INEI publica episodio
+    depresivo en los últimos 14 días (inei-2025-ENT_2025 p20 y p24, cuadro 1.40) sin nombrar instrumento ni regla.
+    Derived (docs/revision/rv18_phq9_reglas_vs_inei.csv): el algoritmo diagnóstico del PHQ-9 más dificultad en la
+    pregunta 702 reproduce la serie 2014-2024 (error absoluto medio 0,02 puntos; 10 de 11 años iguales a un decimal).
+    Ningún corte del puntaje la reproduce. Se pide confirmación en el lote 1 (pieza B, punto 3).'
+- id: Q018
+  topic: variables
+  question: ¿Existe CSALUD01 en ENDES 2013? El inventario trae cuestionario y diccionario
+    de salud 2013, pero el módulo 414 aparece desde 2014.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  resolution: 'Parcial 2026-11-11 (derived, dhs-vs-endes-contraste.md §3-vii y Revisión):
+    el perfil de 2013 trae RECH9-RECH11 (salud de adultos y presión arterial, en el
+    módulo de hogar) pero ninguna variable QS7* ni etiqueta de ánimo o depresión.
+    La sección 7 de 2013 no está en el microdato perfilado; falta ver si existe en
+    otro archivo del portal.'
+- id: Q019
+  topic: documentos
+  question: 'Leer los informes metodológicos de DHS (SAR7/SAR14) sobre desplazamiento
+    GPS y confirmar el 1 % rural hasta 10 km: las páginas de DHS dieron 403.'
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+- id: Q020
+  topic: diseño
+  question: ¿Los factores de ponderación HV005/V005 del INEI están normalizados como
+    los de DHS (promedio 1 por encuesta)? DHS advierte que así no sirven para combinar
+    años.
+  owner: inei
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+  resolution: 'Parcial 2026-11-11: lado DHS [V] (dhs-DHSG4-recode7-manual p21; dhs-DHSM4-sampling-manual-dhs6
+    p36 y p38): pesos normalizados, no sirven para totales ni datos combinados. Lado
+    INEI sin saber [C: no leído en la fuente]: falta la suma ponderada por año con
+    un script de marginales. Condiciona Q013. Actualización 2026-12-08 (derived: catalog/modules.csv weight_n_pos, weight_sum_div1e6 y weight_mean_pos; docs/revision/rv04_pesos.csv; reemplaza la de 2026-11-12, que usaba la media con los ceros y concluía «media cercana a 1»; RV-03 y RV-D2). Entre las filas con peso > 0, HV005 (RECH0) y V005 (REC0111) suman el número de esas filas (media 1,0000) en todos los años salvo 2013 (media 1,0136 en HV005 y 1,0070 en V005); en 2009 y 2010 la diferencia es de 1,1 unidades o menos (redondeo): son pesos normalizados tipo DHS. El peso de salud 15+ (CSALUD01) solo está normalizado en 2014; de 2015 a 2024 su media entre los pesos > 0 es 1,025; 1,107; 1,081; 1,039; 1,061; 1,067; 1,112; 1,142; 1,138 y 1,155, y la suma supera al n con peso > 0 y crece con los años. Las fichas técnicas describen los factores como recomposición de la estructura poblacional con peso = factor/1 000 000 pero no dicen si están normalizados ni a qué total (endes-2024-FICHA_TECNICA-ENDES_2024 p11; endes-2015-FICHA_TECNICA_2015 p7-8; endes-2020-FichaTecnica p11-12). Sigue open: a qué total se normaliza el peso 15+ y por qué no desde 2015, y la excepción de 2013: Q038 (pregunta 2 del lote 1, que se reescribe en RV-D7). El estudio decide cómo juntar años (renormalizar por año o usar el peso tal cual): opciones y dirección del sesgo en los spec.yaml de indicators/. Nota 2026-12-13 (lote lateral DHS): el lado DHS queda cerrado con el manual de muestreo releído (dhs-DHSM4-sampling-manual-dhs6 p36 §1.13.5: el factor se cancela en tasas y por eso es nacional; no vale para totales ni datos unidos; p38-39 §1.13.7: fórmula de desnormalización) y la guía DHS-8 (p59: normalización = peso ÷ promedio de los pesos iniciales). La unión de años sigue en Q013. Esta consulta sigue open solo por el peso de salud 15+ y 2013 (Q038).'
+- id: Q021
+  topic: geografía
+  question: ¿Están desplazadas las coordenadas LONGITUDX/LATITUDY de ENDES (Percy
+    lo afirma, sin documento)? Medir, donde existe UBIGEO real (2018-2024), el % de
+    puntos que caen fuera de su distrito y buscar la política de anonimización del
+    INEI.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+  part_of: Q012
+  resolution: 'Nota 2026-11-11: se solapa con Q012 (desplazamiento de coordenadas
+    y política de anonimización); se gestiona como parte de Q012 y no se borra. Avance
+    derived en Q012: la prueba por centroide (77,01-82,42 % mismo distrito) no mide
+    el desplazamiento; falta la prueba por polígonos o el documento del INEI.'
+- id: Q022
+  topic: variables
+  question: ¿La fecha de apertura de la historia de nacimientos (BDD/BMM/BAA) sirve
+    como fecha de entrevista, dado que desde 2018 faltan día y mes de entrevista (HV006,
+    HV016, V006, V016) y de medición (HC17, HC18)? Afecta alinear la ventana de 14
+    días con exposiciones diarias.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+- id: Q023
+  topic: variables
+  question: ¿Hay ajuste de hemoglobina por tabaquismo y qué fórmula de altitud usan
+    las RM de MINSA (RM 363-2022 y RM 251-2024)? En 2024 coexisten HC56/HC57 y HC56A/HC57A.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+- id: Q024
+  topic: documentos
+  question: Conseguir los cuestionarios modelo DHS-7 y DHS-8 (no se descargaron; solo
+    DHS-6) para completar el contraste de fidelidad.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+- id: Q025
+  topic: documentos
+  question: ¿Por qué 2013 y 2014 figuran en DHS como encuestas sin archivos de microdatos?
+    Confirmar desde cuándo ENDES dejó de reportar a DHS (Percy lo afirma desde 2013).
+  owner: dhs
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+  resolution: 'Parcial 2026-11-11 ([V] API DHS, contraste §1 y §4 a1): microdatos
+    de Perú en DHS solo hasta 2012; PE2013DHS y PE2014DHS figuran como completadas,
+    con fecha de publicación y sin archivos; nada posterior a 2014. El motivo y la
+    fecha en que ENDES dejó de reportar no constan en ningún documento leído; el dato
+    de Percy queda [C: dicho por Percy, no verificado en documento]. Nota 2026-12-13 (traspaso de
+    pe-bd-demography, [C: dicho en el paquete de traspaso, sin la carta en esta bóveda]): Percy pidió al DHS los
+    microdatos del Perú y la cuenta solo ofreció 1986-2012; no entregó 2013 ni 2014. Esos microdatos tienen licencia
+    de usuario DHS: no entran a este repo ni a su bóveda. Sigue open.'
+- id: Q026
+  topic: scripts
+  question: Mejorar scripts/dhs_vs_endes.R para reconocer arreglos (V304_01…) y nombres
+    de recodes antiguos; hoy el cruce es solo por nombre y en los módulos perfilados.
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+  resolution: 'Parcial 2026-11-11 (contraste, sección Revisión): el script ya reconoce
+    los arreglos X_NN, los ítems "Sub" y descarta los contenedores _GROUP; CASEID
+    se toma de los registros de mujer. Queda: nombres de recodes anteriores (HV130-HV139,
+    HV248-HV251, HV033/HV043, V033/V043) y comparar códigos además de nombres.
+    Avance 2026-11-12 (sesión C, Sonnet 5.5): scripts/catalog_concordance.R genera
+    catalog/concordance.csv (3724 filas, clave file+variable; conteos de la salida del
+    script: match endes-only 2125, same-name 1463, renamed 136; codes_compare not-compared
+    3713, same 6, differ 5; 28 filas verified). Hecho: (1) los nombres antiguos NO están
+    renombrados: el manual DHS-VI los define (HV033/HV043 p17, HV130-HV139 p20, HV248-HV251
+    p23, V033/V043 p41, M51A p65) aunque el mapa VI/VII no los liste; quedan same-name
+    con file_vs_record=manual-only y se verificaron contra la página (salvo HV139, matiz
+    "más de 2" vs "2+"). (2) renamed = arreglos _NN (132 filas; V304, V304A, V305, V307)
+    y 4 filas con nombres de cuestionario DHS-VII (QHNUMBER, QRESULT, Q452) iguales a un Recode
+    según el apéndice del manual DHS-VII pp. 167-184. (3) Comparación de códigos: solo
+    unas 15 variables traen lista parseable en el manual; el resto not-compared. Queda
+    abierto: comparar códigos con otra fuente (cuestionario modelo DHS), equivalencias
+    semánticas de variables propias de ENDES, REC91/RECH8-11/CSALUD sin registro Recode
+    asignado, la asignación archivo-registro de REC83/REC84DV/REC94/REC95 [C: inferida
+    por nombre], y la verificación de las filas candidate.'
+- id: Q027
+  topic: variables
+  question: 'H11 (diarrea) de 2009 no tiene el código 1 (últimas 24 horas) que sí
+    tiene después: ¿cambio de definición real?'
+  owner: nosotros
+  status: answered
+  opened: '2026-11-11'
+  source: knowledge/facts/dhs-vs-endes-contraste.md
+  resolution: 'No (2026-11-11, derived). catalog/variables/: la etiqueta
+    de valores de H11 en 2009 trae solo 0, 2 y 8; desde 2010 añade 1 = últimas 24
+    horas. profiles/definition_changes.csv marca cambio_codigos solo en 2010 para
+    H11. catalog/levels.csv: en el microdato H11 toma solo 0, 2 y 8 en los 16 años
+    2009-2024 (igual H31). Es un cambio de etiquetado, no de datos ni de definición.'
+- id: Q028
+  topic: geografía
+  question: 'Validar el ubigeo reconstruido de 2009-2017 contra el catálogo oficial
+    de ubigeos del INEI (no se descargó): ¿existen todos los códigos y con qué nombre?
+    Se coordina con el repo pe-inei-ubigeos.'
+  owner: nosotros
+  status: answered
+  opened: '2026-11-11'
+  source: knowledge/derived/ubigeo-por-anio.md
+  resolution: 'Derived (scripts/ubigeo_validar_catalogo.R, 2026-11-11; catalogo de
+    pe-inei-ubigeos, repo local, solo lectura): el UBIGEO reconstruido (HV024+SHPROVIN+SHDISTRI;
+    V024+SPROVIN+SDISTRI) existe en el catalogo en 99,68-100 % de hogares y mujeres
+    por año (2009-2024). Fallas: codigo 120699 (SDISTRI=99, no es un distrito; 0,09-0,32
+    % por año salvo 2013 y 2021-2024), codigos legados reemplazados 160109 y 160114
+    (Loreto; 2009, 2012 y 2014; <0,1 %) y 120609 en 2013 (anterior a su ley de creacion,
+    2015-10-02; 0,09 %: 25 hogares de un conglomerado). Detalle en profiles/ubigeo_validacion_catalogo.csv
+    y ubigeo_validacion_codigos.csv. Pendiente: el catalogo de pe-inei-ubigeos aun
+    no esta publicado ni auditado externamente [C: repo local sin remoto]. Comprobacion
+    2026-11-11 (profiles/ubigeo_distrito99_vs_peso.csv): los registros con distrito
+    99 NO coinciden con peso muestral 0 o ausente: estan todos en el departamento
+    12 (provincia 06), entre 15 y 120 por año y unidad, casi todos con peso positivo
+    (p. ej. 2018: 111 de 120 hogares); los registros con peso 0 (875-3680 hogares
+    por año) casi siempre tienen distrito valido.'
+- id: Q029
+  topic: geografía
+  question: 'En los 6 conglomerados donde la columna UBIGEO (2018-2024) discrepa de
+    la reconstrucción HV024+SHPROVIN+SHDISTRI: ¿cuál acierta?'
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/derived/ubigeo-por-anio.md
+- id: Q030
+  topic: geografía
+  question: ¿Qué tabla de equivalencias usar para llevar los ubigeos de 2009-2024
+    a una base territorial fija (creación de distritos y provincias entre años)?
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/derived/ubigeo-por-anio.md
+- id: Q031
+  topic: geografía
+  question: ¿Por qué las coordenadas de 2010-2017 casi nunca coinciden con las de
+    2018-2024 para el mismo centro poblado, y qué es la longitud de -43,09 vista en
+    2021?
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/derived/ubigeo-por-anio.md
+- id: Q032
+  topic: geografía
+  question: 'Decisión de Percy: política de enlace distrital. Entre 46 y 69 % de los
+    distritos de la muestra tiene un solo conglomerado, así que enlazar por distrito
+    equivale a enlazar por conglomerado: dónde vive el ubigeo, qué nivel mínimo se
+    publica y qué umbral de celda se aplica.'
+  owner: nosotros
+  status: open
+  opened: '2026-11-11'
+  source: knowledge/derived/ubigeo-por-anio.md
+- id: Q033
+  topic: geografía
+  question: '¿Qué es el código 120699 (departamento 12, provincia 06, distrito 99)
+    presente en ENDES 2009-2020 (15-120 registros por año, con peso positivo, ausente
+    en 2013 y 2021-2024)? Hipótesis [C: sin verificar]: categoría residual o zona
+    no delimitada. Consultar a la sesión de pe-inei-ubigeos y al INEI. Hipótesis de
+    la sesión de pe-inei-ubigeos [C: sin verificar; ver pe-inei-ubigeos/docs/investigacion_codigo99_y_datem.md]:
+    área en controversia Mazamari-Pangoa (el código no existe en el Directorio INEI
+    2025 ni en RENIEC). Pruebas agregadas propuestas allí (8, incluida triangulación
+    con el centroide) sin ejecutar; las coordenadas desplazadas hacen débil esa evidencia.'
+  owner: nosotros
+  status: guidance
+  opened: '2026-11-11'
+  source: profiles/ubigeo_distrito99_vs_peso.csv
+  resolution: 'Pruebas A4.1-A4.8 y P0 (scripts/ubigeo_codigo99_pruebas.R, profiles/ubigeo_codigo99_pruebas.csv,
+    2026-11-11, solo agregados) [V hechos; C: interpretacion]: (1) el 99 aparece solo
+    en Junin, provincia 06 (Satipo); ningun otro SHDISTRI/SHPROVIN >= 90 en otros
+    lugares; (2) cubre conglomerados ENTEROS: 100 % de los hogares de cada conglomerado,
+    0 parciales; (3) 1 conglomerado (25 hogares) por año en 2009-2012 y 2014, 5 en
+    2015-2017, 9 en 2018-2019, 8 en 2020, y desaparece desde 2021 (marco CPV 2017);
+    (4) en 2013 el 99 no aparece pero hay 1 conglomerado de 25 hogares con 120609
+    (distrito creado en 2015), con el mismo patron (100 % rural, selva, estrato unico,
+    peso unico): [C: apunta a que en 2013 ese conglomerado se codifico como 09]; 120609
+    y 120699 nunca coinciden en un mismo año (120609 reaparece en 2021 con 15 hogares
+    y 1 conglomerado); (5) nombres de centro poblado (2016-2020) coinciden mas con
+    Pangoa 120606 (50-86 %) que con Mazamari 120604 (6-17 %), aunque casi todo nombre
+    existe en algun CCPP del pais (86-100 %): evidencia debil; (6) coordenadas: desde
+    2014 el conglomerado 99 queda a 0,1-1,4 km (mediana) de un CCPP de Pangoa y a
+    7-40 km de uno de Mazamari; en 2010, 2011 y 2013 queda a 0 km de un CCPP de Pangoa;
+    solo 2012 (1 conglomerado) queda mas cerca de Mazamari (1,7 vs 4,4 km) [corregido
+    2026-11-11: antes se dijo 2010-2012, error de lectura porque la salida ocultaba
+    los ceros]. Control: en conglomerados con distrito real 04 o 06 de Satipo, el
+    CCPP mas cercano es el de su propio distrito en 100 % (mediana 0,2 km; n=16 y
+    47 conglomerados-año), asi que las coordenadas discriminan bien entre ambos en
+    esta zona [C: eso contradice un fuerte desplazamiento aqui; podrian ser coordenadas
+    del propio CCPP]; (7) diseño coherente con el resto de Satipo (rural 68 % vs 77
+    %, selva, pesos de magnitud similar; peso 0 en 7,3 % vs 5,2 %); (8) UBIGEO real
+    (2018-2020) = 120699 en todos los hogares 99 (120, 120 y 112): el INEI lo escribe
+    tal cual. Interpretacion [P, certeza moderada-alta ~75 %]: 99 = conglomerados
+    del ambito de controversia Mazamari-Pangoa, mayormente del lado de Pangoa desde
+    2014; no es ''missing''. No asignable a un solo distrito con seguridad (el de
+    2012 cae mas cerca de Mazamari). No recodificar a NA. P5b (scripts/ubigeo_codigo99_p5b.R,
+    profiles/ubigeo_codigo99_p5b.csv; 9 distritos de Satipo; coordenadas = evidencia
+    debil): los conglomerados 99 de 2010-2017 quedan mas cerca de Pangoa (80-100 %
+    por año; 2012 es la excepcion); en 2018-2020 ~1/3 de los conglomerados 99 (3 de
+    9, 3 de 9, 3 de 8) quedan mas cerca de CCPP de 120609 (Vizcatan del Ene, creado
+    en 2015 desde Pangoa) y 25-29 % de sus nombres coinciden con CCPP de 120609; en
+    pool 2010-2020 (45 conglomerados-año): 64 % mas cerca de Pangoa, 16 % Mazamari,
+    20 % 120609. El 120609 de 2013 (25 hogares) esta a 0 km de un CCPP de Pangoa y
+    a 52 km de los de 120609 (no es el territorio de Vizcatan; si 99 codificado como
+    09, seria area Pangoa). Control: el conglomerado con distrito real 120609 en 2021
+    queda a 1,2 km de un CCPP propio (0 % a < 1 km): las coordenadas no son exactas
+    del CCPP. CONCLUSION P5b [P]: la hipotesis ''territorio que despues fue 120609''
+    NO se descarta del todo; el 99 parece un codigo de area sin delimitar que agrupa
+    conglomerados de Pangoa y, desde 2018, tambien del area que despues fue Vizcatan
+    del Ene, mas algun conglomerado cercano a Mazamari. Certeza de ''area en controversia/no
+    delimitada Mazamari-Pangoa-Vizcatan'' ~70 %; de un distrito unico, baja.'
+- id: Q034
+  topic: diseño
+  question: ¿Cómo se identifican en el microdato 2020-2021 las entrevistas telefónicas
+    (por hogar o por persona) y qué secciones del Cuestionario de Salud se aplicaron
+    por teléfono? El protocolo CSMC ajusta por modo de entrevista.
+  owner: inei
+  status: open
+  opened: '2026-11-12'
+  source: catalog/priority_presence_csmc.csv
+  resolution: 'Parcial 2026-11-12 (derived, catalog/variables/): CSALUD01
+    y RECH0 de 2020 y 2021 no traen ninguna variable que no estuviera en 2019, y ninguna
+    etiqueta menciona teléfono, modalidad o presencial. Complementa Q016. Lote 1 propuesto
+    (F1-6).'
+- id: Q035
+  topic: diseño
+  question: 'El peso de la persona de 15+ del Cuestionario de Salud cambia de nombre:
+    Peso_may15años (2014), PESO15_AJUS (2015), PESO15_AMAS (2016-2022 y 2024) y Peso15_amas
+    (2023). ¿Es el mismo factor con otro nombre o cambia su cálculo? Y HV022 solo
+    está en CSALUD01 en 2014-2015.'
+  owner: inei
+  status: open
+  opened: '2026-11-12'
+  source: catalog/priority_presence_csmc.csv
+  resolution: 'Nombres por año: derived (catalog/variables/). PESO15_AJUS
+    2015 y PESO15_AMAS 2016+ [V] en fichas técnicas (knowledge/facts/diseno-y-pesos.md).
+    Se pregunta junto con Q014 y Q020 en el lote 1 propuesto (F1-6).'
+- id: Q036
+  topic: cuestionario
+  question: 'Pregunta 708 (y 731) de 2022: el cuestionario ofrece la opción EA «centro
+    de salud mental comunitaria», pero el diccionario SPSS de 2022 no la etiqueta y QS708
+    es un texto de letras de respuesta múltiple. ¿Cómo se graba EA en el texto (EA, otro
+    carácter, o se confunde con E + A)? ¿Y dónde caían antes de 2023 el hospital psiquiátrico
+    y el Instituto Nacional de Salud Mental (AA y AB desde 2023)?'
+  owner: nosotros
+  status: open
+  opened: '2026-11-12'
+  source: catalog/qs708_codes.csv; indicators/csmc-tratamiento-minsa/spec.yaml
+  resolution: 'Paso 1 (nosotros): tabular los valores distintos de QS708 y QS731 de 2022
+    (marginal de una sola variable, celdas < 10 ocultas). Si sigue ambiguo, pasa al INEI
+    en un lote posterior. Bloquea la regla de armonización de 708 del estudio (nivel B).'
+- id: Q037
+  topic: cuestionario
+  question: 'ENDES 2020 (y 2021): ¿qué 8 preguntas de la sección 7 «Salud mental» del Cuestionario de Salud
+    se aplicaron en el cuestionario telefónico modificado (la ficha 2020 da 28 presenciales y 8 telefónicas)?
+    ¿Está publicado ese cuestionario telefónico? ¿Por qué QS730 (tratamiento por alcohol) tiene 57 % de perdido
+    de sistema en 2020 frente a 11-15 % en los demás años, si el filtro (pregunta 206) es el mismo?'
+  owner: inei
+  status: open
+  opened: '2026-12-08'
+  source: docs/revision/fase1_revision_esceptica.md (RV-09); endes-2020-FichaTecnica p8-9; endes-2021-FICHA_TECNICA_ENDES_2021 p9
+  resolution: 'Derived (catalog/availability.csv; docs/revision/scripts/rv05_specs.R): QS730 perdido 57.2 % en
+    2020 y 20.5 % en 2021; QS707, QS700A y QS206 entre 2.6 y 7.5 % todos los años. Complementa Q016 y Q034;
+    propuesta de sumarlo a la pregunta 1 del lote 1 (decisión RV-D7).'
+- id: Q038
+  topic: diseño
+  question: 'El factor de la persona de 15 años a más del Cuestionario de Salud está normalizado (suma = n con
+    peso > 0) solo en 2014; de 2015 a 2024 su suma/10^6 supera al número de entrevistados con peso entre 834 y
+    4 853 unidades y la diferencia crece con los años. ¿A qué total se normaliza o calibra? ¿Por qué tiene
+    valores perdidos desde 2017? Y HV005/V005 de 2013 no suman el n entrevistado (media 1.0136 y 1.0070),
+    a diferencia de los demás años: ¿por qué?'
+  owner: inei
+  status: open
+  opened: '2026-12-08'
+  source: docs/revision/fase1_revision_esceptica.md (RV-03); docs/revision/rv04_pesos.csv
+  resolution: 'Derived (docs/revision/scripts/rv04_pesos.R): HV005 y V005 normalizados tipo DHS en 14 de 16
+    años. Las fichas técnicas no dicen a qué se normaliza (endes-2024-FICHA_TECNICA-ENDES_2024 p11). Afina Q020
+    y Q035; propuesta de reemplazar con esto la pregunta 2 del lote 1 (decisión RV-D7).'
+- id: Q039
+  topic: documentación
+  question: 'Los 21 diccionarios PDF que trae cada zip de ENDES 2022 son idénticos byte a byte a los de 2021
+    (sin año en el texto). ¿Existe un diccionario de variables propio de 2022? En particular, ¿documenta la
+    opción EA (centro de salud mental comunitaria) de la pregunta 708 que el cuestionario 2022 ya ofrece?'
+  owner: inei
+  status: open
+  opened: '2026-12-08'
+  source: docs/revision/fase1_revision_esceptica.md (RV-05); manifests/sources.yaml (also_in de endes-2021-dicc-*)
+  resolution: 'Derived: sha256 iguales (scripts/register_dictionary_sources.R). Se relaciona con Q036; puede ir
+    en un lote posterior.'
+- id: Q040
+  topic: diseño
+  question: 'Desde 2015 HV005 toma dos valores dentro de cada conglomerado y los hogares sin niños de 0-5 años tienen
+    siempre el valor mayor (2 a 8 veces), también en el área rural, aunque el Apéndice A dice que en lo rural los
+    segmentos tienen probabilidad igual. ¿Cómo se calculan las probabilidades de inclusión de las viviendas rurales?
+    ¿El estrato de 2015-2017 es departamento x HV022 (HV022 solo trae el área)?'
+  owner: inei
+  status: open
+  opened: '2026-12-08'
+  source: docs/revision/rv16_pesos_cubo.csv; docs/revision/rv16_pesos_conglomerado.csv; inei-2015-ApendiceA_Lib1356 p7
+  resolution: 'Derived: ver knowledge/facts/diseno-muestral-cubo.md §4. Lote 1, piezas A (punto 1) y B (punto 2).'
+- id: Q041
+  topic: variables
+  question: 'Regla del indicador episodio depresivo en los últimos 12 meses (cuadro 1.41 del informe ENT), que usa el
+    bloque QS704A-I. No se ha reproducido.'
+  owner: nosotros
+  status: open
+  opened: '2026-12-08'
+  source: inei-2025-ENT_2025 p20
+  resolution: 'Paso 1 (nosotros): probar las mismas reglas que para 14 días sobre QS704. Paso 2: pregunta al INEI en
+    el lote 1 (pieza B, punto 3c).'
+- id: Q042
+  topic: geografía
+  question: 'Las etiquetas de LONGITUDX/LATITUDY dicen centro poblado (2010-2016) y del conglomerado (2019, 2021-2024),
+    pero en 2016-2024 hay una coordenada por centro poblado salvo 2021 (una por conglomerado). ¿A qué punto corresponden
+    y por qué faltan en 2009 y 2017?'
+  owner: inei
+  status: open
+  opened: '2026-12-08'
+  source: docs/revision/rv17_coordenadas_ccpp.csv; catalog/variables/RECH0.csv
+  resolution: 'Lote 1, pieza B, punto 5.'
+- id: Q043
+  topic: documentos
+  question: '¿Qué años de campo une cada informe del INEI para la mortalidad en la niñez y para la fecundidad por edad?
+    Hace falta para reproducir sus cifras y para no comparar un año suelto con una muestra unida.'
+  owner: nosotros
+  status: open
+  opened: '2026-12-13'
+  source: knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §5; traspaso-pbd-endes-paquete-para-pe-inei-endes §4
+  resolution: 'Parcial 2026-12-13. [V] El informe 2024 calcula la mortalidad en la niñez con ENDES 2023-2024
+    (inei-2024-InformePrincipal_ENDES_2024_Lib2016 p354). El resto viene del traspaso [C: tomado del paquete de
+    pe-bd-demography, no leído en cada informe]: la mortalidad en la niñez une casi siempre dos años (2011-2012 a
+    2023-2024) y los informes 2016 y 2019 reimprimen 2014-2015 y 2017-2018; la fecundidad une dos años en los informes
+    2015-2018 y usa un año desde 2020. Falta leer la nota metodológica de cada informe y fijar la tabla año de
+    informe → años de campo en catalog/.'
+- id: Q044
+  topic: documentos
+  question: 'ENDES continua (2004-2006 y 2007-2008): el archivo «2008» del portal del INEI es el acumulado 2005-2008 y,
+    filtrado a 2007-2008, no reproduce la muestra del informe 2007-2008 ni la del DHS. ¿Por qué faltan entrevistas y
+    cuál es el archivo de referencia?'
+  owner: inei
+  status: open
+  opened: '2026-12-13'
+  source: traspaso-pbd-endes-paquete-para-pe-inei-endes §4 y §6; traspaso-pbd-endes-replica_resumen
+  resolution: 'Derived externo (pe-bd-demography@c11a334): el archivo 2006 del portal (19 090 mujeres, entrevistas
+    de dic-2003 a 2006) es la muestra del informe 2004-2006; el archivo 2008 es el acumulado 2005-2008 (31 911) y,
+    filtrado por año de entrevista 2007-2008, da entre 18 367 y 18 788 mujeres (según el filtro) frente a 22 558 del
+    informe 2007-2008 y del DHS. El archivo acumulado 2003-2008 del DHS sí da 19 090 y 22 558. Fuera del alcance
+    actual del catálogo (2009-2024); entra si se decide ampliar a las rondas anteriores a 2009 (ESTADO, pendiente sin
+    sembrar). Los microdatos del DHS tienen licencia de usuario: no se usan aquí.'
+- id: Q045
+  topic: geografía
+  question: '¿Desde qué informe «Departamento de Lima» excluye a la provincia de Lima (Lima Metropolitana aparte) y
+    desde cuándo «Lima» deja de incluir al Callao? Afecta a toda serie por departamento.'
+  owner: nosotros
+  status: open
+  opened: '2026-12-13'
+  source: inei-2024-InformePrincipal_ENDES_2024_Lib2016 p71; traspaso-pbd-endes-paquete-para-pe-inei-endes §4 y §6
+  resolution: 'Parcial 2026-12-13. [V] En el informe 2024, «Departamento de Lima» comprende las provincias de
+    Barranca, Cajatambo, Canta, Cañete, Huaral, Huarochirí, Huaura, Oyón y Yauyos (inei-2024-InformePrincipal_ENDES_2024_Lib2016
+    p71, nota 2/). [C: tomado del traspaso, no leído en los informes 2013-2020]: esa definición rige desde el informe
+    2020; hasta 2013 «Lima» incluye al Callao; en la base de indicadores del DHS «Lima» incluye al Callao desde
+    2004-2006. Para recortar igual que el informe: UBIGEO en REC0111 y RECH0 desde 2018 (derived, catalog/availability.csv)
+    o HV024 + provincia antes (knowledge/derived/ubigeo-por-anio.md).'
+- id: Q046
+  topic: diseño
+  question: '¿Por qué hay estratos (HV022 dentro de departamento) con un solo conglomerado desde 2021, y cómo calcula
+    el INEI el error de muestreo en ellos: son conglomerados de inclusión forzosa (certeza), se colapsan con otro
+    estrato o se usa otra regla?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: docs/fase2/diag_diseno_rech0.csv (derived, scripts/fase2_diag_diseno.R); docs/fase2/diseno-fase2.md §0.1
+  resolution: 'Sin resolver. derived: con la convención L1-2 (estrato = HV024 × HV022, conglomerado HV001), 2021-2024
+    tienen 17 estratos con una sola UPM en RECH0, con y sin filtrar por peso; 2009-2020 ninguno. Decide la regla del
+    catálogo F2D-1 (puerta fase2-diseno); la ficha técnica 2021-2024 no se ha leído para este punto [C: no leído en la
+    fuente]. Para un lote posterior.'
+- id: Q047
+  topic: pesos
+  question: '¿Qué población objetivo (mujeres de 12 a 49 y de 15 a 49 años; menores de 5 años; personas de 15 o más) y a qué fecha
+    de referencia usa el INEI para el factor de expansión de cada ENDES, para poder desnormalizar los pesos por año con la
+    regla DHS (§1.13.7, `pool_weights = "dhs"`, SB-4)?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: docs/decisions/fase2-sesionB_decisiones.md (SB-4); knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §4; lote 2
+  resolution: 'Sin resolver (sesión C de la fase 2, 2026-12-13). derived [búsqueda de texto en la bóveda]: las 14 fichas técnicas
+    2012-2024 (`endes-*-Ficha*`, `inei-2019-ficha-endes2019`, `inei-2022-FICHA_TECNICA_ENDES_2022`) describen la población objetivo
+    solo en palabras (p. ej. «todas las mujeres de 12 a 49 años de edad», endes-2019-FichaTecnica p2) y los factores de ponderación
+    como el ajuste de la no respuesta sobre la «estructura de la población de referencia» (endes-2019-FichaTecnica p9); ninguna trae
+    una cifra de población (0 coincidencias de números de siete dígitos) y ninguno de los 219 textos de la bóveda menciona
+    proyecciones de población. [C: memoria del modelo] la cifra saldría de las proyecciones de población del INEI por edad y sexo
+    a mitad del periodo de campo; no está en la bóveda ni se ha leído. Mientras tanto `endes_design(pool_weights = "dhs")` exige
+    `target_pop` con nombre por año y no trae valores por defecto. Para el lote 2 al INEI.'
+- id: Q048
+  topic: pesos
+  question: 'Si las poblaciones objetivo salen de las proyecciones del INEI, ¿qué fecha de referencia corresponde (mitad del
+    periodo de campo, 1 de julio del año, fecha de cierre) y cómo se tratan las encuestas de dos años de campo unidos?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: manual de muestreo DHS-6 §1.13.7 (dhs-DHSM4-sampling-manual-dhs6 p38, «hace falta la población a la fecha de la encuesta»)
+  resolution: 'Sin resolver. [V] el manual DHS pide la población a la fecha de la encuesta (p38). Qué fecha usa el INEI no consta
+    en las fichas ni en el informe 2024 (apéndice, p318-319). Depende de Q047. Para el lote 2.'
+- id: Q049
+  topic: fecundidad-mortalidad
+  question: '¿Qué hace el INEI con la fecha de nacimiento de los hijos (B1, B2, B3 de REC21) cuando está incompleta o es
+    inconsistente? (1) Hasta 2016 B10 trae los códigos de imputación del DHS (2-8); desde 2017 vale siempre 1: ¿se dejó de imputar,
+    o el cuestionario en tablet ya no admite fechas incompletas, o se imputa sin marcarlo? (2) En los archivos publicados quedan
+    hijos con B3 perdido (3 en 2015, 2 en 2020, 3 en 2024): ¿se excluyen de las tasas publicadas o se imputan en un archivo interno?
+    (3) En 2024, dos hijos tienen B2 = 12: ¿es el año 2012 escrito con dos dígitos?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'RV2-D2 y RV2-D15 (fase2-revision); dhs-DHSG3-data-editing-imputation-croft-1991 p7-15; dhs-Guide_to_DHS_Statistics_DHS-8
+    p53 y p350; dhs-DHSG4-recode7-manual p11-12; endes-2016-dicc-DICCIONARIO_DE_DATOS_INDIVIDUAL_2016 p11 y diccionarios REC21
+    2019 y 2024 (B10 con códigos de imputación); catalog/availability.csv (B10 constante desde 2017, derived)'
+  resolution: 'Sin resolver. derived (scripts/fase2_b3_sensibilidad.R → docs/fase2/b3_sensibilidad.csv): excluir esos hijos,
+    imputarlos al azar dentro del rango lógico de Croft o ponerlos en sus extremos da la misma TGF y mortalidad neonatal e
+    infantil a la precisión publicada en 2015, 2020 y 2024 (cambio máximo 0,0008 por mil). Para el lote 2.'
+- id: Q050
+  topic: salud-mental
+  question: '¿Cuál es el universo del cuestionario de salud (CSALUD01) en 2015? QSRESULT está perdido en todas las filas de 2015 y el
+    peso de salud mayor que 0 no coincide con QSRESULT = 1 en ningún año (p. ej. 2016: 31 920 con QSRESULT = 1 frente a 32 158 con peso
+    > 0; 2014: 14 241 frente a 27 633). ¿Qué variable define a la persona entrevistada completa en 2015 y por qué hay personas con
+    peso > 0 y QSRESULT distinto de 1?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'RV2-D12 (fase2-revision); derived: scripts/fase2_qsresult_peso.R → docs/fase2/qsresult_peso.csv (conteos por año, QSRESULT y
+    peso; celdas < 10 enmascaradas)'
+  resolution: 'Sin resolver. Mientras tanto las cinco funciones CSMC excluyen 2015 con un mensaje y se detienen con n = 0.'
+- id: Q051
+  topic: salud-mental
+  question: 'En CSALUD01 2020 y 2021, entre quienes responden sí a QS703, una parte grande tiene los ítems QS704A-I en 9 (perdido de
+    usuario): 7 575 de 12 335 en 2020 y 1 120 de 10 062 en 2021, frente a 0 en 2019. ¿Se dejó de aplicar la pregunta 704 en parte de la
+    muestra (p. ej. entrevista telefónica por la pandemia) y cómo trata el INEI a esas personas en sus indicadores?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'RV2-D13 (fase2-revision); derived: scripts/fase2_validar_boveda.R → docs/fase2/validacion_boveda.csv'
+  resolution: 'Sin resolver. La brecha informa n_missing_704 (RV2-D7); la falla está registrada como esperada en docs/fase2/validacion_esperadas.csv.'
+- id: Q052
+  topic: replicas
+  question: 'Cuadro B.2.33 del Informe principal ENDES 2024 (p353): las filas Total, Urbana y Rural imprimen error estándar, error relativo e intervalo
+    inconsistentes entre sí (Total: V 1,760, EE 0,030, error relativo 1,700, IC 1,830-1,920; Urbana: IC 1,600-2,210; Rural: IC 3,010-2,150, con límite
+    inferior mayor que el superior). Además todas las cifras terminan en 0 aunque se imprimen con tres decimales. ¿Cuáles son los valores correctos
+    de EE e IC, y con cuántos decimales se calculan?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'S1 de la fase 3; derived: scripts/fase3_objetivos.R → docs/fase3/replicas/objetivos.csv; página 353 del visor, revisada sobre la imagen'
+  resolution: 'Sin resolver. TGF 2024: el paquete da V 1,7636 y EE 0,0339 (docs/fase3/replicas/resultado.csv).'
+- id: Q053
+  topic: replicas
+  question: 'Cuadros B.2.34 a B.2.36 (mortalidad neonatal, posneonatal e infantil, 2023-2024, 5 años previos; p354-356): los tres imprimen el mismo error
+    estándar 1,620, aunque los errores relativos implican 1,62; 1,65 y 1,63. ¿Cómo calcula el INEI el EE de la mortalidad con dos años de muestra
+    unidos (jackknife, estratos, UPM por año)? El paquete da 1,00; 0,93 y 1,37. Además, la nota 4/ del cuadro-resumen lista «2009-2011» sin decir a qué
+    columnas corresponde: ¿qué años de muestra tiene cada columna 2009-2011, 2016 y 2019?'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'S1 de la fase 3; derived: docs/fase3/replicas/resultado.csv; Informe principal ENDES 2024 p29 y p34 (nota 4/)'
+  resolution: 'Sin resolver. Las estimaciones puntuales de 2023-2024 coinciden (7; 6; 13 por mil); el EE y el IC no.'
+- id: Q054
+  topic: salud-mental
+  question: '¿Qué universo usa el INEI para el «episodio depresivo en los últimos 14 días» (Cuadro 1.40 de los informes ENT)? Con QSRESULT = 1 el paquete da
+    2,65 % en 2014 (INEI: 2,9), 3,77 (3,7) en 2016 y 3,23 (3,3) en 2021; sin ese filtro las diez cifras 2014-2024 caen dentro de la tolerancia
+    [derived, post hoc]. El INEI imprime 31 970 casos sin ponderar en 2023 y 31 304 en 2024 (paquete: 31 534 y 30 761). Relacionada con Q050.'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'S1 de la fase 3; derived: scripts/fase3_replicas.R y scripts/fase3_replicas_diag3.R → docs/fase3/replicas/diagnostico_inei_perdidos.csv'
+  resolution: 'Sin resolver. La medida `inei` queda en E2 con discrepancy (S1-3).'
+- id: Q055
+  topic: salud-mental
+  question: '¿Publica el INEI (o puede dar) cifras anuales de tratamiento por depresión en los últimos 12 meses (pregunta 707), de lugar de atención (708),
+    de tratamiento por consumo de alcohol (730-731) y de brecha de tratamiento? Los informes ENT 2018-2025 de la bóveda solo publican episodio
+    depresivo (14 días y 12 meses) y trastorno por consumo de alcohol.'
+  owner: INEI
+  status: open
+  opened: '2026-12-13'
+  source: 'S1 de la fase 3; derived: lectura de las secciones 1.7 de los informes ENT 2018-2025 (bóveda)'
+  resolution: 'Sin resolver. Cuatro indicadores de CSMC sin cifra oficial para replicar (S1-4).'

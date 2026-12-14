@@ -1,0 +1,44 @@
+# CI sin boveda (EMP-9): pruebas y R CMD check del paquete R sobre los datos sinteticos. No toca microdatos.
+# catalog_check.R --sin-boveda corre aqui las reglas que no leen la boveda (R20, R21 de fuentes y R22 se omiten y se corren en local; EMP-9, S3 de la fase 3).
+name: r-ci
+on:
+  push:
+    branches: [main]
+    paths: ["r/**", "indicators/**", "catalog/**", "scripts/catalog_*.R", "config/**", "manifests/**", "learn/**", ".github/workflows/r-ci.yml"]
+  pull_request:
+    paths: ["r/**", "indicators/**", "catalog/**", "scripts/catalog_*.R", "config/**", "manifests/**", "learn/**"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      _R_CHECK_FORCE_SUGGESTS_: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with: {use-public-rspm: true}
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          working-directory: r
+          extra-packages: any::rcmdcheck, any::devtools, pointblank@0.12.4
+      - name: Pruebas (devtools::test)
+        run: Rscript -e 'devtools::test("r", stop_on_failure = TRUE)'
+      - name: R CMD check
+        run: Rscript -e 'rcmdcheck::rcmdcheck("r", args = c("--no-manual"), error_on = "warning", check_dir = "check")'
+      - name: catalog_check sin boveda (EMP-9)
+        run: |
+          Rscript -e 'install.packages(c("yaml"), repos = "https://packagemanager.posit.co/cran/__linux__/jammy/latest")'
+          Rscript scripts/catalog_check.R --sin-boveda
+  sitio:
+    # Renderiza learn/ sobre la boveda sintetica (sin microdatos). No publica nada (GitHub Pages llega en S6, con el repo publico).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with: {use-public-rspm: true}
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          working-directory: r
+          extra-packages: any::rmarkdown, any::pkgload, pointblank@0.12.4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render del sitio
+        run: quarto render learn

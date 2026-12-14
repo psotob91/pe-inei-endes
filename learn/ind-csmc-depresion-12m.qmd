@@ -1,0 +1,40 @@
+---
+title: "csmc-tratamiento-depresion-12m: tratamiento por depresion en 12 meses"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+Indicador `csmc-tratamiento-depresion-12m` (`indicators/csmc-tratamiento-depresion-12m/spec.yaml`, nivel E2). Los valores de esta pagina salen de los datos sinteticos.
+
+## 1. Proposito y firma
+
+`endes_ind_csmc_tratamiento_depresion_12m(year, vault, code8)` devuelve, por año, la proporcion de personas de 15+ con Cuestionario de Salud completo que declaran tratamiento por depresion en 12 meses (`QS707 == 1`), con EE e IC (t de los gl del diseño, F2D-3). `code8` (no sabe) lo fija el estudio. El codigo 9 se excluye y se cuenta en `n_missing` (SC-2).
+
+## 2. Ejemplos (calculables a mano)
+
+En 2019 hay seis personas completas con pesos 1,1 0,9 1,3 0,7 1,0 1,0 (suman 6,0) y `QS707` = 1, 2, 1, 8, 2, 2. Con `code8 = "no"`: (1,1 + 1,3) / 6,0 = **0,4**. Con `"exclude"`: 2,4 / 5,3 = **0,4528**. La septima persona esta incompleta (peso 2) y no entra.
+
+## 3. Pseudocodigo
+
+1. Leer `QS707` y unir HV022 y HV024. 2. Numerador `QS707 == 1`; 9 es perdido; 8 segun `code8`. 3. Universo `QSRESULT == 1` con `subset()` sobre el diseño. 4. Estimar la media del 0/1.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2019; code8 <- "no"
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/ind_csmc_depresion_12m.R
+```
+
+## 5. Empaquetado
+
+```{r}
+suppressWarnings(suppressMessages(endes_ind_csmc_tratamiento_depresion_12m(2019, vault, code8 = "no")))[, 1:min(8, ncol(suppressWarnings(suppressMessages(endes_ind_csmc_tratamiento_depresion_12m(2019, vault, code8 = "no")))))]
+```
+
+La prueba `r/tests/testthat/test-ind-*.R` comprueba que la funcion y el paso a paso dan la misma estimacion y el mismo error estandar.

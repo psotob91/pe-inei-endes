@@ -1,0 +1,73 @@
+year,module_code,file,file_physical,pos,variable,variable_original,label,type,codes,na_spss
+2009,65,RECH8,RECH8.SAV,1,HHID,HHID,Identificación de caso,character,"",""
+2009,65,RECH8,RECH8.SAV,2,SH73,SH73,Hogar usa insecticidas para controlar mosquitos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,3,SH74A,SH74A,Cuando aplica insecticida usa: bolsas plásticas,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,4,SH74B,SH74B,Cuando aplica insecticida usa: guantes,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,5,SH74C,SH74C,Cuando aplica insecticida usa: protector para ojos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,6,SH74D,SH74D,Cuando aplica insecticida usa: manga larga,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,7,SH74E,SH74E,Cuando aplica insecticida usa: pantalón largo,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,8,SH74F,SH74F,Cuando aplica insecticida usa: pañuelo alrededor de boca,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,9,SH74G,SH74G,Cuando aplica insecticida usa: mascara para respirar,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,10,SH74H,SH74H,Cuando aplica insecticida usa: botas o zapatos. cerrados,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,11,SH74X,SH74X,Cuando aplica insecticida usa: otro,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,12,SH74Y,SH74Y,Cuando aplica insecticida no usa protección,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,13,SH74Z,SH74Z,Cuando aplica pesticida no sabe que se usa,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,14,SH75,SH75,Lugar donde son almacenados los pesticidas o insecticidas,haven_labelled_spss,1=Dormitorio/cocina; 2=Otro lugar dentro de la vivienda; 3=Fuera de la vivienda; 4=No almacena; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,15,SH76A,SH76A,"Tiene: lejía, ácido muriático, creso",haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,16,SH76B,SH76B,Tiene: veneno para roedores,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,17,SH76C,SH76C,Tiene: pintura,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,18,SH76D,SH76D,Tiene: preservantes de madera. pegamentos,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,19,SH76E,SH76E,"Tiene: aceite, gasolina, otro combustible",haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,20,SH76F,SH76F,Tiene: líquido para frenos,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,21,SH77A,SH77A,Alguien en casa: repara vehículos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,22,SH77B,SH77B,Alguien en casa: recicla baterías de carro,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,23,SH77C,SH77C,"Alguien en casa: vende combustibles (gasolina, aceite)",haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,24,SH77D,SH77D,Alguien en casa: trabaja con metales,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,25,SH77E,SH77E,Alguien en casa: tiñe tejidos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,26,SH77F,SH77F,Alguien en casa: trabaja en joyería usando productos químicos,haven_labelled_spss,0=No; 1=Sí; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,27,SH78,SH78,Algún miembro del hogar fuma,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,28,SH79,SH79,Fuma dentro del hogar,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,29,SH80,SH80,Veces al día que fuma dentro del hogar,haven_labelled_spss,1=+4 veces al Día; 2=1-3 veces al Día; 3=No es todos los días; 8=NS,vals:9
+2009,65,RECH8,RECH8.SAV,30,SH113A,SH113A,Almacena agua en recipiente cubierto con caño o válvula,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,31,SH113B,SH113B,Almacena agua en recipiente cubierto sin caño o válvula,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,32,SH113C,SH113C,Almacena agua en recipiente descubierto,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,33,SH113D,SH113D,Almacena agua en jarra cubierta,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,34,SH113E,SH113E,Almacena agua en jarra descubierta,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,35,SH113Z,SH113Z,Almacena agua en: no observado,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,36,SH113X,SH113X,Almacena agua en otro recipiente,haven_labelled_spss,0=No; 1=Sí,vals:9
+2009,65,RECH8,RECH8.SAV,37,SH115,SH115,Pudo observar donde tiene guardado los insecticidas o pesticidas,haven_labelled,1=Todos los envases cerrados; 2=Solo algunos en envases cerrados; 3=Todos en envases abiertos; 4=No tiene en el momento; 5=No observó,""
+2009,65,RECH8,RECH8.SAV,38,SH117,SH117,Pudo observar donde tiene guardado los productos tóxicos,haven_labelled,1=Todos los envases cerrados; 2=Solo algunos en envases cerrados; 3=Todos en envases abiertos; 4=No tiene en el momento; 5=No observó,""
+2009,65,RECH8,RECH8.SAV,39,SH119A,SH119A,Pudo observar lugar para lavado de manos,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,40,SH119B,SH119B,Observación de lugar para lavarse las manos con: cañería,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,41,SH119C,SH119C,Observación de lugar para lavarse las manos con: jabón,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,42,SH119D,SH119D,Observación de lugar para lavarse las manos con: otro limpiador de mano,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,43,SH119E,SH119E,Observación de lugar para lavarse las manos con: baño tina o cubo,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,44,SH119F,SH119F,Observación de lugar para lavarse las manos con: toalla limpia,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,45,SH121A,SH121A,Pudo observar el baño,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,46,SH121B,SH121B,"Observación del baño: restos de materia fecal: inodoro, asiento, piso y/o paredes",haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,47,SH121C,SH121C,Observación del baño: recipiente con tapa para basura,haven_labelled,0=No; 1=Sí,""
+2009,65,RECH8,RECH8.SAV,48,SH121D,SH121D,Observación del baño: presencia de moscas,haven_labelled,0=No; 1=Sí,""
+2011,64,RECH8,RECH8.sav,1,HHID,HHID,Case Identification,character,"",""
+2011,64,RECH8,RECH8.sav,2,SH81A,SH81A,"Do you have: bleach, muriatico acid",haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH8,RECH8.sav,3,SH81B,SH81B,Do you have: poison for rodents,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH8,RECH8.sav,4,SH81C,SH81C,Do you have: paints,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH8,RECH8.sav,5,SH81D,SH81D,"Do you have: preserve of wood,paste, thinner",numeric,"",""
+2011,64,RECH8,RECH8.sav,6,SH81E,SH81E,"Do you have: oil, gasoline, other combustibles",haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH8,RECH8.sav,7,SH81F,SH81F,Do you have: brake liquids,haven_labelled_spss,0=No; 1=Yes,vals:9
+2011,64,RECH8,RECH8.sav,8,SH81G,SH81G,Do you have: Articles with Hg or Pb,numeric,"",""
+2012,64,RECH8,RECH8.sav,1,HHID,HHID,Identificación del hogar,character,"",""
+2012,64,RECH8,RECH8.sav,2,SH81A,SH81A,"Este hogar tiene: Acido muriatico, creso u otro similar",haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,3,SH81B,SH81B,Este hogar tiene: Veneno para ratas,haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,4,SH81C,SH81C,Este hogar tiene: Pinturas barnices,haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,5,SH81D,SH81D,"Este hogar tiene: Preservantes de madera, pegamento, tiner u otros solventes",haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,6,SH81E,SH81E,"Este hogar tiene: GAsolina , petroleo u otro",haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,7,SH81F,SH81F,"Este hogar tiene: Aceite, liquido de frenos, hidraulico, limpiador de motor para vehiculo",haven_labelled_spss,0=No; 1=Si,vals:9
+2012,64,RECH8,RECH8.sav,8,SH81G,SH81G,Este hogar tiene: Articulos que contienen mercurio o plomo,haven_labelled_spss,0=No; 1=Si,vals:9
+2013,64,RECH8,RECH8.sav,1,HHID,HHID,Case Identification,character,"",""
+2013,64,RECH8,RECH8.sav,2,SH81A,SH81A,"Do you have: bleach, muriatico acid",haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH8,RECH8.sav,3,SH81B,SH81B,Do you have: poison for rodents,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH8,RECH8.sav,4,SH81C,SH81C,Do you have: paints,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH8,RECH8.sav,5,SH81D,SH81D,"Do you have: preserve of wood,paste, thinner",numeric,"",""
+2013,64,RECH8,RECH8.sav,6,SH81E,SH81E,"Do you have: oil, gasoline, other combustibles",haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH8,RECH8.sav,7,SH81F,SH81F,Do you have: brake liquids,haven_labelled_spss,0=No; 1=Yes,vals:9
+2013,64,RECH8,RECH8.sav,8,SH81G,SH81G,Do you have: Articles with Hg or Pb,numeric,"",""

@@ -1,0 +1,66 @@
+type: agent
+tbl: ~getOption("peineiendes.validation_table")
+tbl_name: tgf
+label: Validacion de la tasa global de fecundidad (reglas del repo; sin extractos
+  de filas)
+lang: en
+locale: en
+actions:
+  warn_count: 1.0
+  stop_count: 10.0
+steps:
+- col_exists:
+    columns: vars(CASEID)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V005)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V008)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V011)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V012)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_exists:
+    columns: vars(V015)
+    label: 'columnas de REC0111 para las tasas [V: catalog/availability.csv]'
+- col_vals_gt:
+    columns: vars(V005)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'F2D-6: toda mujer con entrevista completa (V015 = 1) tiene V005 mayor
+      que 0 [V: knowledge/facts/fecundidad-mortalidad-ninez-dhs.md §5]'
+- col_vals_between:
+    columns: vars(V012)
+    left: 12.0
+    right: 49.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'F2D-7: edad de 12 a 49 en cualquier año [V: catalog/availability.csv;
+      12-14 solo desde 2018]'
+- col_vals_between:
+    columns: vars(V012)
+    left: 15.0
+    right: 49.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1, YEAR <= 2017)
+    label: 'F2D-7: hasta 2017 la edad es de 15 a 49 [V: catalog/availability.csv]'
+- col_vals_gt:
+    columns: vars(V008)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'V008 (fecha de entrevista, CMC) no puede faltar [V: guia DHS-8 p346 seccion
+      8.4]'
+- col_vals_not_null:
+    columns: vars(V011)
+    preconditions: ~. %>% dplyr::filter(V015 == 1)
+    label: 'V011 (fecha de nacimiento de la mujer, CMC) presente en entrevistadas
+      [V: guia DHS-8 p210 seccion 5.2]'
+- col_vals_gt:
+    columns: vars(D_V008_V011)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(V015 == 1, !is.na(V011)) %>% dplyr::mutate(D_V008_V011 = V008 - V011)
+    na_pass: false
+    label: 'RV2-D13: la mujer nace antes de la entrevista: V008 - V011 mayor que 0 [V: guia DHS-8
+      p210 seccion 5.2]'

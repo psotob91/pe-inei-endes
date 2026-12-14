@@ -1,0 +1,46 @@
+---
+title: "tgf: tasa global de fecundidad"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+```{r}
+# Con 4 conglomerados el jackknife se detiene (al quitar uno, un grupo de edad queda sin expuestos: RV2-D4). Esta pagina usa
+# la boveda de ejemplo con las mujeres y sus hijos copiados en 3 juegos de conglomerados: las tasas no cambian.
+vault <- endes_example_vault(copies = 3L)
+```
+
+Indicador `tgf` (`indicators/tgf/spec.yaml`, nivel E2). Los valores de esta pagina salen de los datos sinteticos.
+
+## 1. Proposito y firma
+
+`endes_ind_tgf(year, vault, variance = "jk1", pool_weights = "none", target_pop = NULL, b3_missing = "stop")`: hijos por mujer = 5 × la suma de las tasas por edad (15-19 a 45-49), con nacimientos y años-mujer de los 36 meses previos **sin el mes de la entrevista** (guia DHS-8 p210-212). Error por jackknife de un conglomerado menos, sin estratos (SB-1), centrado en la estimacion completa como el DHS (manual p89) y el INEI 2024 (p319) (RV2-D1). Si una replica no da tasa finita la funcion se detiene (RV2-D4); un `B3` perdido tambien, salvo `b3_missing = "exclude"` (temporal, RV2-D2).
+
+## 2. Ejemplos (calculables a mano)
+
+Una mujer de 20 años y 6 meses (`V008 - V011 = 246`) tiene en los meses 1-36 edades de 210 a 245 meses: 30 meses en 15-19 y 6 en 20-24, es decir **2,5 y 0,5 años-mujer**. Un hijo nacido 10 meses antes, de madre de 356 meses, cuenta en 25-29.
+
+## 3. Pseudocodigo
+
+1. Mujeres entrevistadas con `V008` y `V011`. 2. Exposicion por grupo. 3. Nacimientos por grupo de la madre al nacer (REC21 por `CASEID`). 4. Pesos y conglomerados. 5. Jackknife con los totales ponderados por conglomerado (RV2-D14; el paso a paso usa `survey::withReplicates` y la prueba comprueba que dan lo mismo): TGF = 5 × Σ tasas.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2019
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/ind_tgf.R
+```
+
+## 5. Empaquetado
+
+```{r}
+suppressWarnings(suppressMessages(endes_ind_tgf(2019, vault)))[, 1:min(8, ncol(suppressWarnings(suppressMessages(endes_ind_tgf(2019, vault)))))]
+```
+
+La prueba `r/tests/testthat/test-ind-*.R` comprueba que la funcion y el paso a paso dan la misma estimacion y el mismo error estandar.

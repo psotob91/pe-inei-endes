@@ -1,0 +1,59 @@
+stratum,i,year,file,variable,q_number,source_id,page,kind,check,n_h,k
+CSALUD01 2014,1,2014,CSALUD01,QS25AG,25,endes-2014-CuestionarioSalud,3,direct,ok: grado de estudios,53,5
+CSALUD01 2014,2,2014,CSALUD01,QS704PRV,704,endes-2014-CuestionarioSalud,14,direct,ok: recuerde en los ultimos 12 meses,53,5
+CSALUD01 2014,3,2014,CSALUD01,QS731AM,731A,endes-2014-CuestionarioSalud,17,direct,ok: hora de termino,53,5
+CSALUD01 2014,4,2014,CSALUD01,QS704E,704,endes-2014-CuestionarioSalud,14,direct,ok: recuerde en los ultimos 12 meses,53,5
+CSALUD01 2014,5,2014,CSALUD01,QS25N,25,endes-2014-CuestionarioSalud,3,direct,ok: grado de estudios,53,5
+CSALUD01 2019,6,2019,CSALUD01,QS107,107,endes-2019-CuestionarioSalud,5,direct,ok: glucosa,52,5
+CSALUD01 2019,7,2019,CSALUD01,QS700B,700,endes-2019-CuestionarioSalud,15,direct,ok: ultimos 14 dias,52,5
+CSALUD01 2019,8,2019,CSALUD01,QS702,702,endes-2019-CuestionarioSalud,15,direct,ok: dificultado,52,5
+CSALUD01 2019,9,2019,CSALUD01,QSRESULT,"",endes-2019-DiccionarioSalud_-_CSALUD01,1,derived,ok: variable listada en el diccionario del año,52,5
+CSALUD01 2019,10,2019,CSALUD01,QS26,26,endes-2019-CuestionarioSalud,3,direct,ok: seguro de salud,52,5
+CSALUD01 2024,11,2024,CSALUD01,QS708_H,708,endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024,16,direct,ok: donde recibio tratamiento,74,7
+CSALUD01 2024,12,2024,CSALUD01,PESO15_AMAS,"",endes-2024-Diccionario_-_CSALUD01,11,derived,ok: variable listada en el diccionario del año,74,7
+CSALUD01 2024,13,2024,CSALUD01,QS700E,700,endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024,14,direct,ok: ultimos 14 dias,74,7
+CSALUD01 2024,14,2024,CSALUD01,QS708_I,708,endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024,16,direct,ok: donde recibio tratamiento,74,7
+CSALUD01 2024,15,2024,CSALUD01,QS206,206,endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024,6,direct,ok: consumido alguna bebida,74,7
+CSALUD01 2024,16,2024,CSALUD01,QSSEXO,"",endes-2024-Diccionario_-_CSALUD01,1,derived,ok: variable listada en el diccionario del año,74,7
+CSALUD01 2024,17,2024,CSALUD01,QS704A,704,endes-2024-CUESTIONARIO_DE_SALUD_ENDES_2024,15,direct,ok: recuerde en los ultimos 12 meses,74,7
+CSALUD01 2015,18,2015,CSALUD01,QS412C,412,endes-2015-CUESTIONARIO_DE_SALUD_2015,13,direct,ok: papanicola,48,4
+CSALUD01 2015,19,2015,CSALUD01,QS704G,704,endes-2015-CUESTIONARIO_DE_SALUD_2015,18,direct,ok: recuerde en los ultimos 12 meses,48,4
+CSALUD01 2015,20,2015,CSALUD01,QS731X,731,endes-2015-CUESTIONARIO_DE_SALUD_2015,20,direct,ok: donde recibio tratamiento,48,4
+CSALUD01 2015,21,2015,CSALUD01,QS704H,704,endes-2015-CUESTIONARIO_DE_SALUD_2015,18,direct,ok: recuerde en los ultimos 12 meses,48,4
+CSALUD01 2016,22,2016,CSALUD01,QS707,707,endes-2016-CUESTIONARIO_DE_SALUD_2016,16,direct,ok: recibido tratamiento,48,4
+CSALUD01 2016,23,2016,CSALUD01,QS704I,704,endes-2016-CUESTIONARIO_DE_SALUD_2016,16,direct,ok: recuerde en los ultimos 12 meses,48,4
+CSALUD01 2016,24,2016,CSALUD01,QS26,26,endes-2016-CUESTIONARIO_DE_SALUD_2016,3,direct,ok: seguro de salud,48,4
+CSALUD01 2016,25,2016,CSALUD01,QS700I,700,endes-2016-CUESTIONARIO_DE_SALUD_2016,15,direct,ok: ultimos 14 dias,48,4
+CSALUD01 2017,26,2017,CSALUD01,QS700B,700,endes-2017-CuestionarioSalud,15,direct,ok: ultimos 14 dias,48,4
+CSALUD01 2017,27,2017,CSALUD01,QS101,101,endes-2017-CuestionarioSalud,5,direct,ok: presion arterial,48,4
+CSALUD01 2017,28,2017,CSALUD01,QS208,208,endes-2017-CuestionarioSalud,7,direct,ok: 12 meses,48,4
+CSALUD01 2017,29,2017,CSALUD01,QS704G,704,endes-2017-CuestionarioSalud,16,direct,ok: recuerde en los ultimos 12 meses,48,4
+CSALUD01 2018,30,2018,CSALUD01,QS704H,704,endes-2018-CuestionarioSalud,16,direct,ok: recuerde en los ultimos 12 meses,49,5
+CSALUD01 2018,31,2018,CSALUD01,QS25AG,25,endes-2018-CuestionarioSalud,3,direct,ok: grado de estudios,49,5
+CSALUD01 2018,32,2018,CSALUD01,QS704T,704,endes-2018-CuestionarioSalud,16,direct,ok: recuerde en los ultimos 12 meses,49,5
+CSALUD01 2018,33,2018,CSALUD01,QS700A,700,endes-2018-CuestionarioSalud,15,direct,ok: ultimos 14 dias,49,5
+CSALUD01 2018,34,2018,CSALUD01,QS25BB,25B,endes-2018-CuestionarioSalud,4,direct,ok: antepasados,49,5
+CSALUD01 2020,35,2020,CSALUD01,QS704F,704,endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020,16,direct,ok: recuerde en los ultimos 12 meses,46,4
+CSALUD01 2020,36,2020,CSALUD01,QS706,706,endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020,16,direct,ok: dificultado,46,4
+CSALUD01 2020,37,2020,CSALUD01,QS25AA,25A,endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020,2,direct,ok: lengua materna,46,4
+CSALUD01 2020,38,2020,CSALUD01,QS101,101,endes-2020-CUESTIONARIO_DE_SALUD_ENDES_2020,4,direct,ok: presion arterial,46,4
+CSALUD01 2021,39,2021,CSALUD01,QS700G,700,endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021,15,direct,ok: ultimos 14 dias,46,4
+CSALUD01 2021,40,2021,CSALUD01,QS411,411,endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021,11,direct,ok: papanicola,46,4
+CSALUD01 2021,41,2021,CSALUD01,QS704B,704,endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021,16,direct,ok: recuerde en los ultimos 12 meses,46,4
+CSALUD01 2021,42,2021,CSALUD01,QS100,100,endes-2021-CUESTIONARIO_DE_SALUD_ENDES_2021,4,direct,ok: presion arterial,46,4
+CSALUD01 2022,43,2022,CSALUD01,QS25AA,25A,endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022,2,direct,ok: lengua materna,46,4
+CSALUD01 2022,44,2022,CSALUD01,QS704G,704,endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022,16,direct,ok: recuerde en los ultimos 12 meses,46,4
+CSALUD01 2022,45,2022,CSALUD01,QS411,411,endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022,11,direct,ok: papanicola,46,4
+CSALUD01 2022,46,2022,CSALUD01,QS707,707,endes-2022-CUESTIONARIO_DE_SALUD_ENDES_2022,16,direct,ok: recibido tratamiento,46,4
+CSALUD01 2023,47,2023,CSALUD01,QS708_EA,708,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,16,direct,ok: donde recibio tratamiento,73,7
+CSALUD01 2023,48,2023,CSALUD01,QS700F,700,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,14,direct,ok: ultimos 14 dias,73,7
+CSALUD01 2023,49,2023,CSALUD01,QS210,210,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,6,direct,ok: 30 dias,73,7
+CSALUD01 2023,50,2023,CSALUD01,QS704F,704,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,15,direct,ok: recuerde en los ultimos 12 meses,73,7
+CSALUD01 2023,51,2023,CSALUD01,QS101,101,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,4,direct,ok: presion arterial,73,7
+CSALUD01 2023,52,2023,CSALUD01,QS706,706,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,15,direct,ok: dificultado,73,7
+CSALUD01 2023,53,2023,CSALUD01,QS708_AA,708,endes-2023-CUESTIONARIO_DE_SALUD_ENDES_2023,16,direct,ok: donde recibio tratamiento,73,7
+RECH0 2014,54,2014,RECH0,HV022,"",endes-2014-DiccionarioSalud,49,frame,ok: variable listada en el diccionario del año,4,1
+RECH0 2019,55,2019,RECH0,HV040,"",endes-2019-DiccionarioHogar_-_RECH0,2,frame,ok: variable listada en el diccionario del año,5,1
+RECH0 2024,56,2024,RECH0,HV022,"",endes-2024-Diccionario_-_RECH0,2,frame,ok: variable listada en el diccionario del año,5,1
+RECH23 2014,57,2014,RECH23,HV270,"",endes-2014-Diccionario_Hogar,14,derived,ok: variable listada en el diccionario del año,5,1
+RECH23 2019,58,2019,RECH23,HV271,"",endes-2019-DiccionarioHogar_-_RECH23,7,derived,ok: variable listada en el diccionario del año,5,1

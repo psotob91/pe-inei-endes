@@ -1,0 +1,11 @@
+indicator,variante,grupo_ue,filas,pasa,puntual_pasa_EE_no,no_pasa,sin_par,max_abs_d_est,max_abs_d_se
+csmc-tratamiento-depresion-12m,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2014-2020 (sin UPM únicas),12,12,0,0,0,3.60822483003176e-16,4.22838847269347e-17
+csmc-tratamiento-depresion-12m,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2021-2024 (17 estratos con una UPM),8,8,0,0,0,3.53883589099269e-16,5.24753851482984e-17
+csmc-brecha-tratamiento,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2014-2020 (sin UPM únicas),48,48,0,0,0,2.66453525910038e-15,2.1163626406917e-16
+csmc-brecha-tratamiento,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2021-2024 (17 estratos con una UPM),32,32,0,0,0,3.5527136788005e-15,1.0321604682062e-16
+csmc-tratamiento-alcohol,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2014-2020 (sin UPM únicas),24,24,0,0,0,4.97648797170847e-17,5.14453930844372e-17
+csmc-tratamiento-alcohol,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2021-2024 (17 estratos con una UPM),16,16,0,0,0,4.77048955893622e-17,4.85722573273506e-17
+csmc-tratamiento-minsa,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2014-2020 (sin UPM únicas),36,36,0,0,0,6.66133814775094e-16,2.53269627492614e-16
+csmc-tratamiento-minsa,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2021-2024 (17 estratos con una UPM),24,24,0,0,0,1.66533453693773e-15,1.17961196366423e-16
+csmc-sintomas-depresivos-9items,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2014-2020 (sin UPM únicas),24,24,0,0,0,3.46389583683049e-14,3.67761376907083e-16
+csmc-sintomas-depresivos-9items,Taylor; R con adjust.domain.lonely = FALSE (equivale a Stata),2021-2024 (17 estratos con una UPM),16,16,0,0,0,3.73034936274053e-14,2.63677968348475e-16

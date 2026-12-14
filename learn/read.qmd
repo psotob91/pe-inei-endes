@@ -1,0 +1,45 @@
+---
+title: "endes_read: leer un modulo"
+---
+
+```{r}
+#| include: false
+source("_setup.R")
+```
+
+## 1. Proposito y firma
+
+`endes_read(year, file, vars, vault)` lee un archivo de un modulo de la ENDES desde la boveda local y devuelve
+un `data.table` con `YEAR`, nombres en MAYUSCULAS y solo las variables pedidas. Nunca escribe en la boveda.
+
+## 2. Ejemplos (calculables a mano)
+
+- RECH0 2019 tiene 8 hogares: `endes_read(2019, "RECH0", c("HHID","HV001"), vault)` da 8 filas y 3 columnas.
+- En 2021 el archivo trae los nombres en minusculas (`hhid`, `hv001`): el resultado sale igual, en mayusculas.
+- Pedir una variable que no existe da un aviso, no un error.
+
+## 3. Pseudocodigo
+
+1. Buscar en la tabla de archivos el zip del año y el nombre fisico del archivo.
+2. Abrir el zip, ubicar el archivo sin distinguir mayusculas y extraerlo a una carpeta temporal.
+3. Leer solo los encabezados y quedarse con las variables pedidas que existan; avisar por las que falten.
+4. Leer esas columnas conservando los codigos de perdido de SPSS como numeros.
+5. Pasar los nombres a MAYUSCULAS, quitar etiquetas, recortar textos, añadir `YEAR` y borrar el temporal.
+
+## 4. Codigo paso a paso
+
+```{r}
+year <- 2021; file <- "RECH0"; vars <- c("HHID", "HV001", "HV005")
+```
+
+```{r}
+#| file: ../r/inst/pasoapaso/read.R
+```
+
+## 5. Empaquetado
+
+```{r}
+paquete <- endes_read(2021, "RECH0", c("HHID", "HV001", "HV005"), vault)
+all.equal(paquete, resultado, check.attributes = FALSE)
+paquete
+```

@@ -1,0 +1,210 @@
+type: agent
+tbl: ~getOption("peineiendes.validation_table")
+tbl_name: csmc-sintomas-depresivos-9items
+label: Validacion de csmc-sintomas-depresivos-9items (reglas del repo; sin extractos
+  de filas)
+lang: en
+locale: en
+actions:
+  warn_count: 1.0
+  stop_count: 10.0
+steps:
+- col_exists:
+    columns: vars(QSRESULT)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(PESO15)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(QHCLUSTER)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(HV022)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_exists:
+    columns: vars(HV024)
+    label: 'columnas de diseño del cuestionario de salud 15+ [V: catalog/modules.csv]'
+- col_vals_in_set:
+    columns: vars(QSRESULT)
+    set:
+    - 1.0
+    - 2.0
+    preconditions: ~. %>% dplyr::filter(YEAR == 2014, !is.na(QSRESULT))
+    label: 'RV2-D8: QSRESULT en 2014: 1 completa, 2 incompleta [V: catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QSRESULT)
+    set:
+    - 1.0
+    - 2.0
+    - 3.0
+    - 4.0
+    - 5.0
+    - 6.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(YEAR >= 2015, !is.na(QSRESULT))
+    label: 'RV2-D8: QSRESULT desde 2015: 1-6 y 9 [V: catalog/variables/CSALUD01.csv]'
+- col_vals_not_null:
+    columns: vars(QSRESULT)
+    actions:
+      warn_fraction: 0.5
+      stop_count: 1000000000.0   # solo aviso (en pointblank un umbral >= 1 es un conteo)
+    label: 'RV2-D8: aviso si QSRESULT esta mayormente perdido (caso 2015; RV2-D12, Q050) [V: docs/fase2/qsresult_peso.csv, derived]'
+- col_vals_gt:
+    columns: vars(PESO15)
+    value: 0.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'peso de salud 15+ mayor que 0 en el universo QSRESULT = 1 [V: catalog/modules.csv,
+      weight_n_pos]'
+- rows_distinct:
+    columns: vars(HHID)
+    label: 'una persona de salud por hogar: HHID unico [V: catalog/modules.csv, llaves
+      de CSALUD01]'
+- col_exists:
+    columns: vars(QS700A)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700B)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700C)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700D)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700E)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700F)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700G)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700H)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS700I)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_exists:
+    columns: vars(QS702)
+    label: 'items QS700A-I y QS702 existen [V: Cuestionario de Salud 2019 p15 pregunta
+      700]'
+- col_vals_in_set:
+    columns: vars(QS700A)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700A de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700B)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700B de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700C)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700C de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700D)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700D de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700E)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700E de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700F)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700F de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700G)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700G de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700H)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700H de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS700I)
+    set:
+    - 0.0
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1)
+    label: 'QS700I de 0 a 3 (9 perdido de usuario) [V: Cuestionario de Salud 2019
+      p15 pregunta 700; catalog/variables/CSALUD01.csv]'
+- col_vals_in_set:
+    columns: vars(QS702)
+    set:
+    - 1.0
+    - 2.0
+    - 3.0
+    - 9.0
+    preconditions: ~. %>% dplyr::filter(QSRESULT == 1, !is.na(QS702))
+    label: 'QS702 en 1 mucho, 2 poco, 3 nada, 9 perdido; solo si algun item de 700
+      es 1-3 (filtro 701) [V: Cuestionario de Salud 2019 p15]'
