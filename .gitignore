@@ -45,3 +45,6 @@ learn/.quarto/
 learn/*_files/
 tmp_eval*
 evals/results/
+
+# Cartas al INEI (no se publican; PUB-2)
+queries/lotes/envio/
