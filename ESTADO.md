@@ -17,12 +17,23 @@ gates:
   fase3-cierre-approved: yes  # Percy en el chat, 2026-12-14: «/aprobar fase3-cierre»; FC3-1 a FC3-4 «propuesta»; página https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc; informe docs/fase3/cierre_fase3.md
 next:
   repo: pe-inei-endes
-  phase: 3
-  session: "Mantenimiento tras el cierre (fase 3 aprobada; requiere la mudanza de FC3-1 hecha por Percy); prompt docs/prompts/fase3_mantenimiento_v031.md: mudanza de la carpeta al clon del público (FC3-1), verificar F3A-8 y F3A-9, v0.3.1 (FC3-3 y arreglos menores)"
-  model: sonnet            # Sonnet 5.5 · medium: mudanza y arreglos mecánicos (FC3-4); la apertura de la fase 4 va después con Opus 5.5 · high
-  effort: medium
-  why: "v0.3.0 pública (psotob91/pe-inei-endes, 1 commit raíz), sitio en Pages, DOI de concepto 10.5281/zenodo.25198267; privado renombrado a pe-inei-endes-archivo. La carpeta local sigue apuntando al archivo: los commits de S6b se hicieron en los dos repos. Si Percy elige otra cosa en FC3-1 o FC3-4, el prompt se rehace antes de empezar"
+  phase: 4
+  session: "Apertura de la fase 4 (MCP, Python y paquetes): plan, puerta fase4-apertura y decisiones; prompt docs/prompts/fase4_apertura.md"
+  model: opus              # Opus 5.5 · high: diseño de la fase y decisiones de arquitectura (FC3-4, sesión 2)
+  effort: high
+  why: "Mantenimiento terminado (v0.3.2 pública con DOI 10.5281/zenodo.25204755). Antes o al abrir: Percy añade CC-BY-4.0 y ODbL-1.0 a los metadatos del registro de Zenodo (FC3-3 queda applied hasta entonces)"
 ```
+
+## Mantenimiento tras el cierre de la fase 3 — v0.3.1/v0.3.2, 2026-12-14 (Sonnet 5.5; el esfuerzo no se pudo confirmar desde la sesión)
+- Mudanza (FC3-1, hecha por Percy): remoto `psotob91/pe-inei-endes`, log desde 3e109bb, `paths.local.yaml` y `.legal_accepted` presentes, archivo apunta a `pe-inei-endes-archivo`;
+  `queries/lotes/envio/` en `.gitignore`; `test_guard_publish.R` todo OK. FC3-1 verified.
+- FC3-2 (derived): `fase3_comparar_stata.R` (default y nodomain) re-corrido; los 4 CSV de `docs/fase3/comparacion/` idénticos (solo saltos de línea). Solo se re-corrió el lado R;
+  `stata/out` es el de S2, Stata no se relanzó. F3A-8 y F3A-9 verified. FC3-2 applied; lotes al INEI y réplicas trasladados (etapa continua / fase 4).
+- v0.3.1 (etiqueta y release): `license: [MIT, CC-BY-4.0, ODbL-1.0]` en `CITATION.cff`; **Zenodo la rechazó** («Invalid CITATION.cff: license: Not a valid string»); no tiene DOI.
+- v0.3.2: Percy eligió en el chat «MIT + texto + edición en Zenodo» y «Publicar v0.3.2». `license: MIT`, tres licencias en el `abstract`; Zenodo archivó 10.5281/zenodo.25204755 (licencia registrada `mit-license`).
+  **FC3-3 applied, no verified**: falta que Percy añada CC-BY-4.0 y ODbL-1.0 en los metadatos de Zenodo; luego se lee la API y se verifica. [decisión tomada en el chat; no sembrada en el tracker]
+- Pruebas (derived): `devtools::test` 229/0; R CMD check 0/0/0; `catalog_check` verde.
+- Aviso: la CLI de decisiones escribe CRLF en Windows; se normalizó a LF antes de cada commit.
 
 ## Fase 3 — S6b publicación de v0.3.0 y cierre propuesto, 2026-12-14 (Opus 5.5; esfuerzo esperado high, no confirmable desde la sesión)
 - Arranque: `/decisiones sync fase3-publicacion` con `db_list` del artefacto (sin `ArtifactData`): 7 filas iguales al registro (mismo `decided_at` y `text_hash`), sin cambios.
