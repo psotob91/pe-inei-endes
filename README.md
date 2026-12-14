@@ -1,6 +1,6 @@
 # pe-inei-endes
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25198268.svg)](https://doi.org/10.5281/zenodo.25198268)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25198267.svg)](https://doi.org/10.5281/zenodo.25198267)
 [![Sitio](https://img.shields.io/badge/sitio-tutorial-blue)](https://psotob91.github.io/pe-inei-endes/)
 [![Licencias](https://img.shields.io/badge/licencias-MIT%20%C2%B7%20CC%20BY%204.0%20%C2%B7%20ODbL-lightgrey)](LICENSES.md)
 
@@ -97,9 +97,11 @@ Trae tres skills: `endes-reference` (qué variable, año o módulo), `endes-code
 ## Cómo citar
 
 Soto-Becerra, P. (2026). *pe-inei-endes: catálogo no oficial de la Encuesta Demográfica y de Salud Familiar (ENDES)
-del Perú* (versión 0.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25198268
+del Perú* [Software]. Zenodo. https://doi.org/10.5281/zenodo.25198267
 
-- Para citar **todas las versiones** a la vez, usa el DOI de concepto: https://doi.org/10.5281/zenodo.25198267
+- Ese es el DOI de concepto: cubre todas las versiones y lleva siempre a la última.
+- Si necesitas citar **la versión exacta** que usaste (recomendable en un artículo), usa su DOI: v0.3.0 es
+  https://doi.org/10.5281/zenodo.25198268; las siguientes aparecen en la página de Zenodo.
 - Formato legible por máquina: [`CITATION.cff`](CITATION.cff) (GitHub ofrece «Cite this repository» con APA y BibTeX).
 - **Cita también los datos del INEI** como indica [`LEGAL.md`](LEGAL.md) («Cómo citar»), con fecha de descarga, y la
   fuente original con su página si reutilizas una afirmación de las fichas.
