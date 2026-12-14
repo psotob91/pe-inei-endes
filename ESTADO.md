@@ -2,7 +2,7 @@
 
 ```yaml
 phase: 3
-status: closing            # S6b hecha, 2026-12-14 (v0.3.0 pública, DOI 10.5281/zenodo.25198267; cierre propuesto, espera «/aprobar fase3-cierre»); S1 hecha, 2026-12-13; S2 hecha, 2026-12-14 (cadena Stata, stata/); S3 hecha, 2026-12-14 (comparación, v0.2.2); S4 hecha, 2026-12-14 (endes-methods, pautas G-001 a G-003 approved); S5 hecha, 2026-12-14 (sitio Quarto, tutorial, tablero, CI); S6 cerrada sin publicar, 2026-12-14 (Percy en el chat: «Cerrar S6 aquí»; puerta fase3-publicacion decidida, PUB-2 a PUB-6 aplicadas; publicar queda para S6b con «/aprobar fase3-publicacion»); fase 3 abierta: Percy en el chat, 2026-12-13, texto literal «/aprobar fase3-apertura» (F3A-1 a F3A-13); plan docs/fase3/plan_fase3.md
+status: closed             # fase 3 cerrada: Percy en el chat, 2026-12-14, «/aprobar fase3-cierre»; S6b hecha (v0.3.0 pública, DOI 10.5281/zenodo.25198267); S1 hecha, 2026-12-13; S2 hecha, 2026-12-14 (cadena Stata, stata/); S3 hecha, 2026-12-14 (comparación, v0.2.2); S4 hecha, 2026-12-14 (endes-methods, pautas G-001 a G-003 approved); S5 hecha, 2026-12-14 (sitio Quarto, tutorial, tablero, CI); S6 cerrada sin publicar, 2026-12-14 (Percy en el chat: «Cerrar S6 aquí»; puerta fase3-publicacion decidida, PUB-2 a PUB-6 aplicadas; publicar queda para S6b con «/aprobar fase3-publicacion»); fase 3 abierta: Percy en el chat, 2026-12-13, texto literal «/aprobar fase3-apertura» (F3A-1 a F3A-13); plan docs/fase3/plan_fase3.md
 gates:
   protocols-a-delivered: yes   # Percy 2026-11-11 (D0-14): basta el protocolo de CSMC (csmc-mental-health, H4 cerrada); El Niño entra como lote posterior (su protocolo sigue en H2)
   hrsh-core-available: no      # la fase 2 prevé instalar hrsh-core (plan, secuencia paso 4); lo marca Percy. No bloquea la v0.1.0 de consulta
@@ -14,11 +14,11 @@ gates:
   legal-bounded: yes          # entrada de la fase 3: Q001-Q004 acotadas (F3A-2, tabla en LEGAL.md); siguen abiertas en el lote 1 (sin enviar)
   fase3-apertura-approved: yes # Percy en el chat, 2026-12-13: «/aprobar fase3-apertura»
   fase3-publicacion-approved: yes # Percy en el chat, 2026-12-14: «/aprobar fase3-publicacion»
-  fase3-cierre-approved: no   # FC3-1 a FC3-4 decididas «propuesta» (2026-12-14); falta «/aprobar fase3-cierre» en el chat; página https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc; informe docs/fase3/cierre_fase3.md
+  fase3-cierre-approved: yes  # Percy en el chat, 2026-12-14: «/aprobar fase3-cierre»; FC3-1 a FC3-4 «propuesta»; página https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc; informe docs/fase3/cierre_fase3.md
 next:
   repo: pe-inei-endes
   phase: 3
-  session: "Mantenimiento tras el cierre — solo con «/aprobar fase3-cierre» de Percy en el chat y FC3-1 a FC3-4 decididas; prompt docs/prompts/fase3_mantenimiento_v031.md: mudanza de la carpeta al clon del público (FC3-1), verificar F3A-8 y F3A-9, v0.3.1 (FC3-3 y arreglos menores)"
+  session: "Mantenimiento tras el cierre (fase 3 aprobada; requiere la mudanza de FC3-1 hecha por Percy); prompt docs/prompts/fase3_mantenimiento_v031.md: mudanza de la carpeta al clon del público (FC3-1), verificar F3A-8 y F3A-9, v0.3.1 (FC3-3 y arreglos menores)"
   model: sonnet            # Sonnet 5.5 · medium: mudanza y arreglos mecánicos (FC3-4); la apertura de la fase 4 va después con Opus 5.5 · high
   effort: medium
   why: "v0.3.0 pública (psotob91/pe-inei-endes, 1 commit raíz), sitio en Pages, DOI de concepto 10.5281/zenodo.25198267; privado renombrado a pe-inei-endes-archivo. La carpeta local sigue apuntando al archivo: los commits de S6b se hicieron en los dos repos. Si Percy elige otra cosa en FC3-1 o FC3-4, el prompt se rehace antes de empezar"
@@ -40,6 +40,7 @@ next:
 - Informe `docs/fase3/cierre_fase3.md`. Puerta nueva `fase3-cierre` (FC3-1 a FC3-4, página https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc). Percy decidió
   las cuatro «propuesta» (sync con `db_list`); comentario literal en FC3-1: «porfa dame la instruccion para hacer este cambio a esta carpeta.» Se le dieron
   los comandos de PowerShell en el chat: la mudanza la hace Percy con esta sesión cerrada; la sesión de mantenimiento la comprueba.
+- Percy escribió en el chat «/aprobar fase3-cierre»; registrado con la CLI (2026-12-14T10:11:43-05:00). **Fase 3 cerrada.**
 - Los commits de cierre de S6b se espejan en el público (mismos archivos) para que el clon tenga ESTADO, decisiones e informe al mudarse.
 - Secreto `ANTHROPIC_API_KEY`: está en el archivo; el público necesita el suyo para evals (Percy).
 

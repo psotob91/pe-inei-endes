@@ -13,6 +13,7 @@
 - Pendientes del humano: ninguna
 - Decididas sin consumir: FC3-1, FC3-2, FC3-3, FC3-4
 - Stale: ninguna
+- Aprobación: aprobada en el chat 2026-12-14T10:11:43-05:00 («/aprobar fase3-cierre»)
 
 ## Tracker
 | ID | Decisión | Humano | Opción | Agente | Depende de | Bloquea | Aplicada en |

@@ -596,7 +596,23 @@
       },
       "artifact_url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
       "last_sync": "2026-12-14T09:54:56-05:00",
-      "approval_request": null
+      "approval_request": null,
+      "approvals_history": [
+        {
+          "status": "approved",
+          "at": "2026-12-14T10:11:43-05:00",
+          "chat_text": "/aprobar fase3-cierre",
+          "command": "/aprobar fase3-cierre",
+          "by": "human-chat"
+        }
+      ],
+      "approved": {
+        "status": "approved",
+        "at": "2026-12-14T10:11:43-05:00",
+        "chat_text": "/aprobar fase3-cierre",
+        "command": "/aprobar fase3-cierre",
+        "by": "human-chat"
+      }
     }
   },
   "decisions": [
