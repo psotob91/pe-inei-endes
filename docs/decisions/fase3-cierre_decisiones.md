@@ -11,7 +11,7 @@
 
 ## Estado (último sync: 2026-12-14T09:54:56-05:00)
 - Pendientes del humano: ninguna
-- Decididas sin consumir: FC3-2, FC3-3, FC3-4
+- Decididas sin consumir: FC3-3, FC3-4
 - Stale: ninguna
 - Aprobación: aprobada en el chat 2026-12-14T10:11:43-05:00 («/aprobar fase3-cierre»)
 
@@ -19,7 +19,7 @@
 | ID | Decisión | Humano | Opción | Agente | Depende de | Bloquea | Aplicada en |
 |---|---|---|---|---|---|---|---|
 | FC3-1 | La carpeta de trabajo pasa a ser un clon del repo público | decided | propuesta | verified |  |  | .gitignore @fcb1e6f |
-| FC3-2 | Lo aplicado sin verificar pasa a la fase 4 o a la etapa continua, sin bloquear el cierre | decided | propuesta | ingested |  |  |  |
+| FC3-2 | Lo aplicado sin verificar pasa a la fase 4 o a la etapa continua, sin bloquear el cierre | decided | propuesta | applied |  |  | docs/fase3/comparacion/ @bb9a52a |
 | FC3-3 | Las tres licencias en los metadatos de Zenodo desde v0.3.1 | decided | propuesta | ingested |  |  |  |
 | FC3-4 | Próximas sesiones: mudanza y v0.3.1, después la apertura de la fase 4 | decided | propuesta | ingested |  |  |  |
 

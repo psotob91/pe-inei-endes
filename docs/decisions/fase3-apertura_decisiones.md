@@ -25,8 +25,8 @@
 | F3A-5 | Plan B si el sandbox no funciona en WSL: evals en GitHub Actions | decided | propuesta | verified |  |  | docs/evals/2026-12-13-endes-code-caso4-wsl.md @40f2165 |
 | F3A-6 | Alcance y orden de las sesiones de la fase 3 | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-7 | Réplicas E3: qué indicadores, qué años y qué tolerancia (fijada antes de comparar) | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
-| F3A-8 | Cadena independiente en Stata: quién la escribe, con qué y cómo se compara | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
-| F3A-9 | Licencia de Stata para este uso | decided | otra | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-8 | Cadena independiente en Stata: quién la escribe, con qué y cómo se compara | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-9 | Licencia de Stata para este uso | decided | otra | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-10 | Skill endes-methods: alcance inicial | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-11 | Tutorial en Quarto y sitio | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-12 | Licencia, DOI y cita | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |

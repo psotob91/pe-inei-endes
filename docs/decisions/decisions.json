@@ -4567,7 +4567,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "StataNow 19 SE de esta máquina (C:/Program Files/StataNow19/StataSE-64.exe, derived). La escribe Opus 5.5 · high: la cadena R la escribió sobre todo Sonnet 5.5 (sesiones B y C, ESTADO.md), aunque Opus la revisó; por eso la independencia descansa en que la sesión de Stata no lee r/ (regla de permisos deny Read(r/**) en esa sesión) y parte solo de indicators/*/spec.yaml, INTERFAZ.md y catalog/. Código en stata/, sin paquetes SSC salvo auditoría P12b. Varianza: Taylor con svyset para CSMC; para tasas, jackknife con la opción mse (centrado en la estimación completa, como RV2-D1) [C: memoria del modelo sobre mse; S2 lo verifica en el manual de Stata]. La comparación es un script R con data.table: puntual |Δ| ≤ 1e-8 y error estándar |Δ| ≤ 1e-8 bajo el mismo método; las diferencias que vienen de opciones por defecto (UPM únicas, grados de libertad) se documentan como fact de software, no como error.",
       "comment": "",
@@ -4589,8 +4589,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:07-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "fase3_comparar_stata.R re-corrido 2026-12-14: 4 CSV identicos a docs/fase3/comparacion/",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T10:35:37-05:00"
     },
     {
       "id": "F3A-9",
@@ -4613,7 +4614,7 @@
         "rec": "—"
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "otra",
       "decision_text": "MI Stata es licencia original. Si puedes usarlo. Conviene algun mcp? como este? https://aidea-labs.com/open/projects/mcp-for-stata",
       "comment": "",
@@ -4635,8 +4636,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:08-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "misma re-corrida (stata/out ya generado en S2)",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T10:35:37-05:00"
     },
     {
       "id": "F3A-10",
@@ -5621,7 +5623,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "ingested",
+      "agent_status": "applied",
       "choice": "propuesta",
       "decision_text": "Cerrar la fase 3 con tres traslados: (1) réplicas con discrepancia (S1-1, S1-3, S1-4, S1-5, F2D-9, FC-4): fecundidad, mortalidad y síntomas siguen en E2 y los cuatro de CSMC en E3 parcial; pasan a la fase 4 como pendientes de réplica, sin bloquearla. (2) Lotes al INEI (F1-6, L1-5, FC-5, F3A-2): etapa continua; se verifican con los cargos de envío, que haces tú. (3) Stata (F3A-8, F3A-9): se verifican en la sesión de mudanza volviendo a correr scripts/fase3_comparar_stata.R.",
       "comment": "",
@@ -5637,7 +5639,14 @@
         "text_hash": "5be45b6d97e0af87",
         "text_hash_from": "page"
       },
-      "ingested_at": "2026-12-14T09:54:56-05:00"
+      "ingested_at": "2026-12-14T09:54:56-05:00",
+      "applied_in": [
+        "docs/fase3/comparacion/"
+      ],
+      "commit": "bb9a52a",
+      "applied_at": "2026-12-14T10:35:38-05:00",
+      "verified_by": null,
+      "agent_note": "F3A-8 y F3A-9 verificadas; lotes al INEI (F1-6, L1-5, FC-5, F3A-2) y réplicas (S1-1, S1-3, S1-4, S1-5, F2D-9, FC-4) trasladadas a etapa continua / fase 4"
     },
     {
       "id": "FC3-3",
