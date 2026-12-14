@@ -7,7 +7,7 @@
     "6e56ef6e74e7af22",
     "2e65e882fadfa21a"
   ],
-  "last_sync": "2026-12-14T09:20:43-05:00",
+  "last_sync": "2026-12-14T09:54:56-05:00",
   "gates": {
     "fase1-diseno": {
       "purpose": "fijar el diseño del catálogo ENDES (fase 1) antes de construirlo",
@@ -560,6 +560,43 @@
         "command": "/aprobar fase3-publicacion",
         "by": "human-chat"
       }
+    },
+    "fase3-cierre": {
+      "purpose": "cerrar la fase 3 (validación y publicación): dónde sigue el desarrollo, qué se traslada sin verificar, licencias en Zenodo y qué viene después",
+      "register": "docs/decisions/fase3-cierre_decisiones.md",
+      "options_source": "sesión S6b de la fase 3, 2026-12-14 (docs/fase3/cierre_fase3.md; prompt docs/prompts/fase3_sesion6b_publicar.md)",
+      "approve_hint": "Decide cada fila en la página. La fase 3 se cierra solo cuando escribas en el chat «/aprobar fase3-cierre».",
+      "artifact_private": true,
+      "require_approval_request": false,
+      "page": {
+        "path": "docs/decisions/fase3-cierre_page.html",
+        "title": "pe-inei-endes · cierre de la fase 3",
+        "eyebrow": "Fase 3 · cierre · 2026-12-14",
+        "heading": "¿Cerramos la fase 3?",
+        "lede_html": "<p>v0.3.0 es pública en <a href=\"https://github.com/psotob91/pe-inei-endes\">psotob91/pe-inei-endes</a>, con sitio en <a href=\"https://psotob91.github.io/pe-inei-endes/\">GitHub Pages</a> y DOI de concepto <code>10.5281/zenodo.25198267</code>. El informe está en <code>docs/fase3/cierre_fase3.md</code>. Quedan cuatro decisiones para cerrar la fase.</p>",
+        "footer_html": "<p>Esta página no cierra la fase. Se cierra solo cuando escribes en el chat <code>/aprobar fase3-cierre</code>.</p>",
+        "groups": [
+          {
+            "key": "desarrollo",
+            "title": "Dónde sigue el trabajo"
+          },
+          {
+            "key": "traslados",
+            "title": "Lo que queda sin verificar"
+          },
+          {
+            "key": "metadatos",
+            "title": "Metadatos de Zenodo"
+          },
+          {
+            "key": "siguiente",
+            "title": "Qué viene después"
+          }
+        ]
+      },
+      "artifact_url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
+      "last_sync": "2026-12-14T09:54:56-05:00",
+      "approval_request": null
     }
   },
   "decisions": [
@@ -4029,7 +4066,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "alternativa",
       "decision_text": "Dejar esos conteos: son nacionales, sin geografía ni atributos, y su riesgo de reidentificación es prácticamente nulo; documentar el criterio en LEGAL.md.",
       "comment": "",
@@ -4051,8 +4088,9 @@
       ],
       "commit": "132de8f",
       "applied_at": "2026-12-13T19:05:35-05:00",
-      "verified_by": null,
-      "agent_note": "alternativa: conteos de diagnóstico nacionales sin máscara, criterio documentado"
+      "verified_by": "LEGAL.md documenta el criterio FC-7 (grep 2026-12-14); catalog_check con bóveda VERDE 0 fallas, R4b OK (2026-12-14); revisión legal S6 lo aplicó al escanear celdas",
+      "agent_note": "alternativa: conteos de diagnóstico nacionales sin máscara, criterio documentado",
+      "verified_at": "2026-12-14T09:52:29-05:00"
     },
     {
       "id": "FC-8",
@@ -4076,7 +4114,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "No reescribir el historial ahora. Se enmascara HEAD (FC-7) y se anota en ESTADO.md y en el informe de cierre qué commits llevan celdas pequeñas. Cuando la fase 3 haga público el repo, se decide entonces cómo publicar sin esa historia (repo público nuevo desde una instantánea, o filter-repo con mapa de commits), porque el problema existe igual en profiles/ubigeo_distrito99_vs_peso.csv, que ya está en el remoto privado.",
       "comment": "",
@@ -4099,8 +4137,9 @@
       ],
       "commit": "1f22a0b",
       "applied_at": "2026-12-13T19:06:37-05:00",
-      "verified_by": null,
-      "agent_note": "historial sin reescribir; commits anotados; decisión de publicación en la fase 3"
+      "verified_by": "GitHub API 2026-12-14: commits d91874e y 48a400b HTTP 422 (no existen) en psotob91/pe-inei-endes; solo viven en el archivo privado",
+      "agent_note": "historial sin reescribir; commits anotados; decisión de publicación en la fase 3",
+      "verified_at": "2026-12-14T09:51:07-05:00"
     },
     {
       "id": "FC-9",
@@ -4416,7 +4455,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Seis sesiones en este orden: S1 réplicas E3 en R contra los informes del INEI (script; Sonnet 5.5 · medium, discrepancias con Opus). S2 cadena independiente en Stata (Opus 5.5 · high; ver F3A-8). S3 comparación R contra Stata por script y subida a E3 (Sonnet 5.5 · medium). S4 skill endes-methods con sus primeras pautas (Opus 5.5 · high). S5 tutorial y sitio en Quarto (Sonnet 5.5 · medium). S6 revisión legal, licencia, DOI y publicación del repo (FC-8), y cierre (Opus 5.5 · high). Cada sesión cierra con su prompt en docs/prompts/ y no cruza de fase.",
       "comment": "",
@@ -4438,8 +4477,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:06-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "Entregables de S1 a S6 presentes (2026-12-14): docs/fase3/replicas, stata/ (11 .do) y stata/out, docs/fase3/comparacion y coverage.md, skills/endes-methods y guidance/ G-001 a G-003, learn/tutorial.qmd, docs/fase3/publicacion; repo público v0.3.0 con DOI",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T09:52:18-05:00"
     },
     {
       "id": "F3A-7",
@@ -4652,7 +4692,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Un sitio Quarto a partir de learn/ (ya tiene _quarto.yml y 13 páginas, derived; Quarto 1.11.9 instalado) más un tutorial de punta a punta (leer, unir, diseño, indicador, comparar con la cifra del INEI) que corre sobre la bóveda sintética del paquete, de modo que se renderiza en la CI sin microdatos. El «tablero» del plan es una tabla estática de coverage.md (indicador × año × nivel × lenguajes), sin JavaScript. Se publica en GitHub Pages cuando el repo sea público (S6).",
       "comment": "",
@@ -4674,8 +4714,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:09-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "Sitio de learn/ publicado: pages run 49309161034 success; https://psotob91.github.io/pe-inei-endes/ y tutorial, pautas, tablero, read HTTP 200 (2026-12-14)",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T09:52:18-05:00"
     },
     {
       "id": "F3A-12",
@@ -4699,7 +4740,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Mantener las licencias de EMP-7 (MIT para código, CC BY 4.0 para contenido propio, ODbL 1.0 para catalog/ y profiles/). DOI con Zenodo mediante su integración con GitHub en la primera versión pública (v0.3.0): concept DOI en CITATION.cff y en el README. La cuenta de Zenodo y el enlace con GitHub los creas tú (yo no creo cuentas).",
       "comment": "",
@@ -4721,8 +4762,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:10-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "Licencias EMP-7 sin cambio (LICENSES.md, PUB-4); DOI de concepto 10.5281/zenodo.25198267 en CITATION.cff y README del repo público (fa53f4a, GitHub API); registro Zenodo leído por API",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T09:51:06-05:00"
     },
     {
       "id": "F3A-13",
@@ -4746,7 +4788,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Repo público nuevo creado desde una sola instantánea (un commit raíz) de la etiqueta de la primera versión pública, después del escaneo de celdas pequeñas (catalog_check R4b y un escaneo de docs/ y profiles/). El repo privado actual queda como archivo con la historia completa. Los SHA que citan decisions.json, ESTADO.md y los registros siguen apuntando a ese archivo privado, y el README lo dice. El desarrollo sigue en el repo público.",
       "comment": "",
@@ -4768,8 +4810,9 @@
       ],
       "commit": "83ffe87",
       "applied_at": "2026-12-13T19:42:11-05:00",
-      "verified_by": null,
-      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute"
+      "verified_by": "Repo público nuevo con un commit raíz de v0.3.0 tras escaneo (revision_legal.md, catalog_check R4b verde en S6); archivo privado pe-inei-endes-archivo; README «Historia del repositorio» dice que los SHA apuntan al archivo",
+      "agent_note": "Escrita en el plan de la fase 3; se verifica cuando la sesión correspondiente la ejecute",
+      "verified_at": "2026-12-14T09:51:06-05:00"
     },
     {
       "id": "S1-1",
@@ -5177,7 +5220,7 @@
         "rec": "Propuesta. La instantánea es lo que F3A-13 decidió; solo fija los nombres."
       },
       "human_status": "decided",
-      "agent_status": "ingested",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Renombrar el repo privado actual a psotob91/pe-inei-endes-archivo (privado, con toda la historia) y crear un repo público nuevo psotob91/pe-inei-endes con un solo commit raíz igual al árbol de la etiqueta v0.3.0. El README dice que los SHA citados en decisions.json, ESTADO.md y los registros apuntan al archivo privado. El desarrollo sigue en el público.",
       "comment": "",
@@ -5193,7 +5236,16 @@
         "text_hash": "8883fe8fdb32feda",
         "text_hash_from": "page"
       },
-      "ingested_at": "2026-12-14T09:12:07-05:00"
+      "ingested_at": "2026-12-14T09:12:07-05:00",
+      "applied_in": [
+        "scripts/fase3_instantanea.R",
+        "config/instantanea_excluir.txt"
+      ],
+      "commit": "8732dd3",
+      "applied_at": "2026-12-14T09:51:05-05:00",
+      "verified_by": "GitHub 2026-12-14: psotob91/pe-inei-endes PUBLIC, 1 commit en v0.3.0 (3e109bb), queries/lotes/envio/ HTTP 404, solo lote-01.md y lote-02.md; pe-inei-endes-archivo PRIVATE con 170 commits; fase3_instantanea.R OK (blobs idénticos)",
+      "agent_note": "etiqueta v0.3.0 en 8732dd3; privado renombrado a psotob91/pe-inei-endes-archivo; público psotob91/pe-inei-endes con commit raíz 3e109bb (462 archivos con blobs idénticos a v0.3.0, 3 excluidos de queries/lotes/envio/)",
+      "verified_at": "2026-12-14T09:51:05-05:00"
     },
     {
       "id": "PUB-2",
@@ -5408,7 +5460,7 @@
         "rec": "Propuesta."
       },
       "human_status": "decided",
-      "agent_status": "applied",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "Con el repo público, publicar learn/ en GitHub Pages con un workflow de Actions (quarto render + deploy de Pages, solo en push a main), y resolver los enlaces de pautas.qmd a guidance/ con la URL https://github.com/psotob91/pe-inei-endes/blob/main/guidance/<archivo>.",
       "comment": "",
@@ -5431,8 +5483,9 @@
       ],
       "commit": "abaade1",
       "applied_at": "2026-12-14T09:16:44-05:00",
-      "verified_by": null,
-      "agent_note": "workflow de Pages (solo en repo público); enlaces a GitHub. Falta: fuente de Pages = GitHub Actions (Percy) y primera publicación"
+      "verified_by": "pages run 49309161034 success en psotob91/pe-inei-endes; https://psotob91.github.io/pe-inei-endes/ HTTP 200; enlaces de pautas.html a guidance/ en GitHub 4/4 HTTP 200 (2026-12-14)",
+      "agent_note": "workflow de Pages (solo en repo público); enlaces a GitHub. Falta: fuente de Pages = GitHub Actions (Percy) y primera publicación",
+      "verified_at": "2026-12-14T09:38:36-05:00"
     },
     {
       "id": "PUB-7",
@@ -5455,7 +5508,7 @@
         "rec": "Propuesta. Zenodo archiva para siempre: lo revisas antes de crear el release."
       },
       "human_status": "decided",
-      "agent_status": "ingested",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "v0.3.0 sube a la vez el plugin (.claude-plugin), el paquete R (r/DESCRIPTION 0.2.2 → 0.3.0, sin cambio de API) y CITATION.cff (version, date-released). Orden: etiqueta v0.3.0 en el archivo privado → instantánea → repo público → Percy activa el repo en Zenodo → Percy crea el release v0.3.0 en GitHub (Zenodo archiva al crear el release) → el DOI va a CITATION.cff y al README en un commit posterior.",
       "comment": "",
@@ -5471,7 +5524,174 @@
         "text_hash": "283e473f308d0832",
         "text_hash_from": "page"
       },
-      "ingested_at": "2026-12-14T09:12:07-05:00"
+      "ingested_at": "2026-12-14T09:12:07-05:00",
+      "applied_in": [
+        "CITATION.cff",
+        "README.md",
+        "r/DESCRIPTION",
+        ".claude-plugin/plugin.json"
+      ],
+      "commit": "fd0623d",
+      "applied_at": "2026-12-14T09:51:05-05:00",
+      "verified_by": "Zenodo API records/25198268: version v0.3.0, conceptdoi 10.5281/zenodo.25198267; doi.org 302; CITATION.cff del público (GitHub API) con doi de concepto y version 0.3.0; gh release view v0.3.0 OK",
+      "agent_note": "v0.3.0 en abaade1; release v0.3.0 creado por Percy 2026-12-14T14:46:17Z; Zenodo versión 10.5281/zenodo.25198268, concepto 10.5281/zenodo.25198267; DOI en el público fa53f4a",
+      "verified_at": "2026-12-14T09:51:06-05:00"
+    },
+    {
+      "id": "FC3-1",
+      "gate": "fase3-cierre",
+      "kind": "choice",
+      "group": "desarrollo",
+      "title": "La carpeta de trabajo pasa a ser un clon del repo público",
+      "proposal": "En una sesión corta antes de abrir la fase 4: renombrar la carpeta local actual a C:\\unofficial-pe-inei-catalog\\pe-inei-endes-archivo (sigue apuntando al privado, con la historia completa y las cartas sin enviar) y mover C:\\unofficial-pe-inei-catalog\\publico-pe-inei-endes a C:\\unofficial-pe-inei-catalog\\pe-inei-endes; copiar paths.local.yaml (no versionado) y añadir queries/lotes/envio/ al .gitignore del público. El archivo privado queda congelado salvo para las cartas al INEI.",
+      "alternative": "(a) Seguir trabajando en el privado y publicar cada versión con una instantánea nueva. (b) Trabajar en los dos con commits espejo, como en S6b.",
+      "depends_on": [],
+      "blocks": [],
+      "display": {
+        "title": "Dónde se trabaja desde ahora",
+        "why": "PUB-1 dice que el desarrollo sigue en el repo público, pero la carpeta de trabajo sigue apuntando al privado y las dos historias no se pueden unir. En S6b el DOI y el README se hicieron dos veces a mano (público fa53f4a, archivo fd0623d).",
+        "proposal": "Clonar el público en la misma ruta de siempre (C:\\unofficial-pe-inei-catalog\\pe-inei-endes); la carpeta actual pasa a pe-inei-endes-archivo. Los hooks del proyecto y la memoria siguen funcionando porque la ruta no cambia.",
+        "alternative": "(a) Seguir en el privado y publicar instantáneas por versión. (b) Commits espejo en los dos.",
+        "gain": "Un solo lugar de trabajo; CI, issues y Pages del público funcionan con cada push; sin espejos que se desincronizan.",
+        "loss": "Las cartas sin enviar dejan de estar en la carpeta de trabajo (quedan en el archivo). Los SHA viejos solo existen en el archivo (el README ya lo dice).",
+        "alt_implies": "(a) Contradice PUB-1: el público nunca tendría historia y cada versión sería un commit suelto. (b) Duplica cada commit y tarde o temprano las dos copias divergen.",
+        "rec": "Propuesta. Mover carpetas es reversible y lo hago con tu permiso en la sesión de mudanza."
+      },
+      "human_status": "decided",
+      "agent_status": "ingested",
+      "choice": "propuesta",
+      "decision_text": "En una sesión corta antes de abrir la fase 4: renombrar la carpeta local actual a C:\\unofficial-pe-inei-catalog\\pe-inei-endes-archivo (sigue apuntando al privado, con la historia completa y las cartas sin enviar) y mover C:\\unofficial-pe-inei-catalog\\publico-pe-inei-endes a C:\\unofficial-pe-inei-catalog\\pe-inei-endes; copiar paths.local.yaml (no versionado) y añadir queries/lotes/envio/ al .gitignore del público. El archivo privado queda congelado salvo para las cartas al INEI.",
+      "comment": "porfa dame la instruccion para hacer este cambio a esta carpeta.",
+      "decided_at": "2026-12-14T14:54:13.579Z",
+      "saw_results": false,
+      "source": {
+        "url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
+        "collection": "decisions",
+        "doc_id": "FC3-1",
+        "hash": "d81cc5b7b6e77cca",
+        "version": 2,
+        "synced_at": "2026-12-14T09:54:56-05:00",
+        "text_hash": "354306e8919df9e4",
+        "text_hash_from": "page"
+      },
+      "ingested_at": "2026-12-14T09:54:56-05:00"
+    },
+    {
+      "id": "FC3-2",
+      "gate": "fase3-cierre",
+      "kind": "choice",
+      "group": "traslados",
+      "title": "Lo aplicado sin verificar pasa a la fase 4 o a la etapa continua, sin bloquear el cierre",
+      "proposal": "Cerrar la fase 3 con tres traslados: (1) réplicas con discrepancia (S1-1, S1-3, S1-4, S1-5, F2D-9, FC-4): fecundidad, mortalidad y síntomas siguen en E2 y los cuatro de CSMC en E3 parcial; pasan a la fase 4 como pendientes de réplica, sin bloquearla. (2) Lotes al INEI (F1-6, L1-5, FC-5, F3A-2): etapa continua; se verifican con los cargos de envío, que haces tú. (3) Stata (F3A-8, F3A-9): se verifican en la sesión de mudanza volviendo a correr scripts/fase3_comparar_stata.R.",
+      "alternative": "No cerrar la fase 3 hasta que los siete indicadores lleguen a E3 completo.",
+      "depends_on": [],
+      "blocks": [],
+      "display": {
+        "title": "Qué hacemos con lo que no está verificado",
+        "why": "Quedan 12 decisiones aplicadas sin verificar (derived: decisions.py list, 2026-12-14). Ninguna afecta a lo que ya es público; casi todas esperan algo externo (cifras o respuestas del INEI, envío de cartas).",
+        "proposal": "Tres traslados: réplicas → fase 4 (sin bloquear); lotes al INEI → continua; Stata → verificar en la sesión de mudanza con el script de comparación.",
+        "alternative": "Mantener la fase 3 abierta hasta tener E3 completo en los siete indicadores.",
+        "gain": "La fase se cierra con lo que prometía el plan (repo público citable con nivel de evidencia a la vista) y lo pendiente queda nombrado, no escondido.",
+        "loss": "La v0.3.0 sale con tres indicadores en E2; el tablero ya lo muestra.",
+        "alt_implies": "La fase quedaría abierta meses: varias discrepancias dependen de respuestas del INEI o de cuadros que el INEI no publica.",
+        "rec": "Propuesta."
+      },
+      "human_status": "decided",
+      "agent_status": "ingested",
+      "choice": "propuesta",
+      "decision_text": "Cerrar la fase 3 con tres traslados: (1) réplicas con discrepancia (S1-1, S1-3, S1-4, S1-5, F2D-9, FC-4): fecundidad, mortalidad y síntomas siguen en E2 y los cuatro de CSMC en E3 parcial; pasan a la fase 4 como pendientes de réplica, sin bloquearla. (2) Lotes al INEI (F1-6, L1-5, FC-5, F3A-2): etapa continua; se verifican con los cargos de envío, que haces tú. (3) Stata (F3A-8, F3A-9): se verifican en la sesión de mudanza volviendo a correr scripts/fase3_comparar_stata.R.",
+      "comment": "",
+      "decided_at": "2026-12-14T14:54:24.611Z",
+      "saw_results": false,
+      "source": {
+        "url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
+        "collection": "decisions",
+        "doc_id": "FC3-2",
+        "hash": "ba5d00dae259dc0e",
+        "version": 1,
+        "synced_at": "2026-12-14T09:54:56-05:00",
+        "text_hash": "5be45b6d97e0af87",
+        "text_hash_from": "page"
+      },
+      "ingested_at": "2026-12-14T09:54:56-05:00"
+    },
+    {
+      "id": "FC3-3",
+      "gate": "fase3-cierre",
+      "kind": "choice",
+      "group": "metadatos",
+      "title": "Las tres licencias en los metadatos de Zenodo desde v0.3.1",
+      "proposal": "En la próxima versión (v0.3.1): CITATION.cff con license: [MIT, CC-BY-4.0, ODbL-1.0] y una descripción que remita a LICENSES.md. El registro v0.3.0 de Zenodo dice solo «MIT»; si quieres, editas sus metadatos en Zenodo (lo haces tú).",
+      "alternative": "Dejar «MIT» en Zenodo y aclarar las tres licencias solo en LICENSES.md y el README.",
+      "depends_on": [],
+      "blocks": [],
+      "display": {
+        "title": "Licencias que muestra Zenodo",
+        "why": "La API de Zenodo dice license = mit-license para el registro 25198268 (derived, 2026-12-14), porque CITATION.cff declara solo MIT. El repo tiene MIT para el código, CC BY 4.0 para el contenido y ODbL para el catálogo (EMP-7).",
+        "proposal": "CITATION.cff con las tres licencias SPDX desde v0.3.1 y descripción que remite a LICENSES.md.",
+        "alternative": "Dejar MIT en Zenodo y explicar el resto en LICENSES.md.",
+        "gain": "Quien encuentre el registro en Zenodo ve que el catálogo es ODbL (compartir igual) y no solo MIT.",
+        "loss": "Ninguna práctica. Cómo trata Zenodo una lista de licencias no lo verifiqué [C: memoria del modelo; las páginas de ayuda de Zenodo dieron HTTP 404 en S6]: puede que tome solo la primera.",
+        "alt_implies": "Un usuario que lea solo Zenodo puede creer que el catálogo es MIT y redistribuirlo sin el compartir-igual de la ODbL.",
+        "rec": "Propuesta; compruebo en el registro v0.3.1 qué muestra Zenodo."
+      },
+      "human_status": "decided",
+      "agent_status": "ingested",
+      "choice": "propuesta",
+      "decision_text": "En la próxima versión (v0.3.1): CITATION.cff con license: [MIT, CC-BY-4.0, ODbL-1.0] y una descripción que remita a LICENSES.md. El registro v0.3.0 de Zenodo dice solo «MIT»; si quieres, editas sus metadatos en Zenodo (lo haces tú).",
+      "comment": "",
+      "decided_at": "2026-12-14T14:54:30.363Z",
+      "saw_results": false,
+      "source": {
+        "url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
+        "collection": "decisions",
+        "doc_id": "FC3-3",
+        "hash": "ba5d00dae259dc0e",
+        "version": 1,
+        "synced_at": "2026-12-14T09:54:56-05:00",
+        "text_hash": "ff9d55b1637d5bf8",
+        "text_hash_from": "page"
+      },
+      "ingested_at": "2026-12-14T09:54:56-05:00"
+    },
+    {
+      "id": "FC3-4",
+      "gate": "fase3-cierre",
+      "kind": "choice",
+      "group": "siguiente",
+      "title": "Próximas sesiones: mudanza y v0.3.1, después la apertura de la fase 4",
+      "proposal": "Sesión 1 (Sonnet 5.5 · medium): mudanza de FC3-1, verificación de F3A-8 y F3A-9, y v0.3.1 con FC3-3 más dos arreglos menores (la descripción de marketplace.json no nombra endes-methods; LICENSES.md aún dice que la revisión legal está pendiente). Sesión 2 (Opus 5.5 · high): apertura de la fase 4 (MCP, Python y paquetes) con su puerta.",
+      "alternative": "Abrir la fase 4 directamente y hacer la mudanza y v0.3.1 dentro de su apertura.",
+      "depends_on": [],
+      "blocks": [],
+      "display": {
+        "title": "Qué viene después",
+        "why": "La mudanza es mecánica y conviene hacerla sola antes de diseñar la fase 4; la apertura de la fase 4 es diseño y juicio.",
+        "proposal": "Primero una sesión corta de mantenimiento (Sonnet medium), después la apertura de la fase 4 (Opus high).",
+        "alternative": "Todo en la apertura de la fase 4.",
+        "gain": "Cada sesión hace un solo tipo de trabajo con el modelo que le corresponde; la fase 4 arranca en la carpeta definitiva.",
+        "loss": "Una sesión más.",
+        "alt_implies": "La apertura de la fase 4 mezclaría mudanza mecánica con diseño, con más riesgo de errores al mover carpetas.",
+        "rec": "Propuesta."
+      },
+      "human_status": "decided",
+      "agent_status": "ingested",
+      "choice": "propuesta",
+      "decision_text": "Sesión 1 (Sonnet 5.5 · medium): mudanza de FC3-1, verificación de F3A-8 y F3A-9, y v0.3.1 con FC3-3 más dos arreglos menores (la descripción de marketplace.json no nombra endes-methods; LICENSES.md aún dice que la revisión legal está pendiente). Sesión 2 (Opus 5.5 · high): apertura de la fase 4 (MCP, Python y paquetes) con su puerta.",
+      "comment": "",
+      "decided_at": "2026-12-14T14:54:35.283Z",
+      "saw_results": false,
+      "source": {
+        "url": "https://claude.ai/artifact/CE4Ke2DqNCKBqDgTfqxEMc",
+        "collection": "decisions",
+        "doc_id": "FC3-4",
+        "hash": "ba5d00dae259dc0e",
+        "version": 1,
+        "synced_at": "2026-12-14T09:54:56-05:00",
+        "text_hash": "e895899685eaa320",
+        "text_hash_from": "page"
+      },
+      "ingested_at": "2026-12-14T09:54:56-05:00"
     }
   ]
 }

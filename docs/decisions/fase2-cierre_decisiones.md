@@ -24,8 +24,8 @@
 | FC-4 | F2D-9 (unión de años): verificación trasladada a la réplica E3 de la fase 3 | decided | propuesta | applied |  |  | docs/fase2/cierre_fase2.md, INTERFAZ.md @1f22a0b |
 | FC-5 | F1-6 y L1-5 (lote 1): siguen en la etapa continua; apply de L1-5 ahora | decided | propuesta | applied |  |  | docs/fase2/cierre_fase2.md @1f22a0b |
 | FC-6 | Lote 2 al INEI (Q047-Q051): redactar el lote ahora; ninguna bloquea la entrada a la fase 3 | decided | propuesta | verified |  |  | queries/lotes/lote-02.md, queries/lotes/envio/lote-02_pieza-B.txt @132de8f |
-| FC-7 | Celdas < 10 que siguen en HEAD: enmascararlas y añadir una regla a catalog_check | decided | alternativa | applied |  |  | LEGAL.md @132de8f |
-| FC-8 | Historial local con celdas pequeñas (48a400b, d91874e): no reescribir ahora; publicar la fase 3 con historia limpia | decided | propuesta | applied |  |  | LEGAL.md, docs/fase2/cierre_fase2.md @1f22a0b |
+| FC-7 | Celdas < 10 que siguen en HEAD: enmascararlas y añadir una regla a catalog_check | decided | alternativa | verified |  |  | LEGAL.md @132de8f |
+| FC-8 | Historial local con celdas pequeñas (48a400b, d91874e): no reescribir ahora; publicar la fase 3 con historia limpia | decided | propuesta | verified |  |  | LEGAL.md, docs/fase2/cierre_fase2.md @1f22a0b |
 | FC-9 | Push de main y etiquetas v0.2.0 y v0.2.1 al cerrar esta sesión | decided | propuesta | verified |  |  | hooks/guard_publish.R @d263d27 |
 
 ## Texto literal de cada decisión

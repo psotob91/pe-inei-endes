@@ -17,7 +17,7 @@ git <- function(..., dir = repo) {
 }
 if (!length(git("tag", "--list", tag))) stop("No existe la etiqueta ", tag)
 if (dir.exists(dest) && length(list.files(dest, all.files = TRUE, no.. = TRUE))) stop("La carpeta destino no está vacía: ", dest)
-if (startsWith(dest, repo)) stop("La carpeta destino debe estar fuera del repo")
+if (dest == repo || startsWith(dest, paste0(repo, "/"))) stop("La carpeta destino debe estar fuera del repo")
 dir.create(dest, recursive = TRUE, showWarnings = FALSE)
 
 # 1) Árbol de la etiqueta (solo archivos versionados).

@@ -23,14 +23,14 @@
 | F3A-3 | Push bloqueado por catalog/lineage.csv (FC-9): cómo resolverlo | decided | propuesta | verified |  |  | hooks/guard_publish.R, scripts/test_guard_publish.R, CLAUDE.md @d263d27 |
 | F3A-4 | Caso 4 en WSL Ubuntu: instalación, ruta y quién hace qué | decided | propuesta | verified |  |  | evals/endes-code-4-ejecuta-ejemplo/prompt.md, docs/evals/2026-12-13-endes-code-caso4-wsl.md @40f2165 |
 | F3A-5 | Plan B si el sandbox no funciona en WSL: evals en GitHub Actions | decided | propuesta | verified |  |  | docs/evals/2026-12-13-endes-code-caso4-wsl.md @40f2165 |
-| F3A-6 | Alcance y orden de las sesiones de la fase 3 | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-6 | Alcance y orden de las sesiones de la fase 3 | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-7 | Réplicas E3: qué indicadores, qué años y qué tolerancia (fijada antes de comparar) | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-8 | Cadena independiente en Stata: quién la escribe, con qué y cómo se compara | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-9 | Licencia de Stata para este uso | decided | otra | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 | F3A-10 | Skill endes-methods: alcance inicial | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
-| F3A-11 | Tutorial en Quarto y sitio | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
-| F3A-12 | Licencia, DOI y cita | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
-| F3A-13 | Publicar sin la historia que contiene conteos pequeños (FC-8) | decided | propuesta | applied |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-11 | Tutorial en Quarto y sitio | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-12 | Licencia, DOI y cita | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
+| F3A-13 | Publicar sin la historia que contiene conteos pequeños (FC-8) | decided | propuesta | verified |  |  | docs/fase3/plan_fase3.md @83ffe87 |
 
 ## Texto literal de cada decisión
 

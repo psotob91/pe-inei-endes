@@ -11,20 +11,20 @@
 
 ## Estado (último sync: 2026-12-14T09:20:43-05:00)
 - Pendientes del humano: ninguna
-- Decididas sin consumir: PUB-1, PUB-7
+- Decididas sin consumir: ninguna
 - Stale: ninguna
 - Aprobación: aprobada en el chat 2026-12-14T09:26:28-05:00 («/aprobar fase3-publicacion»)
 
 ## Tracker
 | ID | Decisión | Humano | Opción | Agente | Depende de | Bloquea | Aplicada en |
 |---|---|---|---|---|---|---|---|
-| PUB-1 | Repo público desde una instantánea de v0.3.0 | decided | propuesta | ingested |  |  |  |
+| PUB-1 | Repo público desde una instantánea de v0.3.0 | decided | propuesta | verified |  |  | scripts/fase3_instantanea.R, config/instantanea_excluir.txt @8732dd3 |
 | PUB-2 | Perfiles de ubigeo con conteos por distrito fuera de la instantánea | decided | otra | verified |  |  | LEGAL.md, docs/fase3/publicacion/revision_legal.md @f6b2858 |
 | PUB-3 | Borradores de cartas al INEI fuera de la instantánea | decided | propuesta | verified |  |  | config/instantanea_excluir.txt @f6b2858 |
 | PUB-4 | LICENSES.md: asignar las carpetas que faltan sin cambiar licencias | decided | propuesta | verified |  |  | LICENSES.md @a3ac94a |
 | PUB-5 | EMP-9: corregir la skill y el prompt del caso 1 de evals y volver a correr | decided | propuesta | verified |  |  | skills/endes-methods/SKILL.md, evals/endes-methods-1-unir-anios/prompt.md, evals/endes-methods-2-upm-stata/prompt.md, evals/endes-methods-3-riqueza/prompt.md @fc98650 |
-| PUB-6 | Sitio en GitHub Pages desde learn/ | decided | propuesta | applied |  |  | .github/workflows/pages.yml, learn/pautas.qmd @abaade1 |
-| PUB-7 | Versión v0.3.0 y DOI de Zenodo | decided | propuesta | ingested |  |  |  |
+| PUB-6 | Sitio en GitHub Pages desde learn/ | decided | propuesta | verified |  |  | .github/workflows/pages.yml, learn/pautas.qmd @abaade1 |
+| PUB-7 | Versión v0.3.0 y DOI de Zenodo | decided | propuesta | verified |  |  | CITATION.cff, README.md, r/DESCRIPTION, .claude-plugin/plugin.json @fd0623d |
 
 ## Texto literal de cada decisión
 
