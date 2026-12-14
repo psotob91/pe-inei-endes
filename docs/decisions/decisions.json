@@ -5669,7 +5669,7 @@
         "rec": "Propuesta; compruebo en el registro v0.3.1 qué muestra Zenodo."
       },
       "human_status": "decided",
-      "agent_status": "ingested",
+      "agent_status": "applied",
       "choice": "propuesta",
       "decision_text": "En la próxima versión (v0.3.1): CITATION.cff con license: [MIT, CC-BY-4.0, ODbL-1.0] y una descripción que remita a LICENSES.md. El registro v0.3.0 de Zenodo dice solo «MIT»; si quieres, editas sus metadatos en Zenodo (lo haces tú).",
       "comment": "",
@@ -5685,7 +5685,15 @@
         "text_hash": "ff9d55b1637d5bf8",
         "text_hash_from": "page"
       },
-      "ingested_at": "2026-12-14T09:54:56-05:00"
+      "ingested_at": "2026-12-14T09:54:56-05:00",
+      "applied_in": [
+        "CITATION.cff",
+        "CHANGELOG.md"
+      ],
+      "commit": "363d67a",
+      "applied_at": "2026-12-14T12:41:38-05:00",
+      "verified_by": null,
+      "agent_note": "v0.3.2: license MIT (Zenodo exige cadena) + tres licencias en abstract; CC-BY-4.0 y ODbL se anaden a mano en Zenodo (Percy, chat). Pendiente verificar"
     },
     {
       "id": "FC3-4",
