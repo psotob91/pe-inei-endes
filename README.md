@@ -73,7 +73,7 @@ comprueba cada archivo contra [`manifests/data.csv`](manifests/data.csv)) y pon 
 ```
 
 Trae tres skills: `endes-reference` (qué variable, año o módulo), `endes-code` (programar con el paquete) y
-`endes-methods` (pautas de método). No trae microdatos ni hooks. Para fijar la versión, usa la etiqueta `v0.3.0` en
+`endes-methods` (pautas de método). No trae microdatos ni hooks. Para fijar la versión, usa la etiqueta `v0.3.1` en
 `extraKnownMarketplaces` del `.claude/settings.json` de tu proyecto.
 
 ## Qué tan confiable es

@@ -5,6 +5,16 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versiones 
 
 ## [Sin publicar]
 
+## [0.3.1] - 2026-12-14
+
+Parche de metadatos y licencias (FC3-3); sin cambios de API en el paquete R.
+
+- **FC3-3**: `CITATION.cff` declara las tres licencias (`MIT`, `CC-BY-4.0`, `ODbL-1.0`); el detalle por carpeta sigue en `LICENSES.md`.
+- La descripción de `.claude-plugin/marketplace.json` nombra la skill `endes-methods`.
+- `LICENSES.md` ya no dice que la revisión legal está pendiente.
+- `.gitignore` excluye `queries/lotes/envio/` (cartas al INEI) en el clon público.
+- Versión 0.3.1 en plugin, paquete R y `CITATION.cff`.
+
 ## [0.3.0] - 2026-12-14
 
 Primera versión pública (F3A-13, PUB-1 a PUB-7). Sin cambios de API en el paquete R: la versión sube junto con el plugin y la cita.

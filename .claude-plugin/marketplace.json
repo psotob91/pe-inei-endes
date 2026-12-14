@@ -10,7 +10,7 @@
     {
       "name": "pe-inei-endes",
       "source": "./",
-      "description": "Catálogo no oficial de la ENDES: consulta de variables, años, módulos, diseño y pesos (skill endes-reference) y programación con el paquete R peineiendes (skill endes-code)."
+      "description": "Catálogo no oficial de la ENDES: consulta de variables, años, módulos, diseño y pesos (skill endes-reference) programación con el paquete R peineiendes (skill endes-code) y pautas propias de método (skill endes-methods)."
     }
   ]
 }

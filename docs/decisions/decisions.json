@@ -5574,7 +5574,7 @@
         "rec": "Propuesta. Mover carpetas es reversible y lo hago con tu permiso en la sesión de mudanza."
       },
       "human_status": "decided",
-      "agent_status": "ingested",
+      "agent_status": "verified",
       "choice": "propuesta",
       "decision_text": "En una sesión corta antes de abrir la fase 4: renombrar la carpeta local actual a C:\\unofficial-pe-inei-catalog\\pe-inei-endes-archivo (sigue apuntando al privado, con la historia completa y las cartas sin enviar) y mover C:\\unofficial-pe-inei-catalog\\publico-pe-inei-endes a C:\\unofficial-pe-inei-catalog\\pe-inei-endes; copiar paths.local.yaml (no versionado) y añadir queries/lotes/envio/ al .gitignore del público. El archivo privado queda congelado salvo para las cartas al INEI.",
       "comment": "porfa dame la instruccion para hacer este cambio a esta carpeta.",
@@ -5590,7 +5590,15 @@
         "text_hash": "354306e8919df9e4",
         "text_hash_from": "page"
       },
-      "ingested_at": "2026-12-14T09:54:56-05:00"
+      "ingested_at": "2026-12-14T09:54:56-05:00",
+      "applied_in": [
+        ".gitignore"
+      ],
+      "commit": "fcb1e6f",
+      "applied_at": "2026-12-14T10:21:42-05:00",
+      "verified_by": "comprobaciones de mudanza + test_guard_publish.R OK",
+      "agent_note": "mudanza hecha por Percy; remoto, log desde 3e109bb, paths.local.yaml, .legal_accepted, archivo y hooks comprobados",
+      "verified_at": "2026-12-14T10:21:43-05:00"
     },
     {
       "id": "FC3-2",

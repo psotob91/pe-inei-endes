@@ -1,8 +1,8 @@
 # Licencias de este repositorio
 
 Decisión EMP-7 (Percy, 2026-12-13, opción «propuesta»; registro en
-`docs/decisions/empaquetado-dependencia_decisiones.md`). No es asesoría legal: la revisión legal queda pendiente
-antes de hacer público el repo (fase 3; dudas abiertas en `LEGAL.md`). Carpetas de la fase 3 asignadas por PUB-4 (Percy, 2026-12-14), sin cambiar ninguna licencia.
+`docs/decisions/empaquetado-dependencia_decisiones.md`). No es asesoría legal; las dudas abiertas sobre
+los datos del INEI están en `LEGAL.md`. Carpetas de la fase 3 asignadas por PUB-4 (Percy, 2026-12-14), sin cambiar ninguna licencia.
 
 | Qué | Carpetas | Licencia | Texto oficial |
 |---|---|---|---|
