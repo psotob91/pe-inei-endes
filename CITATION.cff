@@ -19,4 +19,11 @@ keywords:
   - encuestas complejas
 version: "0.3.0"
 date-released: "2026-12-14"
-# El DOI de Zenodo se añade en el commit siguiente al release v0.3.0 (PUB-7).
+doi: "10.5281/zenodo.25198268"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25198268"
+    description: "DOI de la versión 0.3.0 (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25198267"
+    description: "DOI de concepto: todas las versiones (Zenodo)"
